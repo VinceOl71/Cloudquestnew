@@ -8,8 +8,10 @@ namespace CloudQuest
     /// low in the sky and blue spots are high. Each spot holds one cloud; the
     /// learner clicks it to form, change or remove that cloud.
     ///
-    /// The glow is drawn from a generated sprite, so a spot is placed in a
-    /// level as an empty GameObject with only this component on it.
+    /// The glow is drawn from a generated sprite, so the Cloud Spot prefab
+    /// is just an empty GameObject with this component: drag it into a
+    /// level and set its kind and width. Tick "starts with cloud" for a
+    /// spot the level opens with a cloud already on.
     /// </summary>
     public class CloudSpot : MonoBehaviour
     {
@@ -26,6 +28,13 @@ namespace CloudQuest
 
         [Tooltip("Height of the clickable area, in world units.")]
         [SerializeField] private float height = 1.6f;
+
+        [Header("Starting cloud")]
+        [Tooltip("Tick to have a cloud already on this spot when the level opens, for the learner to change or remove (World 3).")]
+        [SerializeField] private bool startsWithCloud;
+
+        [Tooltip("The cloud already on this spot when the level opens. It need not be unlocked yet, since the learner did not choose it.")]
+        [SerializeField] private CloudType startingCloud = CloudType.Cumulus;
 
         [Header("Glow")]
         [SerializeField] private Color lowColour = new Color(1f, 1f, 1f, 0.7f);
@@ -49,6 +58,12 @@ namespace CloudQuest
         public SpotKind Kind { get { return kind; } }
 
         public float Width { get { return width; } }
+
+        /// <summary>Whether the level opens with a cloud already on this spot.</summary>
+        public bool StartsWithCloud { get { return startsWithCloud; } }
+
+        /// <summary>The cloud the level opens with on this spot, when it has one.</summary>
+        public CloudType StartingCloud { get { return startingCloud; } }
 
         /// <summary>The cloud on this spot, or null when it is empty.</summary>
         public Cloud Occupant { get; set; }
@@ -185,10 +200,33 @@ namespace CloudQuest
             }
         }
 
+        private void OnValidate()
+        {
+            width = Mathf.Max(0.5f, width);
+            height = Mathf.Max(0.5f, height);
+
+            // A cumulonimbus grows out of a cumulus, so it sits where a cumulus can
+            CloudType formsAs = startingCloud == CloudType.Cumulonimbus ? CloudType.Cumulus : startingCloud;
+            if (startsWithCloud && !CloudScience.CanFormAt(formsAs, kind))
+            {
+                Debug.LogWarning(name + ": a " + CloudScience.DisplayName(startingCloud) + " cannot form on a "
+                                 + (kind == SpotKind.High ? "blue (high)" : "white (low)") + " spot.", this);
+            }
+        }
+
         private void OnDrawGizmos()
         {
             Gizmos.color = kind == SpotKind.High ? new Color(0.45f, 0.75f, 1f) : Color.white;
             Gizmos.DrawWireCube(transform.position, new Vector3(width, height, 0f));
+
+            if (startsWithCloud)
+            {
+                // a filled middle marks a spot that opens with a cloud on it
+                Color fill = Gizmos.color;
+                fill.a = 0.35f;
+                Gizmos.color = fill;
+                Gizmos.DrawCube(transform.position, new Vector3(width * 0.8f, height * 0.5f, 0f));
+            }
         }
     }
 }

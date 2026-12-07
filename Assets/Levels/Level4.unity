@@ -2536,6 +2536,8 @@ MonoBehaviour:
   kind: 0
   width: 3.8
   height: 1.6
+  startsWithCloud: 1
+  startingCloud: 1
   lowColour: {r: 1, g: 1, b: 1, a: 0.7}
   highColour: {r: 0.45, g: 0.75, b: 1, a: 0.85}
   sortingOrder: 4

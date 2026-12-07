@@ -113,7 +113,7 @@ MonoBehaviour:
     m_Bits: 4294967295
   rainLandsOn:
     serializedVersion: 2
-    m_Bits: 24
+    m_Bits: 88
   art: {fileID: 4100000000000000003}
   cirrusArt: {fileID: 21300000, guid: 4f6ad6d8114c4000aaedebc75a201d6e, type: 3}
   cumulusArt: {fileID: 21300000, guid: 38ed7914739c40c2a180cc2f070fe6fb, type: 3}

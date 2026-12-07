@@ -55,6 +55,17 @@ namespace CloudQuest
             {
                 CloudSpot.All[i].UseMaterial(material);
             }
+
+            // Clouds already in the sky when the level opens, such as the one
+            // blocking the sun in World 3, are there before the first frame
+            for (int i = 0; i < CloudSpot.All.Count; i++)
+            {
+                CloudSpot spot = CloudSpot.All[i];
+                if (spot.StartsWithCloud)
+                {
+                    Place(spot, spot.StartingCloud, false);
+                }
+            }
         }
 
         private void Update()
@@ -149,13 +160,30 @@ namespace CloudQuest
                 return false;
             }
 
+            return Place(spot, type, true) != null;
+        }
+
+        /// <summary>
+        /// Forms a cloud for the level rather than for the learner: one the
+        /// level opens with, or one made by the level itself, such as water
+        /// vapour rising and condensing in World 3. The learner's unlocks do
+        /// not apply, since the learner did not choose it. Returns null if
+        /// the spot is already taken.
+        /// </summary>
+        public Cloud Place(CloudSpot spot, CloudType type, bool animate)
+        {
+            if (cloudPrefab == null || spot == null || spot.Occupant != null)
+            {
+                return null;
+            }
+
             Cloud cloud = Instantiate(cloudPrefab, spot.transform.position, Quaternion.identity);
-            cloud.Form(type, spot, RainFalls);
+            cloud.Form(type, spot, RainFalls, animate);
             spot.Occupant = cloud;
             clouds.Add(cloud);
 
             Changed();
-            return true;
+            return cloud;
         }
 
         /// <summary>Changes the cloud on a spot into another type.</summary>

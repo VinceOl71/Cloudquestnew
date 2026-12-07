@@ -48,8 +48,8 @@ namespace CloudQuest
         [Tooltip("Layers a cloud may rain on.")]
         [SerializeField] private LayerMask rainMask = ~0;
 
-        [Tooltip("Surfaces the falling drops stop and splash on. Only the look of the rain; water still collects below.")]
-        [SerializeField] private LayerMask rainLandsOn = (1 << 3) | (1 << 4);
+        [Tooltip("Surfaces the falling drops stop and splash on: Ground, Water and Wall, so rain visibly hits a rock. Only the look of the rain; water still collects below.")]
+        [SerializeField] private LayerMask rainLandsOn = (1 << 3) | (1 << 4) | (1 << 6);
 
         [Header("Artwork (placeholders for now)")]
         [Tooltip("Renderer that shows the cloud, on a child so it can animate while the collider stays still.")]
@@ -170,14 +170,30 @@ namespace CloudQuest
         /// <summary>Brings the cloud into being on a spot, with its forming animation.</summary>
         public void Form(CloudType type, CloudSpot spot, bool rainOn)
         {
+            Form(type, spot, rainOn, true);
+        }
+
+        /// <summary>
+        /// Puts the cloud on a spot. With <paramref name="animate"/> false it
+        /// is simply there, settled, as a cloud the level opens with should be.
+        /// </summary>
+        public void Form(CloudType type, CloudSpot spot, bool rainOn, bool animate)
+        {
             EnsureParts();
             Spot = spot;
             spotWidth = spot != null ? spot.Width : 0f;
             rainFalls = rainOn;
 
             SetType(type);
-            Begin(Phase.Forming);
-            PuffBurst(10, 1f);
+            if (animate)
+            {
+                Begin(Phase.Forming);
+                PuffBurst(10, 1f);
+            }
+            else
+            {
+                Begin(Phase.Idle);
+            }
         }
 
         /// <summary>
