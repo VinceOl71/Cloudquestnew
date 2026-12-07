@@ -775,6 +775,7 @@ SceneRoots:
   - {fileID: 800000039}
   - {fileID: 800000044}
   - {fileID: 800000049}
+  - {fileID: 900000002}
 --- !u!1 &800000001
 
 GameObject:
@@ -1390,7 +1391,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b45c92ba6d244922b51f1460cd8e794a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloudQuest.LevelProgress
-  level: 4
+  world: 3
+  level: 1
 --- !u!114 &800000020
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1404,13 +1406,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloudQuest.CloudController
   cloudPrefab: {fileID: 4100000000000000004, guid: d0230e0ce0684e6f9b652a7b8c14de58, type: 3}
-  placeAhead: 3
-  maxClouds: 3
-  lowBandY: -1.2
-  middleBandY: 0.6
-  highBandY: 2.2
   progress: {fileID: 800000019}
-  reachRadius: 8
+  view: {fileID: 519420031}
+  messageSeconds: 3
 --- !u!114 &800000021
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2491,3 +2489,54 @@ MonoBehaviour:
   progress: {fileID: 800000019}
   clouds: {fileID: 800000020}
   exit: {fileID: 800000052}
+--- !u!1 &900000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 900000002}
+  - component: {fileID: 900000003}
+  m_Layer: 0
+  m_Name: Cloud Spot (White) - Over Pool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &900000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.0, y: 1.0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &900000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9269c61a63504807856428e85dde17b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CloudQuest.CloudSpot
+  kind: 0
+  width: 3.8
+  height: 1.6
+  lowColour: {r: 1, g: 1, b: 1, a: 0.7}
+  highColour: {r: 0.45, g: 0.75, b: 1, a: 0.85}
+  sortingOrder: 4
+  pulseSeconds: 1.6

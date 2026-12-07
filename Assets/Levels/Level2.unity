@@ -774,6 +774,7 @@ SceneRoots:
   - {fileID: 800000035}
   - {fileID: 800000039}
   - {fileID: 800000044}
+  - {fileID: 900000002}
 --- !u!1 &800000001
 
 GameObject:
@@ -1389,6 +1390,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b45c92ba6d244922b51f1460cd8e794a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloudQuest.LevelProgress
+  world: 1
   level: 2
 --- !u!114 &800000020
 MonoBehaviour:
@@ -1403,13 +1405,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloudQuest.CloudController
   cloudPrefab: {fileID: 4100000000000000004, guid: d0230e0ce0684e6f9b652a7b8c14de58, type: 3}
-  placeAhead: 3
-  maxClouds: 3
-  lowBandY: -1.2
-  middleBandY: 0.6
-  highBandY: 2.2
   progress: {fileID: 800000019}
-  reachRadius: 8
+  view: {fileID: 519420031}
+  messageSeconds: 3
 --- !u!114 &800000021
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2004,9 +2002,8 @@ GameObject:
   - component: {fileID: 800000039}
   - component: {fileID: 800000040}
   - component: {fileID: 800000041}
-  - component: {fileID: 800000042}
   m_Layer: 6
-  m_Name: Gate
+  m_Name: Wall
   m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2022,7 +2019,7 @@ Transform:
   m_GameObject: {fileID: 800000038}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 9.0, y: -0.6790000000000003, z: 0}
+  m_LocalPosition: {x: 9.0, y: -0.49, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2083,7 +2080,7 @@ SpriteRenderer:
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 2
-  m_Size: {x: 1.2, y: 6.6}
+  m_Size: {x: 1.2, y: 6.98}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -2128,29 +2125,13 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 5.12, y: 5.12}
-    newSize: {x: 1.2, y: 6.6}
+    newSize: {x: 1.2, y: 6.98}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.2, y: 6.6}
+  m_Size: {x: 1.2, y: 6.98}
   m_EdgeRadius: 0
---- !u!114 &800000042
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 800000038}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb0a28ef0be145d3b881ae6bce821299, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CloudQuest.CloudPresenceGate
-  clouds: {fileID: 800000020}
-  required: 1
-  barrier: {fileID: 800000041}
-  barrierArt: {fileID: 800000040}
 --- !u!1 &800000043
 
 GameObject:
@@ -2327,3 +2308,54 @@ MonoBehaviour:
   progress: {fileID: 800000019}
   clouds: {fileID: 800000020}
   exit: {fileID: 800000047}
+--- !u!1 &900000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 900000002}
+  - component: {fileID: 900000003}
+  m_Layer: 0
+  m_Name: Cloud Spot (Blue) - High
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &900000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.2, y: -0.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &900000003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9269c61a63504807856428e85dde17b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CloudQuest.CloudSpot
+  kind: 1
+  width: 3.0
+  height: 1.6
+  lowColour: {r: 1, g: 1, b: 1, a: 0.7}
+  highColour: {r: 0.45, g: 0.75, b: 1, a: 0.85}
+  sortingOrder: 4
+  pulseSeconds: 1.6
