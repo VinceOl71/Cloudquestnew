@@ -68,8 +68,8 @@ namespace CloudQuest
 
         private void Update()
         {
-            // Only the storm cloud does this
-            if (cloud.Type != CloudType.Cumulonimbus)
+            // Only the storm cloud does this, and only once it has finished growing
+            if (cloud.Type != CloudType.Cumulonimbus || cloud.Busy)
             {
                 timer = 0f;
                 Light(0f);

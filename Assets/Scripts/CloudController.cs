@@ -1,57 +1,80 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 namespace CloudQuest
 {
     /// <summary>
-    /// The learner's side of the cloud mechanic: form a cloud, grow it, or
-    /// clear it away. Every rule it enforces is a science rule from
-    /// CloudScience, so a puzzle cannot be brute forced without the concept.
+    /// The learner's side of the cloud mechanic. Keys 1 to 5 pick a cloud;
+    /// left-clicking a glowing spot forms it there, left-clicking a cloud
+    /// changes it into the picked one, and right-clicking a cloud removes it.
+    /// Each spot holds one cloud and there is no other limit.
+    ///
+    /// Every rule it enforces comes from CloudScience and CloudCurriculum, and
+    /// every refusal says which rule it was, so a wrong click still teaches.
     /// </summary>
     public class CloudController : MonoBehaviour
     {
-        [Header("Placement")]
-        [Tooltip("Prefab used for a cloud. Needs a SpriteRenderer and a Cloud component.")]
+        [Tooltip("Prefab used for a cloud. Needs a Cloud component.")]
         [SerializeField] private Cloud cloudPrefab;
 
-        [Tooltip("How far in front of the player a cloud is placed.")]
-        [SerializeField] private float placeAhead = 3f;
-
-        [Tooltip("Most clouds allowed at once. Keeps a puzzle from being solved by flooding it.")]
-        [SerializeField] private int maxClouds = 3;
-
-        [Header("Altitude bands")]
-        [Tooltip("Height low cloud forms at.")]
-        [SerializeField] private float lowBandY = 1f;
-
-        [Tooltip("Height middle cloud forms at.")]
-        [SerializeField] private float middleBandY = 3f;
-
-        [Tooltip("Height high cloud forms at.")]
-        [SerializeField] private float highBandY = 5f;
-
-        [Header("Progression")]
-        [Tooltip("Limits the learner to the clouds this level has taught. Leave empty to allow every type.")]
+        [Tooltip("Which level this is, and so which clouds are unlocked and whether rain falls. Leave empty to allow every cloud, with rain.")]
         [SerializeField] private LevelProgress progress;
 
-        [Header("Selection")]
-        [Tooltip("Radius searched for the cloud a grow or clear key acts on.")]
-        [SerializeField] private float reachRadius = 6f;
+        [Tooltip("Camera that turns the mouse into a world point. Falls back to the main camera.")]
+        [SerializeField] private Camera view;
 
-        private readonly System.Collections.Generic.List<Cloud> clouds =
-            new System.Collections.Generic.List<Cloud>();
+        [Tooltip("Seconds a message about a refused click stays on screen.")]
+        [SerializeField] private float messageSeconds = 3f;
 
-        private SpriteRenderer spriteRenderer;
+        private readonly List<Cloud> clouds = new List<Cloud>();
 
-        /// <summary>Raised whenever the set of clouds changes, for puzzles and UI.</summary>
+        /// <summary>Raised whenever a cloud is formed, changed or removed, for puzzles and UI.</summary>
         public System.Action CloudsChanged;
 
-        private void Awake()
+        /// <summary>The cloud the number keys have picked.</summary>
+        public CloudType Selected { get; private set; }
+
+        /// <summary>The latest hint for the learner, or empty.</summary>
+        public string Message
         {
-            spriteRenderer = GetComponent<SpriteRenderer>();
+            get { return Time.time - messageAt <= messageSeconds ? message : string.Empty; }
+        }
+
+        private string message = string.Empty;
+        private float messageAt = -100f;
+
+        private void Start()
+        {
+            IList<CloudType> unlocked = UnlockedClouds();
+            Selected = unlocked.Count > 0 ? unlocked[0] : CloudType.Cumulus;
+
+            // Let the spots glow with the same material the clouds are drawn with
+            Material material = cloudPrefab != null ? cloudPrefab.ArtMaterial : null;
+            for (int i = 0; i < CloudSpot.All.Count; i++)
+            {
+                CloudSpot.All[i].UseMaterial(material);
+            }
+
+            // Clouds already in the sky when the level opens, such as the one
+            // blocking the sun in World 3, are there before the first frame
+            for (int i = 0; i < CloudSpot.All.Count; i++)
+            {
+                CloudSpot spot = CloudSpot.All[i];
+                if (spot.StartsWithCloud)
+                {
+                    Place(spot, spot.StartingCloud, false);
+                }
+            }
         }
 
         private void Update()
+        {
+            ReadKeys();
+            ReadMouse();
+        }
+
+        private void ReadKeys()
         {
             Keyboard keyboard = Keyboard.current;
             if (keyboard == null)
@@ -59,159 +82,259 @@ namespace CloudQuest
                 return;
             }
 
-            // Number keys follow the order the clouds were taught, so key 1 is
-            // always the first cloud the learner met rather than a fixed type
-            System.Collections.Generic.IList<CloudType> keys = FormableClouds();
-            if (keys.Count > 0 && keyboard.digit1Key.wasPressedThisFrame) TryForm(keys[0]);
-            if (keys.Count > 1 && keyboard.digit2Key.wasPressedThisFrame) TryForm(keys[1]);
-            if (keys.Count > 2 && keyboard.digit3Key.wasPressedThisFrame) TryForm(keys[2]);
-
-            if (keyboard.eKey.wasPressedThisFrame) TryGrowNearest();
-            if (keyboard.qKey.wasPressedThisFrame) TryRemoveNearest();
+            if (keyboard.digit1Key.wasPressedThisFrame || keyboard.numpad1Key.wasPressedThisFrame) Pick(1);
+            if (keyboard.digit2Key.wasPressedThisFrame || keyboard.numpad2Key.wasPressedThisFrame) Pick(2);
+            if (keyboard.digit3Key.wasPressedThisFrame || keyboard.numpad3Key.wasPressedThisFrame) Pick(3);
+            if (keyboard.digit4Key.wasPressedThisFrame || keyboard.numpad4Key.wasPressedThisFrame) Pick(4);
+            if (keyboard.digit5Key.wasPressedThisFrame || keyboard.numpad5Key.wasPressedThisFrame) Pick(5);
         }
 
-        /// <summary>
-        /// Where a new cloud goes: ahead of the player, at the height its own
-        /// type belongs to. Cirrus appears far overhead and stratus close to
-        /// the ground, so the learner sees the altitude of each type rather
-        /// than having to have climbed to it first.
-        /// </summary>
-        public Vector2 PlacementPoint(CloudType type)
+        private void ReadMouse()
         {
-            float facing = (spriteRenderer != null && spriteRenderer.flipX) ? -1f : 1f;
-            return new Vector2(transform.position.x + placeAhead * facing, HeightOf(type));
-        }
+            Mouse mouse = Mouse.current;
+            Vector2 point;
+            bool onScreen = TryMouseWorld(mouse, out point);
+            CloudSpot spot = onScreen ? SpotAt(point) : null;
 
-        public float HeightOf(CloudType type)
-        {
-            switch (CloudScience.BandOf(type))
+            for (int i = 0; i < CloudSpot.All.Count; i++)
             {
-                case AltitudeBand.High:   return highBandY;
-                case AltitudeBand.Middle: return middleBandY;
-                default:                  return lowBandY;
+                CloudSpot.All[i].Hovered = CloudSpot.All[i] == spot;
+            }
+
+            if (spot == null)
+            {
+                return;
+            }
+
+            if (mouse.leftButton.wasPressedThisFrame)
+            {
+                if (spot.Occupant == null)
+                {
+                    TryForm(spot, Selected);
+                }
+                else
+                {
+                    TryChange(spot.Occupant, Selected);
+                }
+            }
+            else if (mouse.rightButton.wasPressedThisFrame && spot.Occupant != null)
+            {
+                TryRemove(spot.Occupant);
             }
         }
 
-        public bool TryForm(CloudType type)
+        /// <summary>Picks the cloud on a number key, if it has been unlocked.</summary>
+        public bool Pick(int key)
         {
-            if (cloudPrefab == null || clouds.Count >= maxClouds)
+            CloudType type = CloudScience.ForKey(key);
+            if (!IsUnlocked(type))
             {
+                Say(CloudScience.DisplayName(type) + " unlocks in level " + CloudCurriculum.UnlocksIn(type) + ".");
                 return false;
             }
 
-            // Only clouds that condense on their own can be placed directly
-            if (!CloudScience.CanFormDirectly(type))
-            {
-                return false;
-            }
-
-            // and only ones this level has taught
-            if (!IsTaught(type))
-            {
-                return false;
-            }
-
-            Vector2 point = PlacementPoint(type);
-            Cloud cloud = Instantiate(cloudPrefab, point, Quaternion.identity);
-            cloud.SetType(type);
-            clouds.Add(cloud);
-
-            if (CloudsChanged != null) CloudsChanged();
+            Selected = type;
+            Say(string.Empty);
             return true;
         }
 
-        public bool TryGrowNearest()
+        /// <summary>Forms a cloud on an empty spot.</summary>
+        public bool TryForm(CloudSpot spot, CloudType type)
         {
-            Cloud cloud = NearestCloud();
-            if (cloud == null)
+            if (cloudPrefab == null || spot == null || spot.Occupant != null)
             {
                 return false;
             }
 
-            foreach (CloudType target in CloudScience.TransformationsFrom(cloud.Type))
+            if (!IsUnlocked(type))
             {
-                // a cloud cannot be grown into one the learner has not met yet
-                if (!IsTaught(target))
-                {
-                    continue;
-                }
-
-                if (cloud.TryTransformTo(target))
-                {
-                    if (CloudsChanged != null) CloudsChanged();
-                    return true;
-                }
+                spot.Reject();
+                Say(CloudScience.DisplayName(type) + " unlocks in level " + CloudCurriculum.UnlocksIn(type) + ".");
+                return false;
             }
 
-            return false;
+            if (!CloudScience.CanFormAt(type, spot.Kind))
+            {
+                spot.Reject();
+                Say(CloudScience.WhyNot(type, spot.Kind, false, type));
+                return false;
+            }
+
+            return Place(spot, type, true) != null;
         }
 
-        public bool TryRemoveNearest()
+        /// <summary>
+        /// Forms a cloud for the level rather than for the learner: one the
+        /// level opens with, or one made by the level itself, such as water
+        /// vapour rising and condensing in World 3. The learner's unlocks do
+        /// not apply, since the learner did not choose it. Returns null if
+        /// the spot is already taken.
+        /// </summary>
+        public Cloud Place(CloudSpot spot, CloudType type, bool animate)
         {
-            Cloud cloud = NearestCloud();
-            if (cloud == null)
+            if (cloudPrefab == null || spot == null || spot.Occupant != null)
+            {
+                return null;
+            }
+
+            Cloud cloud = Instantiate(cloudPrefab, spot.transform.position, Quaternion.identity);
+            cloud.Form(type, spot, RainFalls, animate);
+            spot.Occupant = cloud;
+            clouds.Add(cloud);
+
+            Changed();
+            return cloud;
+        }
+
+        /// <summary>Changes the cloud on a spot into another type.</summary>
+        public bool TryChange(Cloud cloud, CloudType type)
+        {
+            if (cloud == null || cloud.IsLeaving || cloud.Spot == null)
             {
                 return false;
+            }
+
+            if (cloud.Busy)
+            {
+                // still finishing the last change; a click now would be lost in it
+                cloud.Reject();
+                return false;
+            }
+
+            if (!IsUnlocked(type))
+            {
+                cloud.Reject();
+                Say(CloudScience.DisplayName(type) + " unlocks in level " + CloudCurriculum.UnlocksIn(type) + ".");
+                return false;
+            }
+
+            if (!CloudScience.CanChange(cloud.Type, type, cloud.Spot.Kind))
+            {
+                cloud.Reject();
+                Say(CloudScience.WhyNot(type, cloud.Spot.Kind, true, cloud.Type));
+                return false;
+            }
+
+            cloud.ChangeTo(type);
+            Changed();
+            return true;
+        }
+
+        /// <summary>Removes a cloud, freeing its spot straight away.</summary>
+        public bool TryRemove(Cloud cloud)
+        {
+            if (cloud == null || cloud.IsLeaving)
+            {
+                return false;
+            }
+
+            if (cloud.Spot != null && cloud.Spot.Occupant == cloud)
+            {
+                cloud.Spot.Occupant = null;
             }
 
             clouds.Remove(cloud);
-            Destroy(cloud.gameObject);
+            cloud.Dissolve();
 
-            if (CloudsChanged != null) CloudsChanged();
+            Changed();
             return true;
         }
 
-        /// <summary>
-        /// The clouds this level lets the learner place directly, in the order
-        /// they were taught. Drives the number keys and what the HUD lists.
-        /// </summary>
-        public System.Collections.Generic.IList<CloudType> FormableClouds()
+        /// <summary>The unlocked clouds, in number key order. Drives the HUD.</summary>
+        public IList<CloudType> UnlockedClouds()
         {
-            System.Collections.Generic.List<CloudType> formable =
-                new System.Collections.Generic.List<CloudType>();
-
-            int upto = progress != null ? progress.Level : CloudCurriculum.LevelCount;
-            foreach (CloudType type in CloudCurriculum.AvailableAt(upto))
+            if (progress != null)
             {
-                if (CloudScience.CanFormDirectly(type))
-                {
-                    formable.Add(type);
-                }
+                return CloudCurriculum.AvailableAt(progress.Stage);
             }
 
-            return formable;
+            List<CloudType> every = new List<CloudType>();
+            for (int key = 1; key <= CloudScience.KeyCount; key++)
+            {
+                every.Add(CloudScience.ForKey(key));
+            }
+
+            return every;
         }
 
         /// <summary>Clouds currently in the level, for a puzzle to inspect.</summary>
-        public System.Collections.Generic.IList<Cloud> ActiveClouds()
+        public IList<Cloud> ActiveClouds()
         {
-            return clouds;
-        }
-
-        /// <summary>With no LevelProgress assigned, every cloud is allowed.</summary>
-        private bool IsTaught(CloudType type)
-        {
-            return progress == null || progress.Allows(type);
-        }
-
-        private Cloud NearestCloud()
-        {
-            Cloud best = null;
-            float bestDistance = reachRadius;
-
             for (int i = clouds.Count - 1; i >= 0; i--)
             {
                 if (clouds[i] == null)
                 {
                     clouds.RemoveAt(i);   // destroyed elsewhere
+                }
+            }
+
+            return clouds;
+        }
+
+        /// <summary>With no LevelProgress assigned, every cloud is allowed.</summary>
+        public bool IsUnlocked(CloudType type)
+        {
+            return progress == null || progress.Allows(type);
+        }
+
+        private bool RainFalls
+        {
+            get { return progress == null || progress.RainFalls; }
+        }
+
+        private void Say(string text)
+        {
+            message = text;
+            messageAt = Time.time;
+        }
+
+        private void Changed()
+        {
+            if (CloudsChanged != null)
+            {
+                CloudsChanged();
+            }
+        }
+
+        private bool TryMouseWorld(Mouse mouse, out Vector2 point)
+        {
+            point = Vector2.zero;
+            Camera cam = view != null ? view : Camera.main;
+            if (mouse == null || cam == null)
+            {
+                return false;
+            }
+
+            Vector2 screen = mouse.position.ReadValue();
+            if (screen.x < 0f || screen.y < 0f || screen.x > Screen.width || screen.y > Screen.height)
+            {
+                return false;
+            }
+
+            Vector3 world = cam.ScreenToWorldPoint(new Vector3(screen.x, screen.y, -cam.transform.position.z));
+            point = world;
+            return true;
+        }
+
+        /// <summary>The spot under a point. Where spots overlap, the nearest centre wins.</summary>
+        private static CloudSpot SpotAt(Vector2 point)
+        {
+            CloudSpot best = null;
+            float bestDistance = float.MaxValue;
+
+            for (int i = 0; i < CloudSpot.All.Count; i++)
+            {
+                CloudSpot spot = CloudSpot.All[i];
+                if (!spot.Contains(point))
+                {
                     continue;
                 }
 
-                float distance = Vector2.Distance(transform.position, clouds[i].transform.position);
-                if (distance <= bestDistance)
+                float distance = ((Vector2)spot.transform.position - point).sqrMagnitude;
+                if (distance < bestDistance)
                 {
                     bestDistance = distance;
-                    best = clouds[i];
+                    best = spot;
                 }
             }
 

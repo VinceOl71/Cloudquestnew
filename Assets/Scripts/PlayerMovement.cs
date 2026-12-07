@@ -38,6 +38,12 @@ public class PlayerMovement : MonoBehaviour
     private float coyoteCounter;
     private float jumpBufferCounter;
 
+    // What the player last stood on, kept through coyote time so a jump just
+    // after stepping off a cirrus still gets its boost
+    private Collider2D groundCollider;
+    private Collider2D groundCloudSource;
+    private CloudQuest.Cloud groundCloud;
+
     // Starts spent, so nothing is trimmed before the first jump happens
     private bool jumpCut = true;
 
@@ -90,6 +96,10 @@ public class PlayerMovement : MonoBehaviour
     private void FixedUpdate()
     {
         grounded = IsGrounded();
+        if (grounded)
+        {
+            RememberGroundCloud();
+        }
 
         // Walking off a ledge opens a grace period rather than ending the jump outright
         coyoteCounter = grounded ? coyoteTime : coyoteCounter - Time.fixedDeltaTime;
@@ -143,8 +153,28 @@ public class PlayerMovement : MonoBehaviour
 
     private void Jump()
     {
-        body.linearVelocity = new Vector2(body.linearVelocity.x, jumpForce);
+        // A cirrus gives a much higher jump; anything else jumps as normal
+        float boost = 1f;
+        if (groundCloud != null)
+        {
+            boost = groundCloud.JumpBoost;
+            groundCloud.JumpedFrom(boxCollider.bounds.center);
+        }
+
+        body.linearVelocity = new Vector2(body.linearVelocity.x, jumpForce * boost);
         jumpCut = false;
+    }
+
+    private void RememberGroundCloud()
+    {
+        // Look the cloud up only when the ground underfoot changes
+        if (groundCollider == groundCloudSource)
+        {
+            return;
+        }
+
+        groundCloudSource = groundCollider;
+        groundCloud = groundCollider != null ? groundCollider.GetComponentInParent<CloudQuest.Cloud>() : null;
     }
 
     private bool IsGrounded()
@@ -164,6 +194,7 @@ public class PlayerMovement : MonoBehaviour
             groundLayer
         );
 
+        groundCollider = hit.collider;
         return hit.collider != null;
     }
 

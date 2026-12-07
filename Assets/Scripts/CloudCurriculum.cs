@@ -2,72 +2,106 @@ using System.Collections.Generic;
 
 namespace CloudQuest
 {
+    /// <summary>A level's place in the game, written World-Level, as in 2-1.</summary>
+    [System.Serializable]
+    public struct Stage
+    {
+        public int World;
+        public int Level;
+
+        public Stage(int world, int level)
+        {
+            World = world;
+            Level = level;
+        }
+
+        /// <summary>True when this stage comes at or after the other one.</summary>
+        public bool IsAtOrAfter(Stage other)
+        {
+            if (World != other.World)
+            {
+                return World > other.World;
+            }
+
+            return Level >= other.Level;
+        }
+
+        public bool Equals(Stage other)
+        {
+            return World == other.World && Level == other.Level;
+        }
+
+        public override string ToString()
+        {
+            return World + "-" + Level;
+        }
+    }
+
     /// <summary>
-    /// The teaching order. One cloud is introduced per level, and a level only
-    /// offers what has been taught, so the learner meets a single new idea at a
-    /// time rather than the whole set at once.
-    ///
-    /// The order runs from the cloud that does nothing to the one that does the
-    /// most: no rain, then no rain but it can grow, then drizzle, then steady
-    /// rain, then the storm that floods, erodes and throws lightning.
+    /// The teaching order: when each cloud unlocks. A level offers what has
+    /// been unlocked so far, so the learner meets a small number of new ideas
+    /// at a time.
     /// </summary>
     public static class CloudCurriculum
     {
-        private static readonly CloudType[] Order =
-        {
-            CloudType.Cirrus,       // level 1: high and thin, leaves the ground dry
-            CloudType.Cumulus,      // level 2: fair weather, and it can be grown
-            CloudType.Stratus,      // level 3: the first rain, only a drizzle
-            CloudType.Nimbostratus, // level 4: steady rain, grown from stratus
-            CloudType.Cumulonimbus  // level 5: the storm, grown from cumulus
-        };
+        private static readonly Stage Start = new Stage(1, 1);
 
-        public static int LevelCount { get { return Order.Length; } }
-
-        /// <summary>The cloud a level teaches. Levels are numbered from 1.</summary>
-        public static CloudType IntroducedAt(int level)
+        /// <summary>The stage each cloud unlocks in.</summary>
+        public static Stage UnlocksIn(CloudType type)
         {
-            return Order[Clamp(level) - 1];
+            switch (type)
+            {
+                case CloudType.Cumulus:      return new Stage(1, 1);
+                case CloudType.Stratus:      return new Stage(1, 1);
+                case CloudType.Cirrus:       return new Stage(1, 2);
+                case CloudType.Nimbus:       return new Stage(2, 1);
+                case CloudType.Cumulonimbus: return new Stage(4, 1);
+                default:                     return Start;
+            }
         }
 
-        /// <summary>Whether a cloud has been taught by the given level.</summary>
-        public static bool IsAvailable(CloudType type, int level)
+        /// <summary>Whether a cloud has been unlocked by the given stage.</summary>
+        public static bool IsAvailable(CloudType type, Stage stage)
         {
-            int upto = Clamp(level);
-            for (int i = 0; i < upto; i++)
+            return stage.IsAtOrAfter(UnlocksIn(type));
+        }
+
+        /// <summary>Everything the learner may use at this stage, in number key order.</summary>
+        public static IList<CloudType> AvailableAt(Stage stage)
+        {
+            List<CloudType> available = new List<CloudType>();
+            for (int key = 1; key <= CloudScience.KeyCount; key++)
             {
-                if (Order[i] == type)
+                CloudType type = CloudScience.ForKey(key);
+                if (IsAvailable(type, stage))
                 {
-                    return true;
+                    available.Add(type);
                 }
             }
 
-            return false;
+            return available;
         }
 
-        /// <summary>Everything the learner may use at this level.</summary>
-        public static IEnumerable<CloudType> AvailableAt(int level)
+        /// <summary>The clouds that unlock in exactly this stage. Can be empty.</summary>
+        public static IList<CloudType> NewAt(Stage stage)
         {
-            int upto = Clamp(level);
-            for (int i = 0; i < upto; i++)
+            List<CloudType> fresh = new List<CloudType>();
+            for (int key = 1; key <= CloudScience.KeyCount; key++)
             {
-                yield return Order[i];
+                CloudType type = CloudScience.ForKey(key);
+                if (UnlocksIn(type).Equals(stage))
+                {
+                    fresh.Add(type);
+                }
             }
+
+            return fresh;
         }
 
-        /// <summary>The one line a level opens with.</summary>
-        public static string LessonFor(int level)
+        /// <summary>Rain is off in World 1, so stratus there is only a bridge.</summary>
+        public static bool RainFallsIn(int world)
         {
-            CloudType type = IntroducedAt(level);
-            return "New cloud: " + CloudScience.DisplayName(type) + ". "
-                 + CloudScience.Description(type);
-        }
-
-        private static int Clamp(int level)
-        {
-            if (level < 1) return 1;
-            if (level > Order.Length) return Order.Length;
-            return level;
+            return world >= 2;
         }
     }
 }
