@@ -11,9 +11,7 @@ import scene as sc
 import template
 import terrain
 
-EXIT_FLAG = assets.SpriteRef(assets.ROOT / "Assets/Sprites/Clouds/exit_flag.png", "exit_flag",
-                             "baff67744fbf442492404b97b53d3299", 21300000, 100.0, 128, 256, (0.5, 0.5))
-FLAG_YELLOW = sc.Color(1, 0.85, 0.2, 1)
+EXIT_FLAG = assets.PROPS["goal_flag"]      # yellow, so it is drawn untinted
 PLAYER_FEET = 0.587         # the player's feet are this far below its pivot
 SCREEN = 14.2               # one screen at 16:9 with orthographic size 4
 
@@ -270,9 +268,9 @@ def goal_flag(s, x, ground, requires=None, name="Exit Flag"):
     behaviour = sc.behaviour("LevelExit", [
         ("radius", 1.6), ("playerMask", sc.EVERYTHING), ("advanceToNextLevel", 1),
         ("pauseBeforeAdvancing", 1.2), ("requires", requires.ref() if requires is not None else None),
-        ("flagColour", FLAG_YELLOW), ("lockedAlpha", 0.4)])
+        ("flagColour", sc.WHITE), ("lockedAlpha", 0.4)])
     obj = s.add_object(name, (x, ground + EXIT_FLAG.size[1] / 2, 0),
-                       [sc.sprite(EXIT_FLAG, order=5, color=FLAG_YELLOW), sc.box(EXIT_FLAG.size, trigger=True),
+                       [sc.sprite(EXIT_FLAG, order=5), sc.box(EXIT_FLAG.size, trigger=True),
                         behaviour])
     return obj, behaviour
 

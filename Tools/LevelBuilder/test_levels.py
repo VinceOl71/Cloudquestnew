@@ -445,3 +445,29 @@ def test_labels_are_in_view_and_clear_of_cloud_spots(name):
             w, h = spot.field("width"), spot.field("height")
             inside = abs(x - sx) < w / 2 + 0.8 and abs(y - sy) < h / 2 + 0.3
             assert not inside, "%s: the label %r sits on a cloud spot" % (name, label)
+
+
+def cloth_colour(scene, renderer):
+    """Average colour of a sprite's most colourful pixels, as Unity draws them (pixels times the tint)."""
+    import numpy as np
+    from PIL import Image
+    index = unity_scene.guid_index(ROOT)
+    texture = index[renderer.data["m_Sprite"]["guid"]]
+    pixels = np.asarray(Image.open(texture).convert("RGBA"), dtype=float)
+    seen = pixels[pixels[..., 3] > 0][:, :3]
+    spread = seen.max(axis=1) - seen.min(axis=1)
+    cloth = seen[spread >= np.percentile(spread, 75)]
+    tint = renderer.data["m_Color"]
+    return cloth.mean(axis=0) * [tint["r"], tint["g"], tint["b"]]
+
+
+@pytest.mark.parametrize("name", LEVEL_NAMES)
+def test_exit_flag_is_yellow(name):
+    scene = load(name)
+    exit_ = scene.behaviours("LevelExit")[0]
+    renderer = next(d for d in scene.components(scene.docs[exit_.owner]) if d.class_id == 212)
+    r, g, b = cloth_colour(scene, renderer)
+    assert r > 180 and g > 150 and b < 90 and abs(r - g) < 70, \
+        "%s: the flag is drawn (%d, %d, %d), not yellow" % (name, r, g, b)
+    tint = exit_.field("flagColour")
+    assert (tint["r"], tint["g"], tint["b"]) == (1, 1, 1), "LevelExit re-tints the flag at runtime"

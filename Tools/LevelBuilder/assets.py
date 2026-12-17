@@ -28,6 +28,9 @@ TILE_DIR = ROOT / "Assets/Tiles/Terrain"
 PIECES_DIR = ROOT / "Assets/Sprites/Level Pieces"
 SIGNPOST_PNG = PIECES_DIR / "signpost.png"
 STONE_PNG = PIECES_DIR / "stone_block.png"
+# the game's exit flag has green cloth; the plan's flags are yellow
+EXIT_FLAG_PNG = ROOT / "Assets/Sprites/Clouds/exit_flag.png"
+GOAL_FLAG_PNG = PIECES_DIR / "goal_flag.png"
 # the drive's rough dirt block (Other Tiles1, 192,96) has three colours; these turn it to grey stone
 STONE_COLOURS = {(34, 31, 25): (118, 112, 104), (49, 43, 38): (84, 78, 72), (78, 68, 61): (170, 162, 150)}
 
@@ -186,6 +189,7 @@ TEXTURES = [
     Texture(PLATFORMER / "Large Tent.png", TILE_PPU, (SpriteDef("tent_large", 0, 0, 96, 128, BOTTOM, trim=True),)),
     Texture(SIGNPOST_PNG, TILE_PPU, (SpriteDef("signpost", 0, 0, 32, 32, BOTTOM, trim=True),)),
     Texture(STONE_PNG, TILE_PPU, (SpriteDef("stone_block", 0, 0, 64, 64, CENTRE, border=(16, 16, 16, 16)),)),
+    Texture(GOAL_FLAG_PNG, 100.0, (SpriteDef("goal_flag", 0, 0, 128, 256, CENTRE),)),
 ]
 for _key, _path in BACKGROUND_FILES.items():
     _w, _h = Image.open(_path).size
@@ -392,9 +396,21 @@ def make_stone_block():
     _save_piece(Image.fromarray(block, "RGBA"), STONE_PNG)
 
 
+def make_goal_flag():
+    """The game's exit flag with its green cloth turned yellow, keeping the shading; the pole stays white."""
+    flag = np.array(Image.open(EXIT_FLAG_PNG).convert("RGBA")).astype(int)
+    r, g, b = flag[..., 0], flag[..., 1], flag[..., 2]
+    green = (g > r + 20) & (g > b + 20)
+    flag[green, 0] = np.minimum(255, g[green] * 115 // 100)
+    flag[green, 1] = g[green] * 95 // 100
+    flag[green, 2] = r[green] * 30 // 100
+    _save_piece(Image.fromarray(flag.astype(np.uint8), "RGBA"), GOAL_FLAG_PNG)
+
+
 def main():
     make_signpost()
     make_stone_block()
+    make_goal_flag()
     for texture in TEXTURES:
         write_texture_meta(texture)
     (ROOT / "Assets/Tiles").mkdir(exist_ok=True)

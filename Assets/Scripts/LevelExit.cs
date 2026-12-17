@@ -25,8 +25,8 @@ namespace CloudQuest
         [Tooltip("Optional water cycle checklist that has to be finished before the exit opens (World 3).")]
         [SerializeField] private WaterCycleTracker requires;
 
-        [Tooltip("Colour of the flag. The plan's exits are yellow.")]
-        [SerializeField] private Color flagColour = new Color(1f, 0.85f, 0.2f, 1f);
+        [Tooltip("Tint for the flag art. White keeps the art's own colour (the level flags are drawn yellow).")]
+        [SerializeField] private Color flagColour = Color.white;
 
         [Tooltip("How see-through the flag is while the exit is still locked.")]
         [SerializeField] private float lockedAlpha = 0.4f;

@@ -2032,7 +2032,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: baff67744fbf442492404b97b53d3299, type: 3}
+  m_Sprite: {fileID: -4347043778966224058, guid: d0d2459836531613d865f8d491088987, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 0.55}
   m_FlipX: 0
   m_FlipY: 0
@@ -2763,8 +2763,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: baff67744fbf442492404b97b53d3299, type: 3}
-  m_Color: {r: 1, g: 0.85, b: 0.2, a: 1}
+  m_Sprite: {fileID: -4347043778966224058, guid: d0d2459836531613d865f8d491088987, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2840,7 +2840,7 @@ MonoBehaviour:
   advanceToNextLevel: 1
   pauseBeforeAdvancing: 1.2
   requires: {fileID: 0}
-  flagColour: {r: 1, g: 0.85, b: 0.2, a: 1}
+  flagColour: {r: 1, g: 1, b: 1, a: 1}
   lockedAlpha: 0.4
 
 --- !u!1 &3591827132235341513
