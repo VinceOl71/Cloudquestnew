@@ -112,3 +112,9 @@ Tools/Verify/**/bin/
 Tools/Verify/**/obj/
 Tools/Verify/.build/
 !Tools/Verify/**/*.csproj
+
+# Level builder caches
+Tools/LevelBuilder/__pycache__/
+Tools/LevelBuilder/**/__pycache__/
+Tools/LevelBuilder/.pytest_cache/
+.pytest_cache/

@@ -3,14 +3,23 @@ guid: 3b922317aa51ecd4b999d22a0bd4b931
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3817505455516927496
-    second: GandalfHardcore Water Tiles sheet_0
+      213: 6791322789674792485
+    second: water_top
   - first:
-      213: 8185558193274274988
-    second: GandalfHardcore Water Tiles sheet_1
+      213: -6598869241171484481
+    second: water_top_2
   - first:
-      213: 1697198551949679829
-    second: GandalfHardcore Water Tiles sheet_2
+      213: -8186883043172950473
+    second: water_mid
+  - first:
+      213: -7691224470913840088
+    second: water_mid_2
+  - first:
+      213: 5882503898220981909
+    second: water
+  - first:
+      213: 8357244144944124547
+    second: water_body
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -43,7 +52,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -54,10 +63,10 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -81,7 +90,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -94,7 +103,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -106,67 +115,133 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: GandalfHardcore Water Tiles sheet_0
+      name: water_top
       rect:
         serializedVersion: 2
         x: 0
-        y: 127
-        width: 160
-        height: 62
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 176
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 806c33c5cf08af430800000000000000
-      internalID: 3817505455516927496
+      spriteID: 526b4916810af3e50800000000000000
+      internalID: 6791322789674792485
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Water Tiles sheet_1
+      name: water_top_2
       rect:
         serializedVersion: 2
-        x: 0
-        y: 63
-        width: 160
-        height: 62
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 16
+        y: 176
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ca4c66ecec1f89170800000000000000
-      internalID: 8185558193274274988
+      spriteID: fb0e8b0336b1c64a0800000000000000
+      internalID: -6598869241171484481
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Water Tiles sheet_2
+      name: water_mid
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 160
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 160
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5dc94424719ad8710800000000000000
-      internalID: 1697198551949679829
+      spriteID: 73ed10a8f39526e80800000000000000
+      internalID: -8186883043172950473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_mid_2
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 160
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c8363f718434590800000000000000
+      internalID: -7691224470913840088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 16
+        height: 16
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eef4be02ad2a150800000000000000
+      internalID: 5882503898220981909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: water_body
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 32
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 32}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3829b907545eaf370800000000000000
+      internalID: 8357244144944124547
       vertices: []
       indices: 
       edges: []
@@ -185,9 +260,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      GandalfHardcore Water Tiles sheet_0: 3817505455516927496
-      GandalfHardcore Water Tiles sheet_1: 8185558193274274988
-      GandalfHardcore Water Tiles sheet_2: 1697198551949679829
+      water: 5882503898220981909
+      water_body: 8357244144944124547
+      water_mid: -8186883043172950473
+      water_mid_2: -7691224470913840088
+      water_top: 6791322789674792485
+      water_top_2: -6598869241171484481
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
