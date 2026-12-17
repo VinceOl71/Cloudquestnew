@@ -16,23 +16,39 @@ python3 -m pytest Tools/LevelBuilder -q            # check the scenes
 
 | File | What it does |
 | --- | --- |
-| `assets.py` | Slices the drive folder's tiles, props and backgrounds; writes their `.meta` files and the Tile assets in `Assets/Tiles/Terrain`. |
-| `levels/kit.py` | The parts every level uses: camera, background, player, level controller, exit flag, signs, cloud spots, props, terrain. |
-| `levels/world1.py` … | One function per level. Each lays out its terrain in world units and returns the obstacles the checks test. |
+| `assets.py` | Slices the drive folder's tiles, props and backgrounds; writes their `.meta` files, the Tile assets in `Assets/Tiles/Terrain`, and two images made from drive pixels in `Assets/Sprites/Level Pieces` (the signpost and the grey stone block). |
+| `levels/kit.py` | The parts every level uses: camera, background, player, level controller, exit flag, signs, cloud spots, props, terrain, and the level pieces (gate, rock, soil hole, riverbank soil, planting spot, water, sun, raft, wind, checkpoint, storm track). |
+| `levels/world1.py` … `world4.py` | One function per level, two per world. Each lays out its terrain in world units and returns the obstacles the checks test. |
+| `build.py` | Writes the eight scenes, the build order, and the level pieces as prefabs in `Assets/Prefabs/Level Pieces`. |
 | `terrain.py` | Turns blocks, thin platforms and water into tiles, picking edge and corner tiles from the neighbours. |
 | `scene.py` | Writes Unity's scene YAML. |
 | `template.py` | Copies the camera, light and player from `template/Level1.unity` (the old first level). |
 | `unity_scene.py` | Reads a scene file back for the checks and the previews. |
 | `cloud_geometry.py` | Where a cloud's deck ends up on its spot, ported from `Cloud.cs`. |
 | `render.py` | Draws previews into `previews/`. |
-| `test_levels.py` | The checks: references resolve, one player, flag and level controller, each obstacle needs its cloud, falls respawn, 2–3 screens wide. |
+| `test_levels.py` | The checks: references resolve, one player, flag and level controller, each obstacle needs its cloud, falls respawn, 2–3 screens wide, labels in view, and one check per level for what it teaches (the plateau gate, soil from the rock, the riverbank reset, the water-cycle checklist, the lake and raft, the storm signals). |
+| `test_assets.py` | Checks the drive art is sliced on the 16 px grid and imported crisp. |
 
 ## Editing a level
 
-Change its function in `levels/`, run `build.py`, then the tests and a preview.
-A level edited in Unity's editor is overwritten the next time `build.py`
-writes it: either keep editing in Unity from then on, or make the change in
-the builder.
+**From now on, edit the levels in Unity.** The eight scenes and the ten
+prefabs were written by this builder because Unity could not run where they
+were made. Rerunning `build.py` overwrites every scene and prefab, and any
+change made in Unity's editor is lost. Use the builder again only if you
+decide to make every change here instead.
+
+To change a level in the builder: edit its function in `levels/`, run
+`build.py`, then the tests and a preview.
+
+The terrain is painted on Tilemaps (`Grid` > `Terrain`, `Water`), so you can
+repaint it in Unity with the Tile Palette, using the tiles in
+`Assets/Tiles/Terrain`. `TerrainColliders` rebuilds the terrain's collider
+when the level starts. The level pieces in `Assets/Prefabs/Level Pieces` can
+be dragged into any level; set the one or two fields each needs (for example
+a gate's sign, or a soil hole's rock).
+
+The previews show the whole level at once. In the game the background
+follows the camera, so a preview's background changes at each screen edge.
 
 Units: one tile is 0.5 world units, so every terrain edge sits on a multiple
 of 0.5. The camera rests at y = 0 and shows 4 units above and below. Most
