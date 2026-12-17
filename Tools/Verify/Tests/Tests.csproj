@@ -16,6 +16,9 @@
     <!-- Pure-logic game sources -->
     <Compile Include="../../../Assets/Scripts/CloudScience.cs" />
     <Compile Include="../../../Assets/Scripts/CloudCurriculum.cs" />
+    <Compile Include="../../../Assets/Scripts/LevelMessages.cs" />
+    <Compile Include="../../../Assets/Scripts/WaterCycle.cs" />
+    <Compile Include="../../../Assets/Scripts/StormScience.cs" />
     <!-- Tests -->
     <Compile Include="*.cs" />
   </ItemGroup>
