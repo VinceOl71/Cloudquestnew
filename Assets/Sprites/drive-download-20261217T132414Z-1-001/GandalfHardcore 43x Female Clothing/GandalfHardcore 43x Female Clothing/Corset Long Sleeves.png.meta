@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: b7377b6ecb48ac844aaf6b9205ba41f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8439568142953044194
+    second: Corset Long Sleeves_0
+  - first:
+      213: 1273158676312768223
+    second: Corset Long Sleeves_1
+  - first:
+      213: 1928185486080682618
+    second: Corset Long Sleeves_2
+  - first:
+      213: 2710131407169753808
+    second: Corset Long Sleeves_3
+  - first:
+      213: -4554589000887170068
+    second: Corset Long Sleeves_4
+  - first:
+      213: -5508275139393977620
+    second: Corset Long Sleeves_5
+  - first:
+      213: -2120084338176421787
+    second: Corset Long Sleeves_6
+  - first:
+      213: 2261958462909958514
+    second: Corset Long Sleeves_7
+  - first:
+      213: -7721809303003941092
+    second: Corset Long Sleeves_8
+  - first:
+      213: 8192625941341841711
+    second: Corset Long Sleeves_9
+  - first:
+      213: 5956310855115531704
+    second: Corset Long Sleeves_10
+  - first:
+      213: -5326966846857941252
+    second: Corset Long Sleeves_11
+  - first:
+      213: 1914840916767397396
+    second: Corset Long Sleeves_12
+  - first:
+      213: 4778683352756279250
+    second: Corset Long Sleeves_13
+  - first:
+      213: 5236151921117267918
+    second: Corset Long Sleeves_14
+  - first:
+      213: -7158612173488919711
+    second: Corset Long Sleeves_15
+  - first:
+      213: -6999125707666885834
+    second: Corset Long Sleeves_16
+  - first:
+      213: 4969473757448791098
+    second: Corset Long Sleeves_17
+  - first:
+      213: -2187468743949637439
+    second: Corset Long Sleeves_18
+  - first:
+      213: 2076353943067658211
+    second: Corset Long Sleeves_19
+  - first:
+      213: 8441251758610446276
+    second: Corset Long Sleeves_20
+  - first:
+      213: 3531303949448834519
+    second: Corset Long Sleeves_21
+  - first:
+      213: 3293712249811995149
+    second: Corset Long Sleeves_22
+  - first:
+      213: 6352589113716046912
+    second: Corset Long Sleeves_23
+  - first:
+      213: 6380550812357131934
+    second: Corset Long Sleeves_24
+  - first:
+      213: 8951851503106474835
+    second: Corset Long Sleeves_25
+  - first:
+      213: 8205906330909911352
+    second: Corset Long Sleeves_26
+  - first:
+      213: -7334661747166425614
+    second: Corset Long Sleeves_27
+  - first:
+      213: -9013301603802889334
+    second: Corset Long Sleeves_28
+  - first:
+      213: -7510939399830002260
+    second: Corset Long Sleeves_29
+  - first:
+      213: 7184253021351119906
+    second: Corset Long Sleeves_30
+  - first:
+      213: 2817871413521465485
+    second: Corset Long Sleeves_31
+  - first:
+      213: -1750633768960508918
+    second: Corset Long Sleeves_32
+  - first:
+      213: -5219558952430374830
+    second: Corset Long Sleeves_33
+  - first:
+      213: 1885544478349132337
+    second: Corset Long Sleeves_34
+  - first:
+      213: -6615620201633283457
+    second: Corset Long Sleeves_35
+  - first:
+      213: 1083987458744055901
+    second: Corset Long Sleeves_36
+  - first:
+      213: 762979041692714840
+    second: Corset Long Sleeves_37
+  - first:
+      213: -7721276925372472391
+    second: Corset Long Sleeves_38
+  - first:
+      213: 899471952894503134
+    second: Corset Long Sleeves_39
+  - first:
+      213: 2691800048002963109
+    second: Corset Long Sleeves_40
+  - first:
+      213: 2692543052403157263
+    second: Corset Long Sleeves_41
+  - first:
+      213: 6849913089879711537
+    second: Corset Long Sleeves_42
+  - first:
+      213: 629264255667025813
+    second: Corset Long Sleeves_43
+  - first:
+      213: -8275901861413920580
+    second: Corset Long Sleeves_44
+  - first:
+      213: 2720691003970145769
+    second: Corset Long Sleeves_45
+  - first:
+      213: -824636677812465369
+    second: Corset Long Sleeves_46
+  - first:
+      213: 3787657414676146083
+    second: Corset Long Sleeves_47
+  - first:
+      213: -527508676452553897
+    second: Corset Long Sleeves_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Corset Long Sleeves_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e85b62e28e5f1570800000000000000
+      internalID: 8439568142953044194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde3454121b2ba110800000000000000
+      internalID: 1273158676312768223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a27eecb7a42ca10800000000000000
+      internalID: 1928185486080682618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d29bfae7225c9520800000000000000
+      internalID: 2710131407169753808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb08385f69dac0c0800000000000000
+      internalID: -4554589000887170068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce28e4fd1fcae83b0800000000000000
+      internalID: -5508275139393977620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5601021f682f392e0800000000000000
+      internalID: -2120084338176421787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 334
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279cf66dc37146f10800000000000000
+      internalID: 2261958462909958514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17b42fc95f96d490800000000000000
+      internalID: -7721809303003941092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29a45323ed02b170800000000000000
+      internalID: 8192625941341841711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5e6f23a2119a250800000000000000
+      internalID: 5956310855115531704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 334
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfeefb250efc216b0800000000000000
+      internalID: -5326966846857941252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416dd452ba1e29a10800000000000000
+      internalID: 1914840916767397396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 271
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d75c17d03b415240800000000000000
+      internalID: 4778683352756279250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 273
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec78c201e6c8aa840800000000000000
+      internalID: 5236151921117267918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 270
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16be76af72087ac90800000000000000
+      internalID: -7158612173488919711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633f538704c1ede90800000000000000
+      internalID: -6999125707666885834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a346c519d0e17f440800000000000000
+      internalID: 4969473757448791098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8ac9f54cc84a1e0800000000000000
+      internalID: -2187468743949637439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 270
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7878409e0b0dc10800000000000000
+      internalID: 2076353943067658211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7fd9330c9552570800000000000000
+      internalID: 8441251758610446276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dde4dc7b36b10130800000000000000
+      internalID: 3531303949448834519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a856227dd95bd20800000000000000
+      internalID: 3293712249811995149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cfe07342ee82850800000000000000
+      internalID: 6352589113716046912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 209
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e70e188254c8850800000000000000
+      internalID: 6380550812357131934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35345bc538d5b3c70800000000000000
+      internalID: 8951851503106474835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839a30ac45c31e170800000000000000
+      internalID: 8205906330909911352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_27
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdcf7c600c063a90800000000000000
+      internalID: -7334661747166425614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_28
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83ced322f15ae280800000000000000
+      internalID: -9013301603802889334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_29
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5a5a71968c3c790800000000000000
+      internalID: -7510939399830002260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c09222f0893b360800000000000000
+      internalID: 7184253021351119906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80cca1fe171b1720800000000000000
+      internalID: 2817871413521465485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_32
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c3e45ccdf74b7e0800000000000000
+      internalID: -1750633768960508918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_33
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2507d2489c66097b0800000000000000
+      internalID: -5219558952430374830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_34
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 78
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132033886bcca2a10800000000000000
+      internalID: 1885544478349132337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_35
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7200c84a789034a0800000000000000
+      internalID: -6615620201633283457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58fa6bb9d81b0f00800000000000000
+      internalID: 1083987458744055901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_37
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 78
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857892f5565a69a00800000000000000
+      internalID: 762979041692714840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_38
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 78
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3e0c2ab8388d490800000000000000
+      internalID: -7721276925372472391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_39
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed824bdb9f09b7c00800000000000000
+      internalID: 899471952894503134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_40
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a69893c1e13b5520800000000000000
+      internalID: 2691800048002963109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_41
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09afe4f3a5dd5520800000000000000
+      internalID: 2692543052403157263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_42
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f1490b9a7cf0f50800000000000000
+      internalID: 6849913089879711537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_43
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59732eca1889bb800800000000000000
+      internalID: 629264255667025813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0ed6aca17162d80800000000000000
+      internalID: -8275901861413920580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 4
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edcd33ad06d1c520800000000000000
+      internalID: 2720691003970145769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_46
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721da368f4d4e84f0800000000000000
+      internalID: -824636677812465369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_47
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 0
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a765acc956709430800000000000000
+      internalID: 3787657414676146083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Corset Long Sleeves_48
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75beb1457a9eda8f0800000000000000
+      internalID: -527508676452553897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Corset Long Sleeves_0: 8439568142953044194
+      Corset Long Sleeves_1: 1273158676312768223
+      Corset Long Sleeves_10: 5956310855115531704
+      Corset Long Sleeves_11: -5326966846857941252
+      Corset Long Sleeves_12: 1914840916767397396
+      Corset Long Sleeves_13: 4778683352756279250
+      Corset Long Sleeves_14: 5236151921117267918
+      Corset Long Sleeves_15: -7158612173488919711
+      Corset Long Sleeves_16: -6999125707666885834
+      Corset Long Sleeves_17: 4969473757448791098
+      Corset Long Sleeves_18: -2187468743949637439
+      Corset Long Sleeves_19: 2076353943067658211
+      Corset Long Sleeves_2: 1928185486080682618
+      Corset Long Sleeves_20: 8441251758610446276
+      Corset Long Sleeves_21: 3531303949448834519
+      Corset Long Sleeves_22: 3293712249811995149
+      Corset Long Sleeves_23: 6352589113716046912
+      Corset Long Sleeves_24: 6380550812357131934
+      Corset Long Sleeves_25: 8951851503106474835
+      Corset Long Sleeves_26: 8205906330909911352
+      Corset Long Sleeves_27: -7334661747166425614
+      Corset Long Sleeves_28: -9013301603802889334
+      Corset Long Sleeves_29: -7510939399830002260
+      Corset Long Sleeves_3: 2710131407169753808
+      Corset Long Sleeves_30: 7184253021351119906
+      Corset Long Sleeves_31: 2817871413521465485
+      Corset Long Sleeves_32: -1750633768960508918
+      Corset Long Sleeves_33: -5219558952430374830
+      Corset Long Sleeves_34: 1885544478349132337
+      Corset Long Sleeves_35: -6615620201633283457
+      Corset Long Sleeves_36: 1083987458744055901
+      Corset Long Sleeves_37: 762979041692714840
+      Corset Long Sleeves_38: -7721276925372472391
+      Corset Long Sleeves_39: 899471952894503134
+      Corset Long Sleeves_4: -4554589000887170068
+      Corset Long Sleeves_40: 2691800048002963109
+      Corset Long Sleeves_41: 2692543052403157263
+      Corset Long Sleeves_42: 6849913089879711537
+      Corset Long Sleeves_43: 629264255667025813
+      Corset Long Sleeves_44: -8275901861413920580
+      Corset Long Sleeves_45: 2720691003970145769
+      Corset Long Sleeves_46: -824636677812465369
+      Corset Long Sleeves_47: 3787657414676146083
+      Corset Long Sleeves_48: -527508676452553897
+      Corset Long Sleeves_5: -5508275139393977620
+      Corset Long Sleeves_6: -2120084338176421787
+      Corset Long Sleeves_7: 2261958462909958514
+      Corset Long Sleeves_8: -7721809303003941092
+      Corset Long Sleeves_9: 8192625941341841711
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 4f8e831dc175c0a428affe3f74bbbb19
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2148773357193070551
+    second: Bronze Sword_0
+  - first:
+      213: -4547115741563895594
+    second: Bronze Sword_1
+  - first:
+      213: 1351259440962868431
+    second: Bronze Sword_2
+  - first:
+      213: -8341247210674945613
+    second: Bronze Sword_3
+  - first:
+      213: 7556944592105378724
+    second: Bronze Sword_4
+  - first:
+      213: -6330040974410544478
+    second: Bronze Sword_5
+  - first:
+      213: 7185177386479517410
+    second: Bronze Sword_6
+  - first:
+      213: 7138170414508783128
+    second: Bronze Sword_7
+  - first:
+      213: 8775576408110522800
+    second: Bronze Sword_8
+  - first:
+      213: -4125505843621047712
+    second: Bronze Sword_9
+  - first:
+      213: 2409291425066294851
+    second: Bronze Sword_10
+  - first:
+      213: 2845477639963297039
+    second: Bronze Sword_11
+  - first:
+      213: -4689301752903077445
+    second: Bronze Sword_12
+  - first:
+      213: 3785708989885768543
+    second: Bronze Sword_13
+  - first:
+      213: 4734975750837672752
+    second: Bronze Sword_14
+  - first:
+      213: -1730853419763824433
+    second: Bronze Sword_15
+  - first:
+      213: 5658104716193662964
+    second: Bronze Sword_16
+  - first:
+      213: 3666568658159992843
+    second: Bronze Sword_17
+  - first:
+      213: 7869911185345893591
+    second: Bronze Sword_18
+  - first:
+      213: 2764691322895856005
+    second: Bronze Sword_19
+  - first:
+      213: -1237824677321000623
+    second: Bronze Sword_20
+  - first:
+      213: 7180372342443158193
+    second: Bronze Sword_21
+  - first:
+      213: -6307035952315154980
+    second: Bronze Sword_22
+  - first:
+      213: 6058286682367927096
+    second: Bronze Sword_23
+  - first:
+      213: 5575658444517055743
+    second: Bronze Sword_24
+  - first:
+      213: -8804274892128642771
+    second: Bronze Sword_25
+  - first:
+      213: 2523825918638880827
+    second: Bronze Sword_26
+  - first:
+      213: 2372641739174149333
+    second: Bronze Sword_27
+  - first:
+      213: -569485533176973306
+    second: Bronze Sword_28
+  - first:
+      213: -4323518770253172194
+    second: Bronze Sword_29
+  - first:
+      213: 7830864345085928252
+    second: Bronze Sword_30
+  - first:
+      213: -8639548599426484545
+    second: Bronze Sword_31
+  - first:
+      213: -3024015558042456666
+    second: Bronze Sword_32
+  - first:
+      213: 7563418543862227392
+    second: Bronze Sword_33
+  - first:
+      213: -9095959729735560294
+    second: Bronze Sword_34
+  - first:
+      213: 7064698606302084354
+    second: Bronze Sword_35
+  - first:
+      213: -323184002838785827
+    second: Bronze Sword_36
+  - first:
+      213: -3959883097938726254
+    second: Bronze Sword_37
+  - first:
+      213: 3807948204090749317
+    second: Bronze Sword_38
+  - first:
+      213: -7220637631787087651
+    second: Bronze Sword_39
+  - first:
+      213: 7340807444153881039
+    second: Bronze Sword_40
+  - first:
+      213: 7803493944220807500
+    second: Bronze Sword_41
+  - first:
+      213: 668189965607475673
+    second: Bronze Sword_42
+  - first:
+      213: -2225282201004036350
+    second: Bronze Sword_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bronze Sword_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 389
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928fead24060e22e0800000000000000
+      internalID: -2148773357193070551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 390
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d04f7f135665e0c0800000000000000
+      internalID: -4547115741563895594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_2
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 391
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc41cf16d43a0c210800000000000000
+      internalID: 1351259440962868431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_3
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 390
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b180001bdfed3c80800000000000000
+      internalID: -8341247210674945613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_4
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 390
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a310cf6119afd860800000000000000
+      internalID: 7556944592105378724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_5
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 331
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa8792954d2728a0800000000000000
+      internalID: -6330040974410544478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 332
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eef749a3c0e6b360800000000000000
+      internalID: 7185177386479517410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_7
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 332
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816bffe1c20ef0360800000000000000
+      internalID: 7138170414508783128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_8
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 333
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1e9b88f3c19c970800000000000000
+      internalID: 8775576408110522800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_9
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 331
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0625b280b424fb6c0800000000000000
+      internalID: -4125505843621047712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_10
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 331
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e987f39c58f6120800000000000000
+      internalID: 2409291425066294851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_11
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 333
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05445a66da2d7720800000000000000
+      internalID: 2845477639963297039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_12
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 333
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1789596e04ceeb0800000000000000
+      internalID: -4689301752903077445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_13
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 270
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53e42dc44a898430800000000000000
+      internalID: 3785708989885768543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 269
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b94c0cb5306b140800000000000000
+      internalID: 4734975750837672752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_15
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 268
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc805b43cf5caf7e0800000000000000
+      internalID: -1730853419763824433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 269
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f78faee240a58e40800000000000000
+      internalID: 5658104716193662964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 269
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00053ea4c442e230800000000000000
+      internalID: 3666568658159992843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_18
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 268
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d45a68c68a873d60800000000000000
+      internalID: 7869911185345893591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_19
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 269
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581ffc63c182e5620800000000000000
+      internalID: 2764691322895856005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_20
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 269
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159b116a30d52dee0800000000000000
+      internalID: -1237824677321000623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_21
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 204
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba2d5a2a9ec5a360800000000000000
+      internalID: 7180372342443158193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 204
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd33aca738e878a0800000000000000
+      internalID: -6307035952315154980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_23
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 204
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8332502b3ab531450800000000000000
+      internalID: 6058286682367927096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_24
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 204
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc985e60d7b06d40800000000000000
+      internalID: 5575658444517055743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_25
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 170
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2918c5f1aee0d580800000000000000
+      internalID: -8804274892128642771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_26
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 170
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38f46b1d4e660320800000000000000
+      internalID: 2523825918638880827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 170
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc7dba47115de020800000000000000
+      internalID: 2372641739174149333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_28
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 170
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6083342cce7c818f0800000000000000
+      internalID: -569485533176973306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_29
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 104
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12735fd596cff3c0800000000000000
+      internalID: -4323518770253172194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 102
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c336e15d1a1dcac60800000000000000
+      internalID: 7830864345085928252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_31
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 102
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6f577b2582a1880800000000000000
+      internalID: -8639548599426484545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 81
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adef933fd98806d0800000000000000
+      internalID: -3024015558042456666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1a28ac719a6f860800000000000000
+      internalID: 7563418543862227392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_34
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 69
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a939ad971d8a4c180800000000000000
+      internalID: -9095959729735560294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 72
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d35d9b3f9da0260800000000000000
+      internalID: 7064698606302084354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_36
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 5
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd094b99cd1d38bf0800000000000000
+      internalID: -323184002838785827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_37
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 6
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292f9438d4bab09c0800000000000000
+      internalID: -3959883097938726254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_38
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5817aeb57bc88d430800000000000000
+      internalID: 3807948204090749317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_39
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8438994542bcb90800000000000000
+      internalID: -7220637631787087651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_40
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1d5592a79cfd560800000000000000
+      internalID: 7340807444153881039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c417138c5649b4c60800000000000000
+      internalID: 7803493944220807500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_42
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d99386cb33e54900800000000000000
+      internalID: 668189965607475673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Sword_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fa724d0a53e11e0800000000000000
+      internalID: -2225282201004036350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bronze Sword_0: -2148773357193070551
+      Bronze Sword_1: -4547115741563895594
+      Bronze Sword_10: 2409291425066294851
+      Bronze Sword_11: 2845477639963297039
+      Bronze Sword_12: -4689301752903077445
+      Bronze Sword_13: 3785708989885768543
+      Bronze Sword_14: 4734975750837672752
+      Bronze Sword_15: -1730853419763824433
+      Bronze Sword_16: 5658104716193662964
+      Bronze Sword_17: 3666568658159992843
+      Bronze Sword_18: 7869911185345893591
+      Bronze Sword_19: 2764691322895856005
+      Bronze Sword_2: 1351259440962868431
+      Bronze Sword_20: -1237824677321000623
+      Bronze Sword_21: 7180372342443158193
+      Bronze Sword_22: -6307035952315154980
+      Bronze Sword_23: 6058286682367927096
+      Bronze Sword_24: 5575658444517055743
+      Bronze Sword_25: -8804274892128642771
+      Bronze Sword_26: 2523825918638880827
+      Bronze Sword_27: 2372641739174149333
+      Bronze Sword_28: -569485533176973306
+      Bronze Sword_29: -4323518770253172194
+      Bronze Sword_3: -8341247210674945613
+      Bronze Sword_30: 7830864345085928252
+      Bronze Sword_31: -8639548599426484545
+      Bronze Sword_32: -3024015558042456666
+      Bronze Sword_33: 7563418543862227392
+      Bronze Sword_34: -9095959729735560294
+      Bronze Sword_35: 7064698606302084354
+      Bronze Sword_36: -323184002838785827
+      Bronze Sword_37: -3959883097938726254
+      Bronze Sword_38: 3807948204090749317
+      Bronze Sword_39: -7220637631787087651
+      Bronze Sword_4: 7556944592105378724
+      Bronze Sword_40: 7340807444153881039
+      Bronze Sword_41: 7803493944220807500
+      Bronze Sword_42: 668189965607475673
+      Bronze Sword_43: -2225282201004036350
+      Bronze Sword_5: -6330040974410544478
+      Bronze Sword_6: 7185177386479517410
+      Bronze Sword_7: 7138170414508783128
+      Bronze Sword_8: 8775576408110522800
+      Bronze Sword_9: -4125505843621047712
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

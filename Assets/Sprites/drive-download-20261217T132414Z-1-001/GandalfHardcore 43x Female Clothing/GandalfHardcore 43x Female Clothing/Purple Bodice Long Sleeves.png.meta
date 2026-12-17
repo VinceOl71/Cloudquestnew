@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 1192c497697de8b4eb5a011ee8c42cf1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2772699616030500758
+    second: Purple Bodice Long Sleeves_0
+  - first:
+      213: -3743443139765631008
+    second: Purple Bodice Long Sleeves_1
+  - first:
+      213: 5319227422545932890
+    second: Purple Bodice Long Sleeves_2
+  - first:
+      213: 8125745469165746038
+    second: Purple Bodice Long Sleeves_3
+  - first:
+      213: -8874466486686662114
+    second: Purple Bodice Long Sleeves_4
+  - first:
+      213: -6072466319642986355
+    second: Purple Bodice Long Sleeves_5
+  - first:
+      213: 8419315264521003078
+    second: Purple Bodice Long Sleeves_6
+  - first:
+      213: 1449802693316984646
+    second: Purple Bodice Long Sleeves_7
+  - first:
+      213: 2647682291742673652
+    second: Purple Bodice Long Sleeves_8
+  - first:
+      213: -4728459684084452954
+    second: Purple Bodice Long Sleeves_9
+  - first:
+      213: -5912830172836648620
+    second: Purple Bodice Long Sleeves_10
+  - first:
+      213: -2274682840797871495
+    second: Purple Bodice Long Sleeves_11
+  - first:
+      213: -8456704892167602477
+    second: Purple Bodice Long Sleeves_12
+  - first:
+      213: -7642698025620625598
+    second: Purple Bodice Long Sleeves_13
+  - first:
+      213: -6079850211716833260
+    second: Purple Bodice Long Sleeves_14
+  - first:
+      213: 4359248289435816453
+    second: Purple Bodice Long Sleeves_15
+  - first:
+      213: -395283289955600693
+    second: Purple Bodice Long Sleeves_16
+  - first:
+      213: 9031093477579614412
+    second: Purple Bodice Long Sleeves_17
+  - first:
+      213: 4372251046891824467
+    second: Purple Bodice Long Sleeves_18
+  - first:
+      213: -9144419588912328897
+    second: Purple Bodice Long Sleeves_19
+  - first:
+      213: -2335313861315722798
+    second: Purple Bodice Long Sleeves_20
+  - first:
+      213: 7073729136594812536
+    second: Purple Bodice Long Sleeves_21
+  - first:
+      213: -6457468376002855996
+    second: Purple Bodice Long Sleeves_22
+  - first:
+      213: 2297928263436758797
+    second: Purple Bodice Long Sleeves_23
+  - first:
+      213: 6235752711842269208
+    second: Purple Bodice Long Sleeves_24
+  - first:
+      213: 3823366549666246602
+    second: Purple Bodice Long Sleeves_25
+  - first:
+      213: -6666523302663958141
+    second: Purple Bodice Long Sleeves_26
+  - first:
+      213: -2641152682911846961
+    second: Purple Bodice Long Sleeves_27
+  - first:
+      213: 275646441168584269
+    second: Purple Bodice Long Sleeves_28
+  - first:
+      213: -6777547770755845715
+    second: Purple Bodice Long Sleeves_29
+  - first:
+      213: 4151479931512332847
+    second: Purple Bodice Long Sleeves_30
+  - first:
+      213: 8824945555341152416
+    second: Purple Bodice Long Sleeves_31
+  - first:
+      213: -175219414770414998
+    second: Purple Bodice Long Sleeves_32
+  - first:
+      213: 928599601943962019
+    second: Purple Bodice Long Sleeves_33
+  - first:
+      213: -7294463080152444361
+    second: Purple Bodice Long Sleeves_34
+  - first:
+      213: 3139571486321299939
+    second: Purple Bodice Long Sleeves_35
+  - first:
+      213: 6210572089815555006
+    second: Purple Bodice Long Sleeves_36
+  - first:
+      213: 5993543241806619998
+    second: Purple Bodice Long Sleeves_37
+  - first:
+      213: -29971609061906378
+    second: Purple Bodice Long Sleeves_38
+  - first:
+      213: -7025995775390548840
+    second: Purple Bodice Long Sleeves_39
+  - first:
+      213: -8194252303350223321
+    second: Purple Bodice Long Sleeves_40
+  - first:
+      213: 5561593835778034340
+    second: Purple Bodice Long Sleeves_41
+  - first:
+      213: -4163183284639175763
+    second: Purple Bodice Long Sleeves_42
+  - first:
+      213: -937925339956923139
+    second: Purple Bodice Long Sleeves_43
+  - first:
+      213: 754274423580512023
+    second: Purple Bodice Long Sleeves_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68d3adb3646589d0800000000000000
+      internalID: -2772699616030500758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e785694c4e9c0cc0800000000000000
+      internalID: -3743443139765631008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52fd588821b1d940800000000000000
+      internalID: 5319227422545932890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6773dd0c37274c070800000000000000
+      internalID: 8125745469165746038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12cee1dfbf87d480800000000000000
+      internalID: -8874466486686662114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88f72b3e044abba0800000000000000
+      internalID: -6072466319642986355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6406cc920aa67d470800000000000000
+      internalID: 8419315264521003078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 335
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f30914edbbe1410800000000000000
+      internalID: 1449802693316984646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa0a6d24057eb420800000000000000
+      internalID: 2647682291742673652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1f36348f2216eb0800000000000000
+      internalID: -4728459684084452954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4592cda094861fda0800000000000000
+      internalID: -5912830172836648620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 335
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97201911204be60e0800000000000000
+      internalID: -2274682840797871495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3deba04c4bfb3aa80800000000000000
+      internalID: -8456704892167602477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247ad4173aeafe590800000000000000
+      internalID: -7642698025620625598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410e803e17800aba0800000000000000
+      internalID: -6079850211716833260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5021d8319392f7c30800000000000000
+      internalID: 4359248289435816453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc67c8c21fba38af0800000000000000
+      internalID: -395283289955600693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8ea784ba3e45d70800000000000000
+      internalID: 9031093477579614412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35521d6792b5dac30800000000000000
+      internalID: 4372251046891824467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fc1c545de781180800000000000000
+      internalID: -9144419588912328897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d10b398a6c479fd0800000000000000
+      internalID: -2335313861315722798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 209
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e7018eb2fea2260800000000000000
+      internalID: 7073729136594812536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 209
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbf704a9b67266a0800000000000000
+      internalID: -6457468376002855996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 209
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f6a75a491e3ef10800000000000000
+      internalID: 2297928263436758797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 209
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81889809d08d98650800000000000000
+      internalID: 6235752711842269208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 143
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfa7feae935f0530800000000000000
+      internalID: 3823366549666246602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_26
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 143
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381d9d18060cb73a0800000000000000
+      internalID: -6666523302663958141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_27
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 143
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd2879d0adb85bd0800000000000000
+      internalID: -2641152682911846961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_28
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 143
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e34715afa43d300800000000000000
+      internalID: 275646441168584269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da17bd3263051f1a0800000000000000
+      internalID: -6777547770755845715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 78
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22a4f190050d9930800000000000000
+      internalID: 4151479931512332847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0954cd931887a70800000000000000
+      internalID: 8824945555341152416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a8bd0eede719df0800000000000000
+      internalID: -175219414770414998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 78
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a160740b6c03ec00800000000000000
+      internalID: 928599601943962019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_34
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 78
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732df40f97cd4ca90800000000000000
+      internalID: -7294463080152444361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e15025f1aff19b20800000000000000
+      internalID: 3139571486321299939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb59612962603650800000000000000
+      internalID: 6210572089815555006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55a3d1c2d75d2350800000000000000
+      internalID: 5993543241806619998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638a488faf4859ff0800000000000000
+      internalID: -29971609061906378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c737e4116ae7e90800000000000000
+      internalID: -7025995775390548840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_40
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e22e2f1fa284e80800000000000000
+      internalID: -8194252303350223321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_41
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 5
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa4d868020ce2d40800000000000000
+      internalID: 5561593835778034340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabec303cd66936c0800000000000000
+      internalID: -4163183284639175763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_43
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4b7066fd1dbf2f0800000000000000
+      internalID: -937925339956923139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple Bodice Long Sleeves_44
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fcda88798b77a00800000000000000
+      internalID: 754274423580512023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple Bodice Long Sleeves_0: -2772699616030500758
+      Purple Bodice Long Sleeves_1: -3743443139765631008
+      Purple Bodice Long Sleeves_10: -5912830172836648620
+      Purple Bodice Long Sleeves_11: -2274682840797871495
+      Purple Bodice Long Sleeves_12: -8456704892167602477
+      Purple Bodice Long Sleeves_13: -7642698025620625598
+      Purple Bodice Long Sleeves_14: -6079850211716833260
+      Purple Bodice Long Sleeves_15: 4359248289435816453
+      Purple Bodice Long Sleeves_16: -395283289955600693
+      Purple Bodice Long Sleeves_17: 9031093477579614412
+      Purple Bodice Long Sleeves_18: 4372251046891824467
+      Purple Bodice Long Sleeves_19: -9144419588912328897
+      Purple Bodice Long Sleeves_2: 5319227422545932890
+      Purple Bodice Long Sleeves_20: -2335313861315722798
+      Purple Bodice Long Sleeves_21: 7073729136594812536
+      Purple Bodice Long Sleeves_22: -6457468376002855996
+      Purple Bodice Long Sleeves_23: 2297928263436758797
+      Purple Bodice Long Sleeves_24: 6235752711842269208
+      Purple Bodice Long Sleeves_25: 3823366549666246602
+      Purple Bodice Long Sleeves_26: -6666523302663958141
+      Purple Bodice Long Sleeves_27: -2641152682911846961
+      Purple Bodice Long Sleeves_28: 275646441168584269
+      Purple Bodice Long Sleeves_29: -6777547770755845715
+      Purple Bodice Long Sleeves_3: 8125745469165746038
+      Purple Bodice Long Sleeves_30: 4151479931512332847
+      Purple Bodice Long Sleeves_31: 8824945555341152416
+      Purple Bodice Long Sleeves_32: -175219414770414998
+      Purple Bodice Long Sleeves_33: 928599601943962019
+      Purple Bodice Long Sleeves_34: -7294463080152444361
+      Purple Bodice Long Sleeves_35: 3139571486321299939
+      Purple Bodice Long Sleeves_36: 6210572089815555006
+      Purple Bodice Long Sleeves_37: 5993543241806619998
+      Purple Bodice Long Sleeves_38: -29971609061906378
+      Purple Bodice Long Sleeves_39: -7025995775390548840
+      Purple Bodice Long Sleeves_4: -8874466486686662114
+      Purple Bodice Long Sleeves_40: -8194252303350223321
+      Purple Bodice Long Sleeves_41: 5561593835778034340
+      Purple Bodice Long Sleeves_42: -4163183284639175763
+      Purple Bodice Long Sleeves_43: -937925339956923139
+      Purple Bodice Long Sleeves_44: 754274423580512023
+      Purple Bodice Long Sleeves_5: -6072466319642986355
+      Purple Bodice Long Sleeves_6: 8419315264521003078
+      Purple Bodice Long Sleeves_7: 1449802693316984646
+      Purple Bodice Long Sleeves_8: 2647682291742673652
+      Purple Bodice Long Sleeves_9: -4728459684084452954
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

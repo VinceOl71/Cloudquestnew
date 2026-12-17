@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 0040b6c5e42d4ac4193ec5825e050435
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7048983103244503523
+    second: Split hose_0
+  - first:
+      213: -495808064776599016
+    second: Split hose_1
+  - first:
+      213: -4119740597705244199
+    second: Split hose_2
+  - first:
+      213: 7514414881367476897
+    second: Split hose_3
+  - first:
+      213: -4807642444458166359
+    second: Split hose_4
+  - first:
+      213: -9154164086596668310
+    second: Split hose_5
+  - first:
+      213: 1543244642707040885
+    second: Split hose_6
+  - first:
+      213: -1130365477270290159
+    second: Split hose_7
+  - first:
+      213: -2670432335025055263
+    second: Split hose_8
+  - first:
+      213: -8486360254563916156
+    second: Split hose_9
+  - first:
+      213: -8138570554238865553
+    second: Split hose_10
+  - first:
+      213: -8228694358921350489
+    second: Split hose_11
+  - first:
+      213: 3567732764273409898
+    second: Split hose_12
+  - first:
+      213: -5571494694201201850
+    second: Split hose_13
+  - first:
+      213: 5722086781039192003
+    second: Split hose_14
+  - first:
+      213: -1930014883243514109
+    second: Split hose_15
+  - first:
+      213: -2152543210014545505
+    second: Split hose_16
+  - first:
+      213: 1939703884687714897
+    second: Split hose_17
+  - first:
+      213: 7118569160247356844
+    second: Split hose_18
+  - first:
+      213: -9162736526380642480
+    second: Split hose_19
+  - first:
+      213: 4096096992762252433
+    second: Split hose_20
+  - first:
+      213: 2854985192526568417
+    second: Split hose_21
+  - first:
+      213: -6614523615254555183
+    second: Split hose_22
+  - first:
+      213: -6359021043828583926
+    second: Split hose_23
+  - first:
+      213: 3863357004698451285
+    second: Split hose_24
+  - first:
+      213: -863431704268451307
+    second: Split hose_25
+  - first:
+      213: -6378720020240897056
+    second: Split hose_26
+  - first:
+      213: 3641399863215691973
+    second: Split hose_27
+  - first:
+      213: 4434622270825261673
+    second: Split hose_28
+  - first:
+      213: -3706112711159050714
+    second: Split hose_29
+  - first:
+      213: -6231398805308880801
+    second: Split hose_30
+  - first:
+      213: -5980505336107502324
+    second: Split hose_31
+  - first:
+      213: -7693329167751194858
+    second: Split hose_32
+  - first:
+      213: -6016373549116897914
+    second: Split hose_33
+  - first:
+      213: -1064956357602807533
+    second: Split hose_34
+  - first:
+      213: -6538072164404446760
+    second: Split hose_35
+  - first:
+      213: -91478197608840358
+    second: Split hose_36
+  - first:
+      213: 4698024077544453339
+    second: Split hose_37
+  - first:
+      213: -1243303664070509686
+    second: Split hose_38
+  - first:
+      213: 8815664740384740428
+    second: Split hose_39
+  - first:
+      213: -3191219880399716770
+    second: Split hose_40
+  - first:
+      213: 7997175143461848838
+    second: Split hose_41
+  - first:
+      213: 4318844211456214627
+    second: Split hose_42
+  - first:
+      213: 8007851414703625349
+    second: Split hose_43
+  - first:
+      213: -6776392691604128012
+    second: Split hose_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Split hose_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 385
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e98e9809c403d160800000000000000
+      internalID: 7048983103244503523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 385
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a873621398e19f0800000000000000
+      internalID: -495808064776599016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 385
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d10603f0cdb3d6c0800000000000000
+      internalID: -4119740597705244199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 385
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa41d28580984860800000000000000
+      internalID: 7514414881367476897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 385
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7faf23ba2d74db0800000000000000
+      internalID: -4807642444458166359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 321
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6474ca9340e5f080800000000000000
+      internalID: -9154164086596668310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 321
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ae31a73d4ba6510800000000000000
+      internalID: 1543244642707040885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 321
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11180fc56922050f0800000000000000
+      internalID: -1130365477270290159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 322
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e95d1a90f7b0fad0800000000000000
+      internalID: -2670432335025055263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 321
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48669b6af446a3a80800000000000000
+      internalID: -8486360254563916156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 321
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f632f633dfd0f80800000000000000
+      internalID: -8138570554238865553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 321
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a27b3bf31ecdcd80800000000000000
+      internalID: -8228694358921350489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 321
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ff904eb02238130800000000000000
+      internalID: 3567732764273409898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 258
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64be92c38131ea2b0800000000000000
+      internalID: -5571494694201201850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 257
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7acc54c9fe86f40800000000000000
+      internalID: 5722086781039192003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 257
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307ad0970b53735e0800000000000000
+      internalID: -1930014883243514109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 257
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99676bea51a022e0800000000000000
+      internalID: -2152543210014545505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 257
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aa148f7663bea10800000000000000
+      internalID: 1939703884687714897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 257
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad28997fec3ac260800000000000000
+      internalID: 7118569160247356844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 257
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fc59eecab67d080800000000000000
+      internalID: -9162736526380642480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_20
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 260
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cc32b438248d830800000000000000
+      internalID: 4096096992762252433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 197
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebdb8ff7e1fe9720800000000000000
+      internalID: 2854985192526568417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 197
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5d15231dd7434a0800000000000000
+      internalID: -6614523615254555183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 197
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a021d5b5d0830c7a0800000000000000
+      internalID: -6359021043828583926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 196
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d71911ab66d9530800000000000000
+      internalID: 3863357004698451285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 133
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512d44b80797404f0800000000000000
+      internalID: -863431704268451307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_26
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 133
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb6edfffeb3a77a0800000000000000
+      internalID: -6378720020240897056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_27
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 133
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c89024f1e9d88230800000000000000
+      internalID: 3641399863215691973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_28
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 133
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a639da571fa8d30800000000000000
+      internalID: 4434622270825261673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 65
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e0ec1002e319cc0800000000000000
+      internalID: -3706112711159050714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 65
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5845cb4dcf9589a0800000000000000
+      internalID: -6231398805308880801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_31
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 65
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05fbf7351af00da0800000000000000
+      internalID: -5980505336107502324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_32
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 65
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617d90802edcb3590800000000000000
+      internalID: -7693329167751194858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_33
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 65
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685c4d8122c818ca0800000000000000
+      internalID: -6016373549116897914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_34
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 65
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3117acbc5d38831f0800000000000000
+      internalID: -1064956357602807533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9bdc4b10a1445a0800000000000000
+      internalID: -6538072164404446760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5305de50110bbef0800000000000000
+      internalID: -91478197608840358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 0
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4f440e10cb23140800000000000000
+      internalID: 4698024077544453339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bb223a7e5eebee0800000000000000
+      internalID: -1243303664070509686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44919dbf58875a70800000000000000
+      internalID: 8815664740384740428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 0
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e3c943d6286b3d0800000000000000
+      internalID: -3191219880399716770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_41
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 0
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60780a01c6cabfe60800000000000000
+      internalID: 7997175143461848838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_42
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36689189ded9feb30800000000000000
+      internalID: 4318844211456214627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_43
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584d48b2f6a912f60800000000000000
+      internalID: 8007851414703625349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Split hose_44
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fef166ffba65f1a0800000000000000
+      internalID: -6776392691604128012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Split hose_0: 7048983103244503523
+      Split hose_1: -495808064776599016
+      Split hose_10: -8138570554238865553
+      Split hose_11: -8228694358921350489
+      Split hose_12: 3567732764273409898
+      Split hose_13: -5571494694201201850
+      Split hose_14: 5722086781039192003
+      Split hose_15: -1930014883243514109
+      Split hose_16: -2152543210014545505
+      Split hose_17: 1939703884687714897
+      Split hose_18: 7118569160247356844
+      Split hose_19: -9162736526380642480
+      Split hose_2: -4119740597705244199
+      Split hose_20: 4096096992762252433
+      Split hose_21: 2854985192526568417
+      Split hose_22: -6614523615254555183
+      Split hose_23: -6359021043828583926
+      Split hose_24: 3863357004698451285
+      Split hose_25: -863431704268451307
+      Split hose_26: -6378720020240897056
+      Split hose_27: 3641399863215691973
+      Split hose_28: 4434622270825261673
+      Split hose_29: -3706112711159050714
+      Split hose_3: 7514414881367476897
+      Split hose_30: -6231398805308880801
+      Split hose_31: -5980505336107502324
+      Split hose_32: -7693329167751194858
+      Split hose_33: -6016373549116897914
+      Split hose_34: -1064956357602807533
+      Split hose_35: -6538072164404446760
+      Split hose_36: -91478197608840358
+      Split hose_37: 4698024077544453339
+      Split hose_38: -1243303664070509686
+      Split hose_39: 8815664740384740428
+      Split hose_4: -4807642444458166359
+      Split hose_40: -3191219880399716770
+      Split hose_41: 7997175143461848838
+      Split hose_42: 4318844211456214627
+      Split hose_43: 8007851414703625349
+      Split hose_44: -6776392691604128012
+      Split hose_5: -9154164086596668310
+      Split hose_6: 1543244642707040885
+      Split hose_7: -1130365477270290159
+      Split hose_8: -2670432335025055263
+      Split hose_9: -8486360254563916156
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

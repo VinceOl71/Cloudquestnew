@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 2f8858ff116c893418a5f5f99a3c445e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8767531879736024752
+    second: Female Plague Mask_0
+  - first:
+      213: -7935417443825569542
+    second: Female Plague Mask_1
+  - first:
+      213: 7273389986326437028
+    second: Female Plague Mask_2
+  - first:
+      213: 6779926820167669253
+    second: Female Plague Mask_3
+  - first:
+      213: -5167392315453003348
+    second: Female Plague Mask_4
+  - first:
+      213: 9177725189678386800
+    second: Female Plague Mask_5
+  - first:
+      213: -4843185026675681062
+    second: Female Plague Mask_6
+  - first:
+      213: 3851768920623533025
+    second: Female Plague Mask_7
+  - first:
+      213: 9123094631510506130
+    second: Female Plague Mask_8
+  - first:
+      213: 7177464621332208871
+    second: Female Plague Mask_9
+  - first:
+      213: -7543795098175709593
+    second: Female Plague Mask_10
+  - first:
+      213: 1395440766429229248
+    second: Female Plague Mask_11
+  - first:
+      213: -4426771096419533477
+    second: Female Plague Mask_12
+  - first:
+      213: 3853008135461124408
+    second: Female Plague Mask_13
+  - first:
+      213: 1333520085505700718
+    second: Female Plague Mask_14
+  - first:
+      213: -7914701996204881440
+    second: Female Plague Mask_15
+  - first:
+      213: 6962646126583040928
+    second: Female Plague Mask_16
+  - first:
+      213: 8036129488514587683
+    second: Female Plague Mask_17
+  - first:
+      213: 3298460110015122742
+    second: Female Plague Mask_18
+  - first:
+      213: 3632273624289460764
+    second: Female Plague Mask_19
+  - first:
+      213: 8967661484023192017
+    second: Female Plague Mask_20
+  - first:
+      213: 984007980407827518
+    second: Female Plague Mask_21
+  - first:
+      213: -6849813261488167745
+    second: Female Plague Mask_22
+  - first:
+      213: -2792867568775199853
+    second: Female Plague Mask_23
+  - first:
+      213: -7721292777809817785
+    second: Female Plague Mask_24
+  - first:
+      213: 350337185935884318
+    second: Female Plague Mask_25
+  - first:
+      213: -6502428725753257466
+    second: Female Plague Mask_26
+  - first:
+      213: -4936880772400178466
+    second: Female Plague Mask_27
+  - first:
+      213: -4966720065711056209
+    second: Female Plague Mask_28
+  - first:
+      213: 2832378609209363245
+    second: Female Plague Mask_29
+  - first:
+      213: -6553017839548558021
+    second: Female Plague Mask_30
+  - first:
+      213: 3602045795395924407
+    second: Female Plague Mask_31
+  - first:
+      213: 1792317777796880362
+    second: Female Plague Mask_32
+  - first:
+      213: 6498879817749764013
+    second: Female Plague Mask_33
+  - first:
+      213: 6789755025250750135
+    second: Female Plague Mask_34
+  - first:
+      213: -5881309963908808193
+    second: Female Plague Mask_35
+  - first:
+      213: 4846168162825448208
+    second: Female Plague Mask_36
+  - first:
+      213: 563077758913484674
+    second: Female Plague Mask_37
+  - first:
+      213: -775154527584513279
+    second: Female Plague Mask_38
+  - first:
+      213: -2430846496630621335
+    second: Female Plague Mask_39
+  - first:
+      213: -4562119926814869542
+    second: Female Plague Mask_40
+  - first:
+      213: -6905241262833415865
+    second: Female Plague Mask_41
+  - first:
+      213: -2486010072562606041
+    second: Female Plague Mask_42
+  - first:
+      213: 7863758299525074789
+    second: Female Plague Mask_43
+  - first:
+      213: 6642096663806680004
+    second: Female Plague Mask_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Plague Mask_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 415
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051eb6f2538735680800000000000000
+      internalID: -8767531879736024752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 415
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0b654e0ebbfd190800000000000000
+      internalID: -7935417443825569542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 416
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acdedf08a540f460800000000000000
+      internalID: 7273389986326437028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 416
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506dc377583271e50800000000000000
+      internalID: 6779926820167669253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_4
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 416
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9275e211cb948b0800000000000000
+      internalID: -5167392315453003348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 351
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e4fe03f64dd5f70800000000000000
+      internalID: 9177725189678386800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 351
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad85187e0ec89ccb0800000000000000
+      internalID: -4843185026675681062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_7
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 352
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebc7aefc6b347530800000000000000
+      internalID: 3851768920623533025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 352
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29af47b2b3ebb9e70800000000000000
+      internalID: 9123094631510506130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 351
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec90769b0a7b9360800000000000000
+      internalID: 7177464621332208871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 351
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e57e2b35e0f4790800000000000000
+      internalID: -7543795098175709593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_11
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 352
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0fc14dbf99d5310800000000000000
+      internalID: 1395440766429229248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_12
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 352
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d72ff4423f092c0800000000000000
+      internalID: -4426771096419533477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_13
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 288
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839b9de2c72a87530800000000000000
+      internalID: 3853008135461124408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_14
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 287
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e637a65d37d918210800000000000000
+      internalID: 1333520085505700718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_15
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 288
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e90225e774592290800000000000000
+      internalID: -7914701996204881440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_16
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 288
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab4bbf23c940a060800000000000000
+      internalID: 6962646126583040928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_17
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 288
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c14fb4131168f60800000000000000
+      internalID: 8036129488514587683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_18
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 287
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d4f3b7efb76cd20800000000000000
+      internalID: 3298460110015122742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_19
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 288
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c124bcedd9d686230800000000000000
+      internalID: 3632273624289460764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_20
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 288
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d997256b98837c70800000000000000
+      internalID: 8967661484023192017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_21
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 227
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cab507b06e7ad00800000000000000
+      internalID: 984007980407827518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_22
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 227
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4ec3b612390f0a0800000000000000
+      internalID: -6849813261488167745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_23
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 227
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39302725ebdbd39d0800000000000000
+      internalID: -2792867568775199853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_24
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 227
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f4bd3b02578d490800000000000000
+      internalID: -7721292777809817785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 160
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10815f70d5acd400800000000000000
+      internalID: 350337185935884318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 160
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6026e28768bb2c5a0800000000000000
+      internalID: -6502428725753257466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_27
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 160
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda91ae181dac7bb0800000000000000
+      internalID: -4936880772400178466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_28
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 160
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faadc704a6aa21bb0800000000000000
+      internalID: -4966720065711056209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 95
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bc657a651ae4720800000000000000
+      internalID: 2832378609209363245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 95
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3519ea8ef00f05a0800000000000000
+      internalID: -6553017839548558021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 96
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1734301990df130800000000000000
+      internalID: 3602045795395924407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_32
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 96
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae75336d5879fd810800000000000000
+      internalID: 1792317777796880362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_33
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 94
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da71eeef2c8a03a50800000000000000
+      internalID: 6498879817749764013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_34
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 95
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be8ef7c83e0a3e50800000000000000
+      internalID: 6789755025250750135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_35
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 31
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff100439fb3616ea0800000000000000
+      internalID: -5881309963908808193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_36
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 29
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ba40b944c014340800000000000000
+      internalID: 4846168162825448208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_37
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 23
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28716f80d3470d700800000000000000
+      internalID: 563077758913484674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_38
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 22
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1031a4960191e35f0800000000000000
+      internalID: -775154527584513279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_39
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 23
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b34d09df5e34ed0800000000000000
+      internalID: -2430846496630621335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_40
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 22
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7f773091810b0c0800000000000000
+      internalID: -4562119926814869542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_41
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 22
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749c17038a7ab20a0800000000000000
+      internalID: -6905241262833415865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_42
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 0
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720ecdca20bef7dd0800000000000000
+      internalID: -2486010072562606041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_43
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fc8ba628ea12d60800000000000000
+      internalID: 7863758299525074789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Plague Mask_44
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 0
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb110279b77d2c50800000000000000
+      internalID: 6642096663806680004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Plague Mask_0: -8767531879736024752
+      Female Plague Mask_1: -7935417443825569542
+      Female Plague Mask_10: -7543795098175709593
+      Female Plague Mask_11: 1395440766429229248
+      Female Plague Mask_12: -4426771096419533477
+      Female Plague Mask_13: 3853008135461124408
+      Female Plague Mask_14: 1333520085505700718
+      Female Plague Mask_15: -7914701996204881440
+      Female Plague Mask_16: 6962646126583040928
+      Female Plague Mask_17: 8036129488514587683
+      Female Plague Mask_18: 3298460110015122742
+      Female Plague Mask_19: 3632273624289460764
+      Female Plague Mask_2: 7273389986326437028
+      Female Plague Mask_20: 8967661484023192017
+      Female Plague Mask_21: 984007980407827518
+      Female Plague Mask_22: -6849813261488167745
+      Female Plague Mask_23: -2792867568775199853
+      Female Plague Mask_24: -7721292777809817785
+      Female Plague Mask_25: 350337185935884318
+      Female Plague Mask_26: -6502428725753257466
+      Female Plague Mask_27: -4936880772400178466
+      Female Plague Mask_28: -4966720065711056209
+      Female Plague Mask_29: 2832378609209363245
+      Female Plague Mask_3: 6779926820167669253
+      Female Plague Mask_30: -6553017839548558021
+      Female Plague Mask_31: 3602045795395924407
+      Female Plague Mask_32: 1792317777796880362
+      Female Plague Mask_33: 6498879817749764013
+      Female Plague Mask_34: 6789755025250750135
+      Female Plague Mask_35: -5881309963908808193
+      Female Plague Mask_36: 4846168162825448208
+      Female Plague Mask_37: 563077758913484674
+      Female Plague Mask_38: -775154527584513279
+      Female Plague Mask_39: -2430846496630621335
+      Female Plague Mask_4: -5167392315453003348
+      Female Plague Mask_40: -4562119926814869542
+      Female Plague Mask_41: -6905241262833415865
+      Female Plague Mask_42: -2486010072562606041
+      Female Plague Mask_43: 7863758299525074789
+      Female Plague Mask_44: 6642096663806680004
+      Female Plague Mask_5: 9177725189678386800
+      Female Plague Mask_6: -4843185026675681062
+      Female Plague Mask_7: 3851768920623533025
+      Female Plague Mask_8: 9123094631510506130
+      Female Plague Mask_9: 7177464621332208871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

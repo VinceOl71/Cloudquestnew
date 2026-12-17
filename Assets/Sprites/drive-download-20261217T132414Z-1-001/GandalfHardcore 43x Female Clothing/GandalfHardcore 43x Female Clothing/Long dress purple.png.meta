@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: 869faeeb22561ae41805757dbc5fbdf0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 713985229071993206
+    second: Long dress purple_0
+  - first:
+      213: 1704089363302261908
+    second: Long dress purple_1
+  - first:
+      213: -4518106365089853888
+    second: Long dress purple_2
+  - first:
+      213: 5991925215745686073
+    second: Long dress purple_3
+  - first:
+      213: -3656406184280974276
+    second: Long dress purple_4
+  - first:
+      213: 2679343430901844947
+    second: Long dress purple_5
+  - first:
+      213: -2263865774235512250
+    second: Long dress purple_6
+  - first:
+      213: -5666390602546256168
+    second: Long dress purple_7
+  - first:
+      213: -261818309578737670
+    second: Long dress purple_8
+  - first:
+      213: -6694502725681501887
+    second: Long dress purple_9
+  - first:
+      213: 8049955367859170617
+    second: Long dress purple_10
+  - first:
+      213: 7412339053760852614
+    second: Long dress purple_11
+  - first:
+      213: -8167815035802536167
+    second: Long dress purple_12
+  - first:
+      213: 1496640342769977052
+    second: Long dress purple_13
+  - first:
+      213: -6472091619947550438
+    second: Long dress purple_14
+  - first:
+      213: 4137906796922871667
+    second: Long dress purple_15
+  - first:
+      213: -8331412123667486947
+    second: Long dress purple_16
+  - first:
+      213: 1328190954396583837
+    second: Long dress purple_17
+  - first:
+      213: -7194258313036389191
+    second: Long dress purple_18
+  - first:
+      213: -3497775291534944778
+    second: Long dress purple_19
+  - first:
+      213: 3914364380908190743
+    second: Long dress purple_20
+  - first:
+      213: 6585643152106506373
+    second: Long dress purple_21
+  - first:
+      213: 6308201127406830421
+    second: Long dress purple_22
+  - first:
+      213: 6751134446520179178
+    second: Long dress purple_23
+  - first:
+      213: 5722537200801313937
+    second: Long dress purple_24
+  - first:
+      213: -7335352588028234674
+    second: Long dress purple_25
+  - first:
+      213: -7691552024360859658
+    second: Long dress purple_26
+  - first:
+      213: -1052940839783148085
+    second: Long dress purple_27
+  - first:
+      213: -6570377696988991207
+    second: Long dress purple_28
+  - first:
+      213: -4325079464543070012
+    second: Long dress purple_29
+  - first:
+      213: -5353714391449034594
+    second: Long dress purple_30
+  - first:
+      213: -9203171351041948498
+    second: Long dress purple_31
+  - first:
+      213: 902314576515008265
+    second: Long dress purple_32
+  - first:
+      213: 3216754196281873604
+    second: Long dress purple_33
+  - first:
+      213: 7645124180011733597
+    second: Long dress purple_34
+  - first:
+      213: -2486098038417516379
+    second: Long dress purple_35
+  - first:
+      213: 3862029261210904599
+    second: Long dress purple_36
+  - first:
+      213: 4162105774289496775
+    second: Long dress purple_37
+  - first:
+      213: 3728066918092112310
+    second: Long dress purple_38
+  - first:
+      213: 5430055155587190716
+    second: Long dress purple_39
+  - first:
+      213: 3892443972706117196
+    second: Long dress purple_40
+  - first:
+      213: 3976765792611626603
+    second: Long dress purple_41
+  - first:
+      213: -948497560333524449
+    second: Long dress purple_42
+  - first:
+      213: -833607530673406348
+    second: Long dress purple_43
+  - first:
+      213: -1719403645555596793
+    second: Long dress purple_44
+  - first:
+      213: 2699368115391734508
+    second: Long dress purple_45
+  - first:
+      213: 2527443943516508731
+    second: Long dress purple_46
+  - first:
+      213: 3239865622485078113
+    second: Long dress purple_47
+  - first:
+      213: -6666566110784461154
+    second: Long dress purple_48
+  - first:
+      213: 7312936862411929509
+    second: Long dress purple_49
+  - first:
+      213: -7861675123671924507
+    second: Long dress purple_50
+  - first:
+      213: -2532837645998194469
+    second: Long dress purple_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Long dress purple_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67946b178c598e900800000000000000
+      internalID: 713985229071993206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494272d4f3426a710800000000000000
+      internalID: 1704089363302261908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e436be2367c41c0800000000000000
+      internalID: -4518106365089853888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a3a35bc38972350800000000000000
+      internalID: 5991925215745686073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c1467a2f5d14dc0800000000000000
+      internalID: -3656406184280974276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db4e2697a0fe2520800000000000000
+      internalID: 2679343430901844947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6421783a2122590e0800000000000000
+      internalID: -2263865774235512250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d66e90d4cfec51b0800000000000000
+      internalID: -5666390602546256168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7bdd572a5dd5cf0800000000000000
+      internalID: -261818309578737670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149aedf6d395813a0800000000000000
+      internalID: -6694502725681501887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 319
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93daefea1cf27bf60800000000000000
+      internalID: 8049955367859170617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682bb2ed81bedd660800000000000000
+      internalID: 7412339053760852614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_12
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91735e7ff7716ae80800000000000000
+      internalID: -8167815035802536167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 256
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6c253567225c410800000000000000
+      internalID: 1496640342769977052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a196e3756f28e26a0800000000000000
+      internalID: -6472091619947550438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_15
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f1348ee4ccc6930800000000000000
+      internalID: 4137906796922871667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17aa63b0d0e06c80800000000000000
+      internalID: -8331412123667486947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9702bec2aeae6210800000000000000
+      internalID: 1328190954396583837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 256
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4a01d5e2cd82c90800000000000000
+      internalID: -7194258313036389191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5dbe387e7657fc0800000000000000
+      internalID: -3497775291534944778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_20
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c797d4aad925630800000000000000
+      internalID: 3914364380908190743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_21
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588cacafd87e46b50800000000000000
+      internalID: 6585643152106506373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5538dcac08b3b8750800000000000000
+      internalID: 6308201127406830421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_23
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 194
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae91db39209d0bd50800000000000000
+      internalID: 6751134446520179178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_24
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19478bbc3498a6f40800000000000000
+      internalID: 5722537200801313937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_25
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44b5508fa7933a90800000000000000
+      internalID: -7335352588028234674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_26
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 136
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7c8887f2e124590800000000000000
+      internalID: -7691552024360859658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 136
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5593b82e33361f0800000000000000
+      internalID: -1052940839783148085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_28
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 136
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91172d2cb4451d4a0800000000000000
+      internalID: -6570377696988991207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_29
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 136
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8d29a642b3af3c0800000000000000
+      internalID: -4325079464543070012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90a8cc4029c3b5b0800000000000000
+      internalID: -5353714391449034594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4c71eaa64c74080800000000000000
+      internalID: -9203171351041948498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_32
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 63
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90785d0a35aa58c00800000000000000
+      internalID: 902314576515008265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_33
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 63
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4d02ff5e434ac20800000000000000
+      internalID: 3216754196281873604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 87
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d525955afefe81a60800000000000000
+      internalID: 7645124180011733597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_35
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a81457810b9f7dd0800000000000000
+      internalID: -2486098038417516379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 85
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718e3a2b62fa89530800000000000000
+      internalID: 3862029261210904599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_37
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7caa0226625c2c930800000000000000
+      internalID: 4162105774289496775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_38
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b104cf1c11ccb330800000000000000
+      internalID: 3728066918092112310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_39
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf8d83f46e6b5b40800000000000000
+      internalID: 5430055155587190716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_40
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46224d8b2db40630800000000000000
+      internalID: 3892443972706117196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_41
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e6a872b6f403730800000000000000
+      internalID: 3976765792611626603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_42
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12eef58e7246d2f0800000000000000
+      internalID: -948497560333524449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_43
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47efe141e5e6e64f0800000000000000
+      internalID: -833607530673406348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702a5218e737328e0800000000000000
+      internalID: -1719403645555596793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2a0f3cff4167520800000000000000
+      internalID: 2699368115391734508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_46
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32930b20e8431320800000000000000
+      internalID: 2527443943516508731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_47
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160193c3e9056fc20800000000000000
+      internalID: 3239865622485078113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_48
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96e80771799b73a0800000000000000
+      internalID: -6666566110784461154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_49
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a73ceca455cc7560800000000000000
+      internalID: 7312936862411929509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_50
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e08202c028b5e290800000000000000
+      internalID: -7861675123671924507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress purple_51
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd08a8c949d89dcd0800000000000000
+      internalID: -2532837645998194469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Long dress purple_0: 713985229071993206
+      Long dress purple_1: 1704089363302261908
+      Long dress purple_10: 8049955367859170617
+      Long dress purple_11: 7412339053760852614
+      Long dress purple_12: -8167815035802536167
+      Long dress purple_13: 1496640342769977052
+      Long dress purple_14: -6472091619947550438
+      Long dress purple_15: 4137906796922871667
+      Long dress purple_16: -8331412123667486947
+      Long dress purple_17: 1328190954396583837
+      Long dress purple_18: -7194258313036389191
+      Long dress purple_19: -3497775291534944778
+      Long dress purple_2: -4518106365089853888
+      Long dress purple_20: 3914364380908190743
+      Long dress purple_21: 6585643152106506373
+      Long dress purple_22: 6308201127406830421
+      Long dress purple_23: 6751134446520179178
+      Long dress purple_24: 5722537200801313937
+      Long dress purple_25: -7335352588028234674
+      Long dress purple_26: -7691552024360859658
+      Long dress purple_27: -1052940839783148085
+      Long dress purple_28: -6570377696988991207
+      Long dress purple_29: -4325079464543070012
+      Long dress purple_3: 5991925215745686073
+      Long dress purple_30: -5353714391449034594
+      Long dress purple_31: -9203171351041948498
+      Long dress purple_32: 902314576515008265
+      Long dress purple_33: 3216754196281873604
+      Long dress purple_34: 7645124180011733597
+      Long dress purple_35: -2486098038417516379
+      Long dress purple_36: 3862029261210904599
+      Long dress purple_37: 4162105774289496775
+      Long dress purple_38: 3728066918092112310
+      Long dress purple_39: 5430055155587190716
+      Long dress purple_4: -3656406184280974276
+      Long dress purple_40: 3892443972706117196
+      Long dress purple_41: 3976765792611626603
+      Long dress purple_42: -948497560333524449
+      Long dress purple_43: -833607530673406348
+      Long dress purple_44: -1719403645555596793
+      Long dress purple_45: 2699368115391734508
+      Long dress purple_46: 2527443943516508731
+      Long dress purple_47: 3239865622485078113
+      Long dress purple_48: -6666566110784461154
+      Long dress purple_49: 7312936862411929509
+      Long dress purple_5: 2679343430901844947
+      Long dress purple_50: -7861675123671924507
+      Long dress purple_51: -2532837645998194469
+      Long dress purple_6: -2263865774235512250
+      Long dress purple_7: -5666390602546256168
+      Long dress purple_8: -261818309578737670
+      Long dress purple_9: -6694502725681501887
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

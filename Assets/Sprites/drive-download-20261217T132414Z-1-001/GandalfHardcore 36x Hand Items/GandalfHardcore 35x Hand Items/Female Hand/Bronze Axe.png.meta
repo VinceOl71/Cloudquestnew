@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 713b95e7ea2b1c544a97b1cec9bde44e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4088915821980470705
+    second: Bronze Axe_0
+  - first:
+      213: -4961708056874907620
+    second: Bronze Axe_1
+  - first:
+      213: -3678039709859721152
+    second: Bronze Axe_2
+  - first:
+      213: 9180929808992096306
+    second: Bronze Axe_3
+  - first:
+      213: 3702976248734002266
+    second: Bronze Axe_4
+  - first:
+      213: 350149042534687590
+    second: Bronze Axe_5
+  - first:
+      213: -3507189432854100538
+    second: Bronze Axe_6
+  - first:
+      213: 1245498272976582847
+    second: Bronze Axe_7
+  - first:
+      213: -2841422975107565549
+    second: Bronze Axe_8
+  - first:
+      213: -405629448205594226
+    second: Bronze Axe_9
+  - first:
+      213: -2981683813423389604
+    second: Bronze Axe_10
+  - first:
+      213: 7679826604734701309
+    second: Bronze Axe_11
+  - first:
+      213: 936556057171709923
+    second: Bronze Axe_12
+  - first:
+      213: 1116334111454138189
+    second: Bronze Axe_13
+  - first:
+      213: 2851250665911389722
+    second: Bronze Axe_14
+  - first:
+      213: 8706335903983574141
+    second: Bronze Axe_15
+  - first:
+      213: 6933306844205304028
+    second: Bronze Axe_16
+  - first:
+      213: 3079529255717775645
+    second: Bronze Axe_17
+  - first:
+      213: 2396055253400976775
+    second: Bronze Axe_18
+  - first:
+      213: -1888992520650762707
+    second: Bronze Axe_19
+  - first:
+      213: -2377383079590969678
+    second: Bronze Axe_20
+  - first:
+      213: 3105271709991313445
+    second: Bronze Axe_21
+  - first:
+      213: 7193270089098126589
+    second: Bronze Axe_22
+  - first:
+      213: 6651866460841444150
+    second: Bronze Axe_23
+  - first:
+      213: -1578983399383499569
+    second: Bronze Axe_24
+  - first:
+      213: -4535220306312901733
+    second: Bronze Axe_25
+  - first:
+      213: -5246480699067054909
+    second: Bronze Axe_26
+  - first:
+      213: 2062397200295701814
+    second: Bronze Axe_27
+  - first:
+      213: -6162651300216089767
+    second: Bronze Axe_28
+  - first:
+      213: 5454650382794013571
+    second: Bronze Axe_29
+  - first:
+      213: 8275035713459474008
+    second: Bronze Axe_30
+  - first:
+      213: -5979356657738706599
+    second: Bronze Axe_31
+  - first:
+      213: -2954480140699245166
+    second: Bronze Axe_32
+  - first:
+      213: 7402061807125632711
+    second: Bronze Axe_33
+  - first:
+      213: 8254560539880100111
+    second: Bronze Axe_34
+  - first:
+      213: -519145251180001234
+    second: Bronze Axe_35
+  - first:
+      213: 1403859062518211473
+    second: Bronze Axe_36
+  - first:
+      213: -7577725968529296432
+    second: Bronze Axe_37
+  - first:
+      213: -7604372508485412989
+    second: Bronze Axe_38
+  - first:
+      213: 7338958036082907800
+    second: Bronze Axe_39
+  - first:
+      213: 7622664890496610593
+    second: Bronze Axe_40
+  - first:
+      213: 453948613477633753
+    second: Bronze Axe_41
+  - first:
+      213: -7658775804097589920
+    second: Bronze Axe_42
+  - first:
+      213: -9032063600376628580
+    second: Bronze Axe_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bronze Axe_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 384
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdce9da64fbeb830800000000000000
+      internalID: 4088915821980470705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1807ce7fc8742bb0800000000000000
+      internalID: -4961708056874907620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_2
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 386
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040d708fe5af4fcc0800000000000000
+      internalID: -3678039709859721152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_3
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230d4c4c407396f70800000000000000
+      internalID: 9180929808992096306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_4
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5caf7d674d936330800000000000000
+      internalID: 3702976248734002266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 333
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66329b2f2bafbd400800000000000000
+      internalID: 350149042534687590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_6
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 333
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c54abeeac5f35fc0800000000000000
+      internalID: -3507189432854100538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_7
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 333
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8b1219416e84110800000000000000
+      internalID: 1245498272976582847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_8
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 334
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3187410dbdc3198d0800000000000000
+      internalID: -2841422975107565549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_9
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 334
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81944d7a2aee5af0800000000000000
+      internalID: -405629448205594226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_10
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 334
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54ed5c8e5eee96d0800000000000000
+      internalID: -2981683813423389604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_11
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 337
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe5ec78b99349a60800000000000000
+      internalID: 7679826604734701309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_12
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 336
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efc5fb95c05ffc00800000000000000
+      internalID: 936556057171709923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 273
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f00e3b5f30e7f00800000000000000
+      internalID: 1116334111454138189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_14
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 270
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e8e33cf5da19720800000000000000
+      internalID: 2851250665911389722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_15
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 269
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c9b24606e13d870800000000000000
+      internalID: 8706335903983574141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_16
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 270
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd844af27dd083060800000000000000
+      internalID: 6933306844205304028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_17
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 272
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d192b72ca8facba20800000000000000
+      internalID: 3079529255717775645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_18
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 271
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d7c21ee8f704120800000000000000
+      internalID: 2396055253400976775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_19
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 272
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26dd3f8f43f8c5e0800000000000000
+      internalID: -1888992520650762707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_20
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 272
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2beb4fd5fa6d10fd0800000000000000
+      internalID: -2377383079590969678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_21
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 200
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5202a15fa24281b20800000000000000
+      internalID: 3105271709991313445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 200
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4e222d801a3d360800000000000000
+      internalID: 7193270089098126589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 200
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6330ac39d4d205c50800000000000000
+      internalID: 6651866460841444150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 200
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccf18dc6f2561ae0800000000000000
+      internalID: -1578983399383499569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_25
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bc418f829af01c0800000000000000
+      internalID: -4535220306312901733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_26
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c44a2be991c037b0800000000000000
+      internalID: -5246480699067054909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_27
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63da26d935b1f9c10800000000000000
+      internalID: 2062397200295701814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_28
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95355082b4dd97aa0800000000000000
+      internalID: -6162651300216089767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 105
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bb2688f9fc2bb40800000000000000
+      internalID: 5454650382794013571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 104
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e4c6c6325d6d270800000000000000
+      internalID: 8275035713459474008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 104
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9511e1ebcce050da0800000000000000
+      internalID: -5979356657738706599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 82
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295ecad27f39ff6d0800000000000000
+      internalID: -2954480140699245166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6953beef769b660800000000000000
+      internalID: 7402061807125632711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_34
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 64
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01928493171e8270800000000000000
+      internalID: 8254560539880100111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 72
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28c5940520abc8f0800000000000000
+      internalID: -519145251180001234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_36
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 0
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1936c1021628b7310800000000000000
+      internalID: 1403859062518211473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_37
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 6
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3fe80516286d690800000000000000
+      internalID: -7577725968529296432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_38
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3871bf34e77d77690800000000000000
+      internalID: -7604372508485412989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_39
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a583a437739d560800000000000000
+      internalID: 7338958036082907800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_40
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12174efc45529c960800000000000000
+      internalID: 7622664890496610593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de8d9cdbdfbc4600800000000000000
+      internalID: 453948613477633753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d086eebff86b590800000000000000
+      internalID: -7658775804097589920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Axe_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ab0d6620aa7a280800000000000000
+      internalID: -9032063600376628580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bronze Axe_0: 4088915821980470705
+      Bronze Axe_1: -4961708056874907620
+      Bronze Axe_10: -2981683813423389604
+      Bronze Axe_11: 7679826604734701309
+      Bronze Axe_12: 936556057171709923
+      Bronze Axe_13: 1116334111454138189
+      Bronze Axe_14: 2851250665911389722
+      Bronze Axe_15: 8706335903983574141
+      Bronze Axe_16: 6933306844205304028
+      Bronze Axe_17: 3079529255717775645
+      Bronze Axe_18: 2396055253400976775
+      Bronze Axe_19: -1888992520650762707
+      Bronze Axe_2: -3678039709859721152
+      Bronze Axe_20: -2377383079590969678
+      Bronze Axe_21: 3105271709991313445
+      Bronze Axe_22: 7193270089098126589
+      Bronze Axe_23: 6651866460841444150
+      Bronze Axe_24: -1578983399383499569
+      Bronze Axe_25: -4535220306312901733
+      Bronze Axe_26: -5246480699067054909
+      Bronze Axe_27: 2062397200295701814
+      Bronze Axe_28: -6162651300216089767
+      Bronze Axe_29: 5454650382794013571
+      Bronze Axe_3: 9180929808992096306
+      Bronze Axe_30: 8275035713459474008
+      Bronze Axe_31: -5979356657738706599
+      Bronze Axe_32: -2954480140699245166
+      Bronze Axe_33: 7402061807125632711
+      Bronze Axe_34: 8254560539880100111
+      Bronze Axe_35: -519145251180001234
+      Bronze Axe_36: 1403859062518211473
+      Bronze Axe_37: -7577725968529296432
+      Bronze Axe_38: -7604372508485412989
+      Bronze Axe_39: 7338958036082907800
+      Bronze Axe_4: 3702976248734002266
+      Bronze Axe_40: 7622664890496610593
+      Bronze Axe_41: 453948613477633753
+      Bronze Axe_42: -7658775804097589920
+      Bronze Axe_43: -9032063600376628580
+      Bronze Axe_5: 350149042534687590
+      Bronze Axe_6: -3507189432854100538
+      Bronze Axe_7: 1245498272976582847
+      Bronze Axe_8: -2841422975107565549
+      Bronze Axe_9: -405629448205594226
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

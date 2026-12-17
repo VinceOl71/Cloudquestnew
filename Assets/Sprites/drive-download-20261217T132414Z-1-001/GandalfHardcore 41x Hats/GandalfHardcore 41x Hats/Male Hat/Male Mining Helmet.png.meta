@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: a48231235c075664eae16e9ba28eb86e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5826569504965370771
+    second: Male Mining Helmet_0
+  - first:
+      213: 7200323222115336343
+    second: Male Mining Helmet_1
+  - first:
+      213: 5425120297179182680
+    second: Male Mining Helmet_2
+  - first:
+      213: -5756953847875756627
+    second: Male Mining Helmet_3
+  - first:
+      213: 6956341662622195827
+    second: Male Mining Helmet_4
+  - first:
+      213: -6792034089854384141
+    second: Male Mining Helmet_5
+  - first:
+      213: 2874467586119986730
+    second: Male Mining Helmet_6
+  - first:
+      213: -4207771226082253698
+    second: Male Mining Helmet_7
+  - first:
+      213: 3660314825969094160
+    second: Male Mining Helmet_8
+  - first:
+      213: -3805416523970624335
+    second: Male Mining Helmet_9
+  - first:
+      213: 3994161530371435020
+    second: Male Mining Helmet_10
+  - first:
+      213: -7565802374205196002
+    second: Male Mining Helmet_11
+  - first:
+      213: -9156556179053103363
+    second: Male Mining Helmet_12
+  - first:
+      213: -613197185290387398
+    second: Male Mining Helmet_13
+  - first:
+      213: 8426177765023303643
+    second: Male Mining Helmet_14
+  - first:
+      213: 4502807281075285085
+    second: Male Mining Helmet_15
+  - first:
+      213: 4880500602386195391
+    second: Male Mining Helmet_16
+  - first:
+      213: -8912664018593964623
+    second: Male Mining Helmet_17
+  - first:
+      213: 3213204728969981539
+    second: Male Mining Helmet_18
+  - first:
+      213: -5401167240667430208
+    second: Male Mining Helmet_19
+  - first:
+      213: 150755416542517990
+    second: Male Mining Helmet_20
+  - first:
+      213: 8383304235028857142
+    second: Male Mining Helmet_21
+  - first:
+      213: 6812542600820075692
+    second: Male Mining Helmet_22
+  - first:
+      213: 8625297487746761109
+    second: Male Mining Helmet_23
+  - first:
+      213: 7516955525004440477
+    second: Male Mining Helmet_24
+  - first:
+      213: -3204354665846220661
+    second: Male Mining Helmet_25
+  - first:
+      213: -7635672549333892550
+    second: Male Mining Helmet_26
+  - first:
+      213: 1904903714813287064
+    second: Male Mining Helmet_27
+  - first:
+      213: 6420376919742231718
+    second: Male Mining Helmet_28
+  - first:
+      213: -7386619723475112853
+    second: Male Mining Helmet_29
+  - first:
+      213: 1475070165186443412
+    second: Male Mining Helmet_30
+  - first:
+      213: 3501322539273340443
+    second: Male Mining Helmet_31
+  - first:
+      213: -521446875559001542
+    second: Male Mining Helmet_32
+  - first:
+      213: -2000783725304812787
+    second: Male Mining Helmet_33
+  - first:
+      213: -5262850887715242212
+    second: Male Mining Helmet_34
+  - first:
+      213: 6938731534116007256
+    second: Male Mining Helmet_35
+  - first:
+      213: 978267012780425241
+    second: Male Mining Helmet_36
+  - first:
+      213: 654964330214460100
+    second: Male Mining Helmet_37
+  - first:
+      213: -8309900927138557200
+    second: Male Mining Helmet_38
+  - first:
+      213: -379028532117418963
+    second: Male Mining Helmet_39
+  - first:
+      213: -1734659428859340532
+    second: Male Mining Helmet_40
+  - first:
+      213: 8582793615459349545
+    second: Male Mining Helmet_41
+  - first:
+      213: 9161530925010596096
+    second: Male Mining Helmet_42
+  - first:
+      213: 2254000963898586175
+    second: Male Mining Helmet_43
+  - first:
+      213: -9127939900349719142
+    second: Male Mining Helmet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Mining Helmet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 419
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393a59228122cd050800000000000000
+      internalID: 5826569504965370771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 419
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7904e2252dface360800000000000000
+      internalID: 7200323222115336343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 420
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8567021ba26e94b40800000000000000
+      internalID: 5425120297179182680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 420
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad1c0d1af03b10b0800000000000000
+      internalID: -5756953847875756627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 420
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370a8d8c2e3e98060800000000000000
+      internalID: 6956341662622195827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7c2e32bf8ddb1a0800000000000000
+      internalID: -6792034089854384141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e6e0d3a0924e720800000000000000
+      internalID: 2874467586119986730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74e1451d5efa95c0800000000000000
+      internalID: -4207771226082253698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ecbf7e0fc0cc230800000000000000
+      internalID: 3660314825969094160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4445a55d1703bc0800000000000000
+      internalID: -3805416523970624335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ae159ffbc1e6730800000000000000
+      internalID: 3994161530371435020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1931b473ded00790800000000000000
+      internalID: -7565802374205196002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6b1ad2ba06de080800000000000000
+      internalID: -9156556179053103363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a304f79a86c7d77f0800000000000000
+      internalID: -613197185290387398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_14
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 291
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd74282980ccfe470800000000000000
+      internalID: 8426177765023303643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ce8808d5f2d7e30800000000000000
+      internalID: 4502807281075285085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb32f4b90750bb340800000000000000
+      internalID: 4880500602386195391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_17
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd1d41eb4bdf4480800000000000000
+      internalID: -8912664018593964623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 291
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e6cdc3da8979c20800000000000000
+      internalID: 3213204728969981539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c28a8fd2033b05b0800000000000000
+      internalID: -5401167240667430208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_20
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea9bfaa047971200800000000000000
+      internalID: 150755416542517990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6314cecf8ca775470800000000000000
+      internalID: 8383304235028857142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caca81ba6630b8e50800000000000000
+      internalID: 6812542600820075692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5910737cd5633b770800000000000000
+      internalID: 8625297487746761109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93bc443937915860800000000000000
+      internalID: 7516955525004440477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 165
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88ded7a868d783d0800000000000000
+      internalID: -3204354665846220661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 165
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3280cb9544a80690800000000000000
+      internalID: -7635672549333892550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 165
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a94c406d39f6a10800000000000000
+      internalID: 1904903714813287064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 165
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a43a59bac2c91950800000000000000
+      internalID: 6420376919742231718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 99
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c2f5b5f747d7990800000000000000
+      internalID: -7386619723475112853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_30
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 99
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498f6beff70887410800000000000000
+      internalID: 1475070165186443412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 100
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16c4757c42379030800000000000000
+      internalID: 3501322539273340443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 100
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32811554d273c8f0800000000000000
+      internalID: -521446875559001542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_33
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 97
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0be2dc6dc9cb34e0800000000000000
+      internalID: -2000783725304812787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_34
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 99
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f32eb500996f6b0800000000000000
+      internalID: -5262850887715242212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 35
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d29ca31935b4060800000000000000
+      internalID: 6938731534116007256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 33
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91082404aa0839d00800000000000000
+      internalID: 978267012780425241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_37
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 28
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca0cf29696e61900800000000000000
+      internalID: 654964330214460100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_38
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 27
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2973f622d4dac80800000000000000
+      internalID: -8309900927138557200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_39
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 28
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c4767ee8b6dbaf0800000000000000
+      internalID: -379028532117418963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_40
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 27
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c099e88a0704de7e0800000000000000
+      internalID: -1734659428859340532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_41
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 27
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924f1f5d1553c1770800000000000000
+      internalID: 8582793615459349545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001330026db442f70800000000000000
+      internalID: 9161530925010596096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3430983fe1d74f10800000000000000
+      internalID: 2254000963898586175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Mining Helmet_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d5a84c50b035180800000000000000
+      internalID: -9127939900349719142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Mining Helmet_0: 5826569504965370771
+      Male Mining Helmet_1: 7200323222115336343
+      Male Mining Helmet_10: 3994161530371435020
+      Male Mining Helmet_11: -7565802374205196002
+      Male Mining Helmet_12: -9156556179053103363
+      Male Mining Helmet_13: -613197185290387398
+      Male Mining Helmet_14: 8426177765023303643
+      Male Mining Helmet_15: 4502807281075285085
+      Male Mining Helmet_16: 4880500602386195391
+      Male Mining Helmet_17: -8912664018593964623
+      Male Mining Helmet_18: 3213204728969981539
+      Male Mining Helmet_19: -5401167240667430208
+      Male Mining Helmet_2: 5425120297179182680
+      Male Mining Helmet_20: 150755416542517990
+      Male Mining Helmet_21: 8383304235028857142
+      Male Mining Helmet_22: 6812542600820075692
+      Male Mining Helmet_23: 8625297487746761109
+      Male Mining Helmet_24: 7516955525004440477
+      Male Mining Helmet_25: -3204354665846220661
+      Male Mining Helmet_26: -7635672549333892550
+      Male Mining Helmet_27: 1904903714813287064
+      Male Mining Helmet_28: 6420376919742231718
+      Male Mining Helmet_29: -7386619723475112853
+      Male Mining Helmet_3: -5756953847875756627
+      Male Mining Helmet_30: 1475070165186443412
+      Male Mining Helmet_31: 3501322539273340443
+      Male Mining Helmet_32: -521446875559001542
+      Male Mining Helmet_33: -2000783725304812787
+      Male Mining Helmet_34: -5262850887715242212
+      Male Mining Helmet_35: 6938731534116007256
+      Male Mining Helmet_36: 978267012780425241
+      Male Mining Helmet_37: 654964330214460100
+      Male Mining Helmet_38: -8309900927138557200
+      Male Mining Helmet_39: -379028532117418963
+      Male Mining Helmet_4: 6956341662622195827
+      Male Mining Helmet_40: -1734659428859340532
+      Male Mining Helmet_41: 8582793615459349545
+      Male Mining Helmet_42: 9161530925010596096
+      Male Mining Helmet_43: 2254000963898586175
+      Male Mining Helmet_44: -9127939900349719142
+      Male Mining Helmet_5: -6792034089854384141
+      Male Mining Helmet_6: 2874467586119986730
+      Male Mining Helmet_7: -4207771226082253698
+      Male Mining Helmet_8: 3660314825969094160
+      Male Mining Helmet_9: -3805416523970624335
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

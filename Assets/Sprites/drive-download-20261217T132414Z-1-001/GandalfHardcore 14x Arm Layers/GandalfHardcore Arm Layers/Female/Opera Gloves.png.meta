@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: f7c10e8ed0df6fa4997a68ecde7353e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7898796418432951073
+    second: Opera Gloves_0
+  - first:
+      213: 8411366475597387016
+    second: Opera Gloves_1
+  - first:
+      213: -2682705782499022474
+    second: Opera Gloves_2
+  - first:
+      213: 5685522842032861305
+    second: Opera Gloves_3
+  - first:
+      213: 1452906225266775868
+    second: Opera Gloves_4
+  - first:
+      213: 3841927455499851053
+    second: Opera Gloves_5
+  - first:
+      213: -6857560751278158807
+    second: Opera Gloves_6
+  - first:
+      213: -3723183599295876366
+    second: Opera Gloves_7
+  - first:
+      213: -1279289930040892213
+    second: Opera Gloves_8
+  - first:
+      213: 5377362852650060721
+    second: Opera Gloves_9
+  - first:
+      213: -8239637554454052767
+    second: Opera Gloves_10
+  - first:
+      213: -8189749150019179489
+    second: Opera Gloves_11
+  - first:
+      213: -1574567773409504870
+    second: Opera Gloves_12
+  - first:
+      213: -4375197113660194456
+    second: Opera Gloves_13
+  - first:
+      213: -6923986763872852283
+    second: Opera Gloves_14
+  - first:
+      213: -1692865757090627527
+    second: Opera Gloves_15
+  - first:
+      213: -6272089327417034725
+    second: Opera Gloves_16
+  - first:
+      213: -5633031991006271124
+    second: Opera Gloves_17
+  - first:
+      213: 7617862950781321512
+    second: Opera Gloves_18
+  - first:
+      213: 7849979184033483966
+    second: Opera Gloves_19
+  - first:
+      213: -7268199401475484852
+    second: Opera Gloves_20
+  - first:
+      213: 2289736842501981764
+    second: Opera Gloves_21
+  - first:
+      213: 7096890371594217845
+    second: Opera Gloves_22
+  - first:
+      213: -7804150077623584007
+    second: Opera Gloves_23
+  - first:
+      213: 3899846389022764124
+    second: Opera Gloves_24
+  - first:
+      213: 7970898860374978204
+    second: Opera Gloves_25
+  - first:
+      213: -7735124226776432196
+    second: Opera Gloves_26
+  - first:
+      213: -2154976035088265182
+    second: Opera Gloves_27
+  - first:
+      213: -8372245522439742180
+    second: Opera Gloves_28
+  - first:
+      213: 7390701156582395472
+    second: Opera Gloves_29
+  - first:
+      213: 7849457623247120982
+    second: Opera Gloves_30
+  - first:
+      213: 9024933952361629850
+    second: Opera Gloves_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Opera Gloves_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 15
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123e2d13e792e9d60800000000000000
+      internalID: 7898796418432951073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 271
+        width: 95
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8059c958e3d2bb470800000000000000
+      internalID: 8411366475597387016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_2
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 271
+        width: 96
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679624ded4d15cad0800000000000000
+      internalID: -2682705782499022474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 95
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970fcb1d6e807ee40800000000000000
+      internalID: 5685522842032861305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_4
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 271
+        width: 10
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37daf89382c92410800000000000000
+      internalID: 1452906225266775868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 274
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2593e55aa4415530800000000000000
+      internalID: 3841927455499851053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_6
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 271
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c876264dc05d0a0800000000000000
+      internalID: -6857560751278158807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_7
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 213
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2b8622e38945cc0800000000000000
+      internalID: -3723183599295876366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_8
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 213
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4ad2b269c0f3ee0800000000000000
+      internalID: -1279289930040892213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_9
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 213
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb8694260b30aa40800000000000000
+      internalID: 5377362852650060721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_10
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 213
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1604cc8bc4de6ad80800000000000000
+      internalID: -8239637554454052767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_11
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 213
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1cac890a8a285e80800000000000000
+      internalID: -8189749150019179489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_12
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 213
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a911627d3f2062ae0800000000000000
+      internalID: -1574567773409504870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 213
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86148f9e76d2843c0800000000000000
+      internalID: -4375197113660194456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_14
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 213
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c62add19be09ef90800000000000000
+      internalID: -6923986763872852283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_15
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 162
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930c038209bb188e0800000000000000
+      internalID: -1692865757090627527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_16
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 160
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18f9c7dcff05f8a0800000000000000
+      internalID: -6272089327417034725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 162
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69e8afcf3373d1b0800000000000000
+      internalID: -5633031991006271124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_18
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 160
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8210ee81ef518b960800000000000000
+      internalID: 7617862950781321512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_19
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 162
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcc6861a7ab0fc60800000000000000
+      internalID: 7849979184033483966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_20
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 160
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43d856272b222b90800000000000000
+      internalID: -7268199401475484852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_21
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 162
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4468476d687c6cf10800000000000000
+      internalID: 2289736842501981764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_22
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 160
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57963c821383d7260800000000000000
+      internalID: 7096890371594217845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_23
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 12
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fab8614ad612b390800000000000000
+      internalID: -7804150077623584007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_24
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 5
+        width: 95
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5caa48e0a90f1630800000000000000
+      internalID: 3899846389022764124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_25
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 83
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e673928425e9e60800000000000000
+      internalID: 7970898860374978204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_26
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 6
+        width: 16
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb109798f7157a490800000000000000
+      internalID: -7735124226776432196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_27
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 5
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2209511b6bcf712e0800000000000000
+      internalID: -2154976035088265182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_28
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 79
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ddf9e2e0fcfcb80800000000000000
+      internalID: -8372245522439742180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_29
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 5
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e89275b8b019660800000000000000
+      internalID: 7390701156582395472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_30
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 104
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a6021ce10eeec60800000000000000
+      internalID: 7849457623247120982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Opera Gloves_31
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 24
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9880ef0d910f3d70800000000000000
+      internalID: 9024933952361629850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Opera Gloves_0: 7898796418432951073
+      Opera Gloves_1: 8411366475597387016
+      Opera Gloves_10: -8239637554454052767
+      Opera Gloves_11: -8189749150019179489
+      Opera Gloves_12: -1574567773409504870
+      Opera Gloves_13: -4375197113660194456
+      Opera Gloves_14: -6923986763872852283
+      Opera Gloves_15: -1692865757090627527
+      Opera Gloves_16: -6272089327417034725
+      Opera Gloves_17: -5633031991006271124
+      Opera Gloves_18: 7617862950781321512
+      Opera Gloves_19: 7849979184033483966
+      Opera Gloves_2: -2682705782499022474
+      Opera Gloves_20: -7268199401475484852
+      Opera Gloves_21: 2289736842501981764
+      Opera Gloves_22: 7096890371594217845
+      Opera Gloves_23: -7804150077623584007
+      Opera Gloves_24: 3899846389022764124
+      Opera Gloves_25: 7970898860374978204
+      Opera Gloves_26: -7735124226776432196
+      Opera Gloves_27: -2154976035088265182
+      Opera Gloves_28: -8372245522439742180
+      Opera Gloves_29: 7390701156582395472
+      Opera Gloves_3: 5685522842032861305
+      Opera Gloves_30: 7849457623247120982
+      Opera Gloves_31: 9024933952361629850
+      Opera Gloves_4: 1452906225266775868
+      Opera Gloves_5: 3841927455499851053
+      Opera Gloves_6: -6857560751278158807
+      Opera Gloves_7: -3723183599295876366
+      Opera Gloves_8: -1279289930040892213
+      Opera Gloves_9: 5377362852650060721
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

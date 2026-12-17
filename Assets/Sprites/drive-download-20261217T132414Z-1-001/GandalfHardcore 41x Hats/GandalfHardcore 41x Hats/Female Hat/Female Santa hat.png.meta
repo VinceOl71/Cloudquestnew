@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 3ddd651eeedc10f41a01d0ec1a622469
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9157473318920907483
+    second: Female Santa hat_0
+  - first:
+      213: -3981869573410516171
+    second: Female Santa hat_1
+  - first:
+      213: -167565674243703615
+    second: Female Santa hat_2
+  - first:
+      213: -3185456628972628479
+    second: Female Santa hat_3
+  - first:
+      213: 8514649861736964987
+    second: Female Santa hat_4
+  - first:
+      213: -3569764609600326244
+    second: Female Santa hat_5
+  - first:
+      213: 3290104351475990015
+    second: Female Santa hat_6
+  - first:
+      213: -7139737734571495116
+    second: Female Santa hat_7
+  - first:
+      213: -4977632594976294147
+    second: Female Santa hat_8
+  - first:
+      213: -4717878476166479492
+    second: Female Santa hat_9
+  - first:
+      213: -4013627772108585198
+    second: Female Santa hat_10
+  - first:
+      213: 2872441766485581643
+    second: Female Santa hat_11
+  - first:
+      213: 1019954149038038712
+    second: Female Santa hat_12
+  - first:
+      213: -1228281916162833831
+    second: Female Santa hat_13
+  - first:
+      213: 4366260796751710440
+    second: Female Santa hat_14
+  - first:
+      213: 7573442738549626999
+    second: Female Santa hat_15
+  - first:
+      213: -8157361429842004203
+    second: Female Santa hat_16
+  - first:
+      213: 3889720957625972301
+    second: Female Santa hat_17
+  - first:
+      213: -8216625780869394948
+    second: Female Santa hat_18
+  - first:
+      213: -8938490964094038796
+    second: Female Santa hat_19
+  - first:
+      213: 2885819665751853295
+    second: Female Santa hat_20
+  - first:
+      213: 76392557584177583
+    second: Female Santa hat_21
+  - first:
+      213: -3952438168924486543
+    second: Female Santa hat_22
+  - first:
+      213: 264915642833074325
+    second: Female Santa hat_23
+  - first:
+      213: 5701230287060967592
+    second: Female Santa hat_24
+  - first:
+      213: -7464646792995448886
+    second: Female Santa hat_25
+  - first:
+      213: -8541224704255384072
+    second: Female Santa hat_26
+  - first:
+      213: -2907818682953995255
+    second: Female Santa hat_27
+  - first:
+      213: 5522592357334399804
+    second: Female Santa hat_28
+  - first:
+      213: -234182228760679235
+    second: Female Santa hat_29
+  - first:
+      213: -4452918378198260347
+    second: Female Santa hat_30
+  - first:
+      213: 6504110241373106679
+    second: Female Santa hat_31
+  - first:
+      213: -2970282122761656760
+    second: Female Santa hat_32
+  - first:
+      213: -5669705556046999243
+    second: Female Santa hat_33
+  - first:
+      213: 3484951292787792753
+    second: Female Santa hat_34
+  - first:
+      213: -4162304920874475133
+    second: Female Santa hat_35
+  - first:
+      213: -2951147071043022690
+    second: Female Santa hat_36
+  - first:
+      213: -5658344918241576428
+    second: Female Santa hat_37
+  - first:
+      213: -3175768944532976635
+    second: Female Santa hat_38
+  - first:
+      213: -4951752347424885936
+    second: Female Santa hat_39
+  - first:
+      213: -5990464247155668197
+    second: Female Santa hat_40
+  - first:
+      213: 3065043332613934210
+    second: Female Santa hat_41
+  - first:
+      213: 6065867161587973105
+    second: Female Santa hat_42
+  - first:
+      213: 5978450793990401825
+    second: Female Santa hat_43
+  - first:
+      213: -1450722453574429702
+    second: Female Santa hat_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Santa hat_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 416
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdae5661771e51f70800000000000000
+      internalID: 9157473318920907483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 416
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5331ee648be8db8c0800000000000000
+      internalID: -3981869573410516171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 417
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccb72638efacadf0800000000000000
+      internalID: -167565674243703615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 417
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1065caeb21cfac3d0800000000000000
+      internalID: -3185456628972628479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 417
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7329abcfec1a2670800000000000000
+      internalID: 8514649861736964987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 352
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95f2014006a57ec0800000000000000
+      internalID: -3569764609600326244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 352
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd71b7d97cc8ad20800000000000000
+      internalID: 3290104351475990015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 352
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431f96dbb5e8aec90800000000000000
+      internalID: -7139737734571495116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 353
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa380a0785ebeab0800000000000000
+      internalID: -4977632594976294147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 352
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71c2a6b58ab68eb0800000000000000
+      internalID: -4717878476166479492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 352
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21743de6ecabc48c0800000000000000
+      internalID: -4013627772108585198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 352
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f5e595196fcd720800000000000000
+      internalID: 2872441766485581643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 353
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be199405ea972e00800000000000000
+      internalID: 1019954149038038712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 289
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952041fda1444fee0800000000000000
+      internalID: -1228281916162833831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 288
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8891baf03189c30800000000000000
+      internalID: 4366260796751710440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778130e7b064a1960800000000000000
+      internalID: 7573442738549626999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 289
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5177bc5cffa3bce80800000000000000
+      internalID: -8157361429842004203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 289
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4630b23a901bf530800000000000000
+      internalID: 3889720957625972301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 288
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd86f6c26ea8fd80800000000000000
+      internalID: -8216625780869394948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcc22983d914f380800000000000000
+      internalID: -8938490964094038796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 289
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8c9fe32bd7c0820800000000000000
+      internalID: 2885819665751853295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_21
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 226
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9d94a50a66f0100800000000000000
+      internalID: 76392557584177583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_22
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 226
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1748f802d6e1629c0800000000000000
+      internalID: -3952438168924486543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 226
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5987282af5b2da300800000000000000
+      internalID: 264915642833074325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_24
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 226
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0a7fa5db6de1f40800000000000000
+      internalID: 5701230287060967592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 165
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac75fb98a4f386890800000000000000
+      internalID: -7464646792995448886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_26
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 165
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f521148269777980800000000000000
+      internalID: -8541224704255384072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 165
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c684b605a55a7d0800000000000000
+      internalID: -2907818682953995255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_28
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 165
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b34323d7034ac40800000000000000
+      internalID: 5522592357334399804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 96
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbca202f08400ccf0800000000000000
+      internalID: -234182228760679235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_30
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 96
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5852fadd35e0432c0800000000000000
+      internalID: -4452918378198260347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 97
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f13605edcd334a50800000000000000
+      internalID: 6504110241373106679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 97
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8462916852077c6d0800000000000000
+      internalID: -2970282122761656760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 95
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53192ce06d82151b0800000000000000
+      internalID: -5669705556046999243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 96
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b972a9cb80d5030800000000000000
+      internalID: 3484951292787792753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 32
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381aa603ab58c36c0800000000000000
+      internalID: -4162304920874475133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 30
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90db8eef5b6b07d0800000000000000
+      internalID: -2951147071043022690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 24
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41af29ba6458971b0800000000000000
+      internalID: -5658344918241576428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_38
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 22
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c056c88f66de3d0800000000000000
+      internalID: -3175768944532976635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 24
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053780cb977d74bb0800000000000000
+      internalID: -4951752347424885936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_40
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 23
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bcb9c81889ddca0800000000000000
+      internalID: -5990464247155668197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 23
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c02a5fba8398a20800000000000000
+      internalID: 3065043332613934210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_42
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb782d8b0a4e2450800000000000000
+      internalID: 6065867161587973105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_43
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f23fa6259b7f250800000000000000
+      internalID: 5978450793990401825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Santa hat_44
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 0
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3530f5d9ffddbe0800000000000000
+      internalID: -1450722453574429702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Santa hat_0: 9157473318920907483
+      Female Santa hat_1: -3981869573410516171
+      Female Santa hat_10: -4013627772108585198
+      Female Santa hat_11: 2872441766485581643
+      Female Santa hat_12: 1019954149038038712
+      Female Santa hat_13: -1228281916162833831
+      Female Santa hat_14: 4366260796751710440
+      Female Santa hat_15: 7573442738549626999
+      Female Santa hat_16: -8157361429842004203
+      Female Santa hat_17: 3889720957625972301
+      Female Santa hat_18: -8216625780869394948
+      Female Santa hat_19: -8938490964094038796
+      Female Santa hat_2: -167565674243703615
+      Female Santa hat_20: 2885819665751853295
+      Female Santa hat_21: 76392557584177583
+      Female Santa hat_22: -3952438168924486543
+      Female Santa hat_23: 264915642833074325
+      Female Santa hat_24: 5701230287060967592
+      Female Santa hat_25: -7464646792995448886
+      Female Santa hat_26: -8541224704255384072
+      Female Santa hat_27: -2907818682953995255
+      Female Santa hat_28: 5522592357334399804
+      Female Santa hat_29: -234182228760679235
+      Female Santa hat_3: -3185456628972628479
+      Female Santa hat_30: -4452918378198260347
+      Female Santa hat_31: 6504110241373106679
+      Female Santa hat_32: -2970282122761656760
+      Female Santa hat_33: -5669705556046999243
+      Female Santa hat_34: 3484951292787792753
+      Female Santa hat_35: -4162304920874475133
+      Female Santa hat_36: -2951147071043022690
+      Female Santa hat_37: -5658344918241576428
+      Female Santa hat_38: -3175768944532976635
+      Female Santa hat_39: -4951752347424885936
+      Female Santa hat_4: 8514649861736964987
+      Female Santa hat_40: -5990464247155668197
+      Female Santa hat_41: 3065043332613934210
+      Female Santa hat_42: 6065867161587973105
+      Female Santa hat_43: 5978450793990401825
+      Female Santa hat_44: -1450722453574429702
+      Female Santa hat_5: -3569764609600326244
+      Female Santa hat_6: 3290104351475990015
+      Female Santa hat_7: -7139737734571495116
+      Female Santa hat_8: -4977632594976294147
+      Female Santa hat_9: -4717878476166479492
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

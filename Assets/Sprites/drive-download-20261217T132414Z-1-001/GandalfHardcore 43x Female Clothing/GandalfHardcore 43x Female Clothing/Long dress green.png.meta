@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: 477f73679ff72734fb49e640c81f57d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7305552261711095000
+    second: Long dress green_0
+  - first:
+      213: -6120801269746624964
+    second: Long dress green_1
+  - first:
+      213: -1427764962904777197
+    second: Long dress green_2
+  - first:
+      213: 3950083893848140832
+    second: Long dress green_3
+  - first:
+      213: -5274791798455877579
+    second: Long dress green_4
+  - first:
+      213: -2375577117080179916
+    second: Long dress green_5
+  - first:
+      213: -5839822514379837590
+    second: Long dress green_6
+  - first:
+      213: -9126019392956416430
+    second: Long dress green_7
+  - first:
+      213: -3103002648893894437
+    second: Long dress green_8
+  - first:
+      213: -6148873332814366145
+    second: Long dress green_9
+  - first:
+      213: -7266485454354841492
+    second: Long dress green_10
+  - first:
+      213: 4113807354751167802
+    second: Long dress green_11
+  - first:
+      213: 6813363981650910044
+    second: Long dress green_12
+  - first:
+      213: -5684790849164743593
+    second: Long dress green_13
+  - first:
+      213: 257352284435863775
+    second: Long dress green_14
+  - first:
+      213: 3555855387255653611
+    second: Long dress green_15
+  - first:
+      213: -1002732641179873510
+    second: Long dress green_16
+  - first:
+      213: 5127509776993500976
+    second: Long dress green_17
+  - first:
+      213: -8928416337514163144
+    second: Long dress green_18
+  - first:
+      213: 7743594749489746209
+    second: Long dress green_19
+  - first:
+      213: 5431854144264765500
+    second: Long dress green_20
+  - first:
+      213: -772453842357925742
+    second: Long dress green_21
+  - first:
+      213: 516094769824027015
+    second: Long dress green_22
+  - first:
+      213: 8820663850760637471
+    second: Long dress green_23
+  - first:
+      213: -8552603966607275096
+    second: Long dress green_24
+  - first:
+      213: 2542843768448741671
+    second: Long dress green_25
+  - first:
+      213: 2334354839839375852
+    second: Long dress green_26
+  - first:
+      213: -3793764058888792748
+    second: Long dress green_27
+  - first:
+      213: -388940061189253348
+    second: Long dress green_28
+  - first:
+      213: 4214283069438934004
+    second: Long dress green_29
+  - first:
+      213: 7341969735312198958
+    second: Long dress green_30
+  - first:
+      213: -943324296661206786
+    second: Long dress green_31
+  - first:
+      213: 5206970893884515098
+    second: Long dress green_32
+  - first:
+      213: 1745956191622468340
+    second: Long dress green_33
+  - first:
+      213: -7216340852318739572
+    second: Long dress green_34
+  - first:
+      213: -6415668093098158548
+    second: Long dress green_35
+  - first:
+      213: -7374426667718215016
+    second: Long dress green_36
+  - first:
+      213: -4846905037239480310
+    second: Long dress green_37
+  - first:
+      213: -2997942890571380582
+    second: Long dress green_38
+  - first:
+      213: 5852356061611939162
+    second: Long dress green_39
+  - first:
+      213: 801404541435056486
+    second: Long dress green_40
+  - first:
+      213: -8670708610778094272
+    second: Long dress green_41
+  - first:
+      213: 1952062761712404047
+    second: Long dress green_42
+  - first:
+      213: 7401465450207664163
+    second: Long dress green_43
+  - first:
+      213: 8718386872605747391
+    second: Long dress green_44
+  - first:
+      213: 250854833542515924
+    second: Long dress green_45
+  - first:
+      213: 4829190668677895510
+    second: Long dress green_46
+  - first:
+      213: -12124490908652986
+    second: Long dress green_47
+  - first:
+      213: 6522151412162282293
+    second: Long dress green_48
+  - first:
+      213: 1768338313907283091
+    second: Long dress green_49
+  - first:
+      213: -3602031730611423363
+    second: Long dress green_50
+  - first:
+      213: -2184808556719859892
+    second: Long dress green_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Long dress green_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b98a8ace67d9a90800000000000000
+      internalID: -7305552261711095000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c361effacab8e0ba0800000000000000
+      internalID: -6120801269746624964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31edf43b45f8f2ce0800000000000000
+      internalID: -1427764962904777197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c6fcd7f5481d630800000000000000
+      internalID: 3950083893848140832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530c4ec6ecc2cc6b0800000000000000
+      internalID: -5274791798455877579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ba3e7c231480fd0800000000000000
+      internalID: -2375577117080179916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6faf072d58c4fea0800000000000000
+      internalID: -5839822514379837590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25eb18db6bdd95180800000000000000
+      internalID: -9126019392956416430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0559ff78befe4d0800000000000000
+      internalID: -3103002648893894437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a3abc2840daaaa0800000000000000
+      internalID: -6148873332814366145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 319
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6003af8af1482b90800000000000000
+      internalID: -7266485454354841492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d25564efd271930800000000000000
+      internalID: 4113807354751167802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_12
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b5ebb417eed8e50800000000000000
+      internalID: 6813363981650910044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 256
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ce42d87d09b11b0800000000000000
+      internalID: -5684790849164743593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd85fe70a8c429300800000000000000
+      internalID: 257352284435863775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_15
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4480e82afe85130800000000000000
+      internalID: 3555855387255653611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fc8cdb9f39512f0800000000000000
+      internalID: -1002732641179873510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f3a08b9f2982740800000000000000
+      internalID: 5127509776993500976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 256
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8349ca355a4e71480800000000000000
+      internalID: -8928416337514163144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1219ae7b566c67b60800000000000000
+      internalID: 7743594749489746209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_20
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3082a4a092d16b40800000000000000
+      internalID: 5431854144264765500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_21
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298ced0b251b745f0800000000000000
+      internalID: -772453842357925742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7815cc17579892700800000000000000
+      internalID: 516094769824027015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_23
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 194
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c87b3d90b496a70800000000000000
+      internalID: 8820663850760637471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_24
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abc6c9810c0f4980800000000000000
+      internalID: -8552603966607275096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_25
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721f3b15feef94320800000000000000
+      internalID: 2542843768448741671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_26
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 136
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce10750eb5b456020800000000000000
+      internalID: 2334354839839375852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 136
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4551a4c40b7d95bc0800000000000000
+      internalID: -3793764058888792748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_28
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 136
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1755e533153a9af0800000000000000
+      internalID: -388940061189253348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_29
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 136
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbb9d89f142c7a30800000000000000
+      internalID: 4214283069438934004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2dc3f8239ae3e560800000000000000
+      internalID: 7341969735312198958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef87385dc83a8e2f0800000000000000
+      internalID: -943324296661206786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_32
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 63
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13e8c5b070e24840800000000000000
+      internalID: 5206970893884515098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_33
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 63
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f21d03e7e1ea3810800000000000000
+      internalID: 1745956191622468340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 87
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83e6678a386adb90800000000000000
+      internalID: -7216340852318739572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_35
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26931a6cd7f6f6a0800000000000000
+      internalID: -6415668093098158548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 85
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89afc706406c8a990800000000000000
+      internalID: -7374426667718215016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_37
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a001a437c855cbcb0800000000000000
+      internalID: -4846905037239480310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_38
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98c59623da2566d0800000000000000
+      internalID: -2997942890571380582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_39
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55db77b4deb73150800000000000000
+      internalID: 5852356061611939162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_40
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6611f953f292f1b00800000000000000
+      internalID: 801404541435056486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_41
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045a6a735747ba780800000000000000
+      internalID: -8670708610778094272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_42
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46c2234dbe171b10800000000000000
+      internalID: 1952062761712404047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_43
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32854f0cc9947b660800000000000000
+      internalID: 7401465450207664163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8281c2baeedf870800000000000000
+      internalID: 8718386872605747391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dccd7b54273b7300800000000000000
+      internalID: 250854833542515924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_46
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6555d27b35bb40340800000000000000
+      internalID: 4829190668677895510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_47
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64aae4af6dce4dff0800000000000000
+      internalID: -12124490908652986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_48
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533ce3d4726538a50800000000000000
+      internalID: 6522151412162282293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_49
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3942823d3566a8810800000000000000
+      internalID: 1768338313907283091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_50
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d777833b933030ec0800000000000000
+      internalID: -3602031730611423363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Long dress green_51
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c479a7a71300ea1e0800000000000000
+      internalID: -2184808556719859892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Long dress green_0: -7305552261711095000
+      Long dress green_1: -6120801269746624964
+      Long dress green_10: -7266485454354841492
+      Long dress green_11: 4113807354751167802
+      Long dress green_12: 6813363981650910044
+      Long dress green_13: -5684790849164743593
+      Long dress green_14: 257352284435863775
+      Long dress green_15: 3555855387255653611
+      Long dress green_16: -1002732641179873510
+      Long dress green_17: 5127509776993500976
+      Long dress green_18: -8928416337514163144
+      Long dress green_19: 7743594749489746209
+      Long dress green_2: -1427764962904777197
+      Long dress green_20: 5431854144264765500
+      Long dress green_21: -772453842357925742
+      Long dress green_22: 516094769824027015
+      Long dress green_23: 8820663850760637471
+      Long dress green_24: -8552603966607275096
+      Long dress green_25: 2542843768448741671
+      Long dress green_26: 2334354839839375852
+      Long dress green_27: -3793764058888792748
+      Long dress green_28: -388940061189253348
+      Long dress green_29: 4214283069438934004
+      Long dress green_3: 3950083893848140832
+      Long dress green_30: 7341969735312198958
+      Long dress green_31: -943324296661206786
+      Long dress green_32: 5206970893884515098
+      Long dress green_33: 1745956191622468340
+      Long dress green_34: -7216340852318739572
+      Long dress green_35: -6415668093098158548
+      Long dress green_36: -7374426667718215016
+      Long dress green_37: -4846905037239480310
+      Long dress green_38: -2997942890571380582
+      Long dress green_39: 5852356061611939162
+      Long dress green_4: -5274791798455877579
+      Long dress green_40: 801404541435056486
+      Long dress green_41: -8670708610778094272
+      Long dress green_42: 1952062761712404047
+      Long dress green_43: 7401465450207664163
+      Long dress green_44: 8718386872605747391
+      Long dress green_45: 250854833542515924
+      Long dress green_46: 4829190668677895510
+      Long dress green_47: -12124490908652986
+      Long dress green_48: 6522151412162282293
+      Long dress green_49: 1768338313907283091
+      Long dress green_5: -2375577117080179916
+      Long dress green_50: -3602031730611423363
+      Long dress green_51: -2184808556719859892
+      Long dress green_6: -5839822514379837590
+      Long dress green_7: -9126019392956416430
+      Long dress green_8: -3103002648893894437
+      Long dress green_9: -6148873332814366145
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

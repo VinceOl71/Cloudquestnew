@@ -1,0 +1,1937 @@
+fileFormatVersion: 2
+guid: c31fe428cd06c624b9ec88bf556cd3e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5309287273330234679
+    second: Pink Thigh-High Boots_0
+  - first:
+      213: 4184715725333424749
+    second: Pink Thigh-High Boots_1
+  - first:
+      213: -1148845833775577427
+    second: Pink Thigh-High Boots_2
+  - first:
+      213: 8805621290783336356
+    second: Pink Thigh-High Boots_3
+  - first:
+      213: -747528086712650905
+    second: Pink Thigh-High Boots_4
+  - first:
+      213: -6596076778144988575
+    second: Pink Thigh-High Boots_5
+  - first:
+      213: -2035256879169187962
+    second: Pink Thigh-High Boots_6
+  - first:
+      213: 4295286827561707980
+    second: Pink Thigh-High Boots_7
+  - first:
+      213: -280945543322736056
+    second: Pink Thigh-High Boots_8
+  - first:
+      213: -7836858346932053937
+    second: Pink Thigh-High Boots_9
+  - first:
+      213: -5579734087303920021
+    second: Pink Thigh-High Boots_10
+  - first:
+      213: -8571094667008007725
+    second: Pink Thigh-High Boots_11
+  - first:
+      213: 5797588377713940589
+    second: Pink Thigh-High Boots_12
+  - first:
+      213: -1377319942497199539
+    second: Pink Thigh-High Boots_13
+  - first:
+      213: 9154815335333668416
+    second: Pink Thigh-High Boots_14
+  - first:
+      213: 5595098435886115488
+    second: Pink Thigh-High Boots_15
+  - first:
+      213: 330533851640809623
+    second: Pink Thigh-High Boots_16
+  - first:
+      213: -5026906268854495230
+    second: Pink Thigh-High Boots_17
+  - first:
+      213: -150875269154205234
+    second: Pink Thigh-High Boots_18
+  - first:
+      213: -2370903186208254872
+    second: Pink Thigh-High Boots_19
+  - first:
+      213: -6684010824915851492
+    second: Pink Thigh-High Boots_20
+  - first:
+      213: 5941881267887114161
+    second: Pink Thigh-High Boots_21
+  - first:
+      213: -7900108603559575535
+    second: Pink Thigh-High Boots_22
+  - first:
+      213: -7404506308800791889
+    second: Pink Thigh-High Boots_23
+  - first:
+      213: 567067214946451208
+    second: Pink Thigh-High Boots_24
+  - first:
+      213: 8186634712369909014
+    second: Pink Thigh-High Boots_25
+  - first:
+      213: -2964988254504248691
+    second: Pink Thigh-High Boots_26
+  - first:
+      213: -6420720541310318651
+    second: Pink Thigh-High Boots_27
+  - first:
+      213: 4005959212754620619
+    second: Pink Thigh-High Boots_28
+  - first:
+      213: -6801324851997637638
+    second: Pink Thigh-High Boots_29
+  - first:
+      213: 311851944615575838
+    second: Pink Thigh-High Boots_30
+  - first:
+      213: 9013090905061262905
+    second: Pink Thigh-High Boots_31
+  - first:
+      213: -2119360335074631182
+    second: Pink Thigh-High Boots_32
+  - first:
+      213: -6069014121301211909
+    second: Pink Thigh-High Boots_33
+  - first:
+      213: 8237869443268720794
+    second: Pink Thigh-High Boots_34
+  - first:
+      213: -8966303879468782081
+    second: Pink Thigh-High Boots_35
+  - first:
+      213: -7408484940329152719
+    second: Pink Thigh-High Boots_36
+  - first:
+      213: 7574567035209690394
+    second: Pink Thigh-High Boots_37
+  - first:
+      213: -2236164268369963715
+    second: Pink Thigh-High Boots_38
+  - first:
+      213: -6863494021676745355
+    second: Pink Thigh-High Boots_39
+  - first:
+      213: 4733530443063612795
+    second: Pink Thigh-High Boots_40
+  - first:
+      213: 2008867913468541897
+    second: Pink Thigh-High Boots_41
+  - first:
+      213: -610819277442807127
+    second: Pink Thigh-High Boots_42
+  - first:
+      213: 17028480054117700
+    second: Pink Thigh-High Boots_43
+  - first:
+      213: -8213340804222255265
+    second: Pink Thigh-High Boots_44
+  - first:
+      213: -4546510957338621748
+    second: Pink Thigh-High Boots_45
+  - first:
+      213: 1543012285912226794
+    second: Pink Thigh-High Boots_46
+  - first:
+      213: 1644234811562590229
+    second: Pink Thigh-High Boots_47
+  - first:
+      213: 8927579981917416610
+    second: Pink Thigh-High Boots_48
+  - first:
+      213: -6500843110686202621
+    second: Pink Thigh-High Boots_49
+  - first:
+      213: 8600655816519031901
+    second: Pink Thigh-High Boots_50
+  - first:
+      213: 6022244681691907917
+    second: Pink Thigh-High Boots_51
+  - first:
+      213: -2997022181697468701
+    second: Pink Thigh-High Boots_52
+  - first:
+      213: -7173296497744049408
+    second: Pink Thigh-High Boots_53
+  - first:
+      213: -3341218408700181921
+    second: Pink Thigh-High Boots_54
+  - first:
+      213: 346452619813480730
+    second: Pink Thigh-High Boots_55
+  - first:
+      213: 2149361160267283853
+    second: Pink Thigh-High Boots_56
+  - first:
+      213: -6333659985386599009
+    second: Pink Thigh-High Boots_57
+  - first:
+      213: -8631177854875338190
+    second: Pink Thigh-High Boots_58
+  - first:
+      213: 6996347465993439029
+    second: Pink Thigh-High Boots_59
+  - first:
+      213: -8066317520461023990
+    second: Pink Thigh-High Boots_60
+  - first:
+      213: -147727988017615049
+    second: Pink Thigh-High Boots_61
+  - first:
+      213: 5138778812014864107
+    second: Pink Thigh-High Boots_62
+  - first:
+      213: -1159716513912614016
+    second: Pink Thigh-High Boots_63
+  - first:
+      213: 274761973937335536
+    second: Pink Thigh-High Boots_64
+  - first:
+      213: -8003168749613375717
+    second: Pink Thigh-High Boots_65
+  - first:
+      213: -1929661265590521352
+    second: Pink Thigh-High Boots_66
+  - first:
+      213: 6999045638294502089
+    second: Pink Thigh-High Boots_67
+  - first:
+      213: -50970031547098120
+    second: Pink Thigh-High Boots_68
+  - first:
+      213: -7010539511438604658
+    second: Pink Thigh-High Boots_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735d95135a06ea940800000000000000
+      internalID: 5309287273330234679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a6d76d7c8131a30800000000000000
+      internalID: 4184715725333424749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_2
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da68e101dca7e00f0800000000000000
+      internalID: -1148845833775577427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7e1c7e8e9d33a70800000000000000
+      internalID: 8805621290783336356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7637ddb6a2f30a5f0800000000000000
+      internalID: -747528086712650905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_5
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16207772e170674a0800000000000000
+      internalID: -6596076778144988575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_6
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f4372d6a051c3e0800000000000000
+      internalID: -2035256879169187962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_7
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9ea3dbc9ceb9b30800000000000000
+      internalID: 4295286827561707980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_8
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ae4015481e91cf0800000000000000
+      internalID: -280945543322736056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_9
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f485f0cdad2ed3390800000000000000
+      internalID: -7836858346932053937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 323
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b668c19096dc092b0800000000000000
+      internalID: -5579734087303920021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 319
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d12ebcdfca5d0980800000000000000
+      internalID: -8571094667008007725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_12
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68929f99eb257050800000000000000
+      internalID: 5797588377713940589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_13
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 319
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a94654fc6c2ece0800000000000000
+      internalID: -1377319942497199539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 319
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046acde0b007c0f70800000000000000
+      internalID: 9154815335333668416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_15
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 319
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aae5522268c5ad40800000000000000
+      internalID: 5595098435886115488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_16
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 319
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798ca4d69ca469400800000000000000
+      internalID: 330533851640809623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_17
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 319
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2085eb5d167dc3ab0800000000000000
+      internalID: -5026906268854495230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_18
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 319
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec11ca8fdbbf7edf0800000000000000
+      internalID: -150875269154205234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_19
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 319
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864173d1d1cd81fd0800000000000000
+      internalID: -2370903186208254872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 260
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c176602719f9d33a0800000000000000
+      internalID: -6684010824915851492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 255
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b785fd188dc57250800000000000000
+      internalID: 5941881267887114161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11003d5e41d2d5290800000000000000
+      internalID: -7900108603559575535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_23
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 259
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa3ace2eb8ed3990800000000000000
+      internalID: -7404506308800791889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_24
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 255
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f37a6a0a0aed700800000000000000
+      internalID: 567067214946451208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_25
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 255
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dc0b075e4cc9170800000000000000
+      internalID: 8186634712369909014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_26
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 255
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a911744ee3ad6d0800000000000000
+      internalID: -2964988254504248691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_27
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 255
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c70525afa405e6a0800000000000000
+      internalID: -6420720541310318651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_28
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 261
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc051f4fda6089730800000000000000
+      internalID: 4005959212754620619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_29
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 255
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af305a20517dc91a0800000000000000
+      internalID: -6801324851997637638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_30
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 255
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11835df0bbe35400800000000000000
+      internalID: 311851944615575838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_31
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9360b7cbc6ee41d70800000000000000
+      internalID: 9013090905061262905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_32
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1e2dc01058692e0800000000000000
+      internalID: -2119360335074631182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_33
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4030bcfc786cba0800000000000000
+      internalID: -6069014121301211909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_34
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98b310dc9ac25270800000000000000
+      internalID: 8237869443268720794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_35
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd6e0c802a419380800000000000000
+      internalID: -8966303879468782081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_36
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f89d7d236cf2990800000000000000
+      internalID: -7408484940329152719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dae0536944e1960800000000000000
+      internalID: 7574567035209690394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_38
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d351364127c87f0e0800000000000000
+      internalID: -2236164268369963715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_39
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57db0f73d88ffb0a0800000000000000
+      internalID: -6863494021676745355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_40
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75dd40dbd0e0b140800000000000000
+      internalID: 4733530443063612795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_41
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbf8fe49bee0eb10800000000000000
+      internalID: 2008867913468541897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_42
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa8f0a7a1fe587f0800000000000000
+      internalID: -610819277442807127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_43
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445c0b8ff4f7c3000800000000000000
+      internalID: 17028480054117700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_44
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f7c110e0a540e80800000000000000
+      internalID: -8213340804222255265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_45
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 63
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8096c6f5c87e0c0800000000000000
+      internalID: -4546510957338621748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_46
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb9cd1bf71e96510800000000000000
+      internalID: 1543012285912226794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_47
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510058e79de71d610800000000000000
+      internalID: 1644234811562590229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_48
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac631671b225eb70800000000000000
+      internalID: 8927579981917416610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_49
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305e00f32ad58c5a0800000000000000
+      internalID: -6500843110686202621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_50
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c930b95eaab5770800000000000000
+      internalID: 8600655816519031901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_51
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d474bba71af439350800000000000000
+      internalID: 6022244681691907917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_52
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 63
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6c4f364307866d0800000000000000
+      internalID: -2997022181697468701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_53
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b896f47d4537c90800000000000000
+      internalID: -7173296497744049408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_54
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f520e605f8b91a1d0800000000000000
+      internalID: -3341218408700181921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_55
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a196c7772d8dec400800000000000000
+      internalID: 346452619813480730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_56
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8db0c3669014dd10800000000000000
+      internalID: 2149361160267283853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_57
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d0deaecc15a18a0800000000000000
+      internalID: -6333659985386599009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_58
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23affee8875e73880800000000000000
+      internalID: -8631177854875338190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_59
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5374ebbb3f4081160800000000000000
+      internalID: 6996347465993439029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_60
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05396bc3feae0090800000000000000
+      internalID: -8066317520461023990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_61
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fa3d67d2a23fdf0800000000000000
+      internalID: -147727988017615049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_62
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be623756a1c905740800000000000000
+      internalID: 5138778812014864107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_63
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083951c99fbd7efe0800000000000000
+      internalID: -1159716513912614016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_64
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fce15e3f8620d300800000000000000
+      internalID: 274761973937335536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_65
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f99c1cc680fe090800000000000000
+      internalID: -8003168749613375717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_66
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 0
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f175af7d477835e0800000000000000
+      internalID: -1929661265590521352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_67
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca7a4decea912160800000000000000
+      internalID: 6999045638294502089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_68
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbd17fb60bea4ff0800000000000000
+      internalID: -50970031547098120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pink Thigh-High Boots_69
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e868cd0357f85be90800000000000000
+      internalID: -7010539511438604658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pink Thigh-High Boots_0: 5309287273330234679
+      Pink Thigh-High Boots_1: 4184715725333424749
+      Pink Thigh-High Boots_10: -5579734087303920021
+      Pink Thigh-High Boots_11: -8571094667008007725
+      Pink Thigh-High Boots_12: 5797588377713940589
+      Pink Thigh-High Boots_13: -1377319942497199539
+      Pink Thigh-High Boots_14: 9154815335333668416
+      Pink Thigh-High Boots_15: 5595098435886115488
+      Pink Thigh-High Boots_16: 330533851640809623
+      Pink Thigh-High Boots_17: -5026906268854495230
+      Pink Thigh-High Boots_18: -150875269154205234
+      Pink Thigh-High Boots_19: -2370903186208254872
+      Pink Thigh-High Boots_2: -1148845833775577427
+      Pink Thigh-High Boots_20: -6684010824915851492
+      Pink Thigh-High Boots_21: 5941881267887114161
+      Pink Thigh-High Boots_22: -7900108603559575535
+      Pink Thigh-High Boots_23: -7404506308800791889
+      Pink Thigh-High Boots_24: 567067214946451208
+      Pink Thigh-High Boots_25: 8186634712369909014
+      Pink Thigh-High Boots_26: -2964988254504248691
+      Pink Thigh-High Boots_27: -6420720541310318651
+      Pink Thigh-High Boots_28: 4005959212754620619
+      Pink Thigh-High Boots_29: -6801324851997637638
+      Pink Thigh-High Boots_3: 8805621290783336356
+      Pink Thigh-High Boots_30: 311851944615575838
+      Pink Thigh-High Boots_31: 9013090905061262905
+      Pink Thigh-High Boots_32: -2119360335074631182
+      Pink Thigh-High Boots_33: -6069014121301211909
+      Pink Thigh-High Boots_34: 8237869443268720794
+      Pink Thigh-High Boots_35: -8966303879468782081
+      Pink Thigh-High Boots_36: -7408484940329152719
+      Pink Thigh-High Boots_37: 7574567035209690394
+      Pink Thigh-High Boots_38: -2236164268369963715
+      Pink Thigh-High Boots_39: -6863494021676745355
+      Pink Thigh-High Boots_4: -747528086712650905
+      Pink Thigh-High Boots_40: 4733530443063612795
+      Pink Thigh-High Boots_41: 2008867913468541897
+      Pink Thigh-High Boots_42: -610819277442807127
+      Pink Thigh-High Boots_43: 17028480054117700
+      Pink Thigh-High Boots_44: -8213340804222255265
+      Pink Thigh-High Boots_45: -4546510957338621748
+      Pink Thigh-High Boots_46: 1543012285912226794
+      Pink Thigh-High Boots_47: 1644234811562590229
+      Pink Thigh-High Boots_48: 8927579981917416610
+      Pink Thigh-High Boots_49: -6500843110686202621
+      Pink Thigh-High Boots_5: -6596076778144988575
+      Pink Thigh-High Boots_50: 8600655816519031901
+      Pink Thigh-High Boots_51: 6022244681691907917
+      Pink Thigh-High Boots_52: -2997022181697468701
+      Pink Thigh-High Boots_53: -7173296497744049408
+      Pink Thigh-High Boots_54: -3341218408700181921
+      Pink Thigh-High Boots_55: 346452619813480730
+      Pink Thigh-High Boots_56: 2149361160267283853
+      Pink Thigh-High Boots_57: -6333659985386599009
+      Pink Thigh-High Boots_58: -8631177854875338190
+      Pink Thigh-High Boots_59: 6996347465993439029
+      Pink Thigh-High Boots_6: -2035256879169187962
+      Pink Thigh-High Boots_60: -8066317520461023990
+      Pink Thigh-High Boots_61: -147727988017615049
+      Pink Thigh-High Boots_62: 5138778812014864107
+      Pink Thigh-High Boots_63: -1159716513912614016
+      Pink Thigh-High Boots_64: 274761973937335536
+      Pink Thigh-High Boots_65: -8003168749613375717
+      Pink Thigh-High Boots_66: -1929661265590521352
+      Pink Thigh-High Boots_67: 6999045638294502089
+      Pink Thigh-High Boots_68: -50970031547098120
+      Pink Thigh-High Boots_69: -7010539511438604658
+      Pink Thigh-High Boots_7: 4295286827561707980
+      Pink Thigh-High Boots_8: -280945543322736056
+      Pink Thigh-High Boots_9: -7836858346932053937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

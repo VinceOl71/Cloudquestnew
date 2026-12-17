@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 2f7e0b824a9497d4696dc1935b6e2861
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2446825931806108114
+    second: Viking Helmet with horns_0
+  - first:
+      213: 8963510678762197376
+    second: Viking Helmet with horns_1
+  - first:
+      213: -7765413235560447758
+    second: Viking Helmet with horns_2
+  - first:
+      213: 4382628776538126820
+    second: Viking Helmet with horns_3
+  - first:
+      213: -3615480963641648774
+    second: Viking Helmet with horns_4
+  - first:
+      213: -9044752215159556431
+    second: Viking Helmet with horns_5
+  - first:
+      213: 4082854545224103055
+    second: Viking Helmet with horns_6
+  - first:
+      213: -3992944635249208994
+    second: Viking Helmet with horns_7
+  - first:
+      213: -425876888575794924
+    second: Viking Helmet with horns_8
+  - first:
+      213: -8378966336168655200
+    second: Viking Helmet with horns_9
+  - first:
+      213: -2126288025076666251
+    second: Viking Helmet with horns_10
+  - first:
+      213: -4224965877635013927
+    second: Viking Helmet with horns_11
+  - first:
+      213: -3094829598003654998
+    second: Viking Helmet with horns_12
+  - first:
+      213: 1158227942908408828
+    second: Viking Helmet with horns_13
+  - first:
+      213: 7898586225871462960
+    second: Viking Helmet with horns_14
+  - first:
+      213: -786305885585542871
+    second: Viking Helmet with horns_15
+  - first:
+      213: 7600541796823665229
+    second: Viking Helmet with horns_16
+  - first:
+      213: -4583276448787946514
+    second: Viking Helmet with horns_17
+  - first:
+      213: 1292583795069981345
+    second: Viking Helmet with horns_18
+  - first:
+      213: 7257349472486678438
+    second: Viking Helmet with horns_19
+  - first:
+      213: 2434975197684102285
+    second: Viking Helmet with horns_20
+  - first:
+      213: 8335004945307294313
+    second: Viking Helmet with horns_21
+  - first:
+      213: -4809307739647464859
+    second: Viking Helmet with horns_22
+  - first:
+      213: 1191147839394030935
+    second: Viking Helmet with horns_23
+  - first:
+      213: -8649583657638061361
+    second: Viking Helmet with horns_24
+  - first:
+      213: -8168720237325947701
+    second: Viking Helmet with horns_25
+  - first:
+      213: 3743473607494971205
+    second: Viking Helmet with horns_26
+  - first:
+      213: 2516450835275794623
+    second: Viking Helmet with horns_27
+  - first:
+      213: 3997184898308405815
+    second: Viking Helmet with horns_28
+  - first:
+      213: 4217714370477615372
+    second: Viking Helmet with horns_29
+  - first:
+      213: -2364364075717801664
+    second: Viking Helmet with horns_30
+  - first:
+      213: 8929609413257292980
+    second: Viking Helmet with horns_31
+  - first:
+      213: -5652271950826613567
+    second: Viking Helmet with horns_32
+  - first:
+      213: -1483997961902043621
+    second: Viking Helmet with horns_33
+  - first:
+      213: -1294762714286957292
+    second: Viking Helmet with horns_34
+  - first:
+      213: 2083694316380901225
+    second: Viking Helmet with horns_35
+  - first:
+      213: -6516865695247912886
+    second: Viking Helmet with horns_36
+  - first:
+      213: 5850813372330505441
+    second: Viking Helmet with horns_37
+  - first:
+      213: 6835388709778862661
+    second: Viking Helmet with horns_38
+  - first:
+      213: 6371361948832328923
+    second: Viking Helmet with horns_39
+  - first:
+      213: 3736777085058235991
+    second: Viking Helmet with horns_40
+  - first:
+      213: 8681500852489321769
+    second: Viking Helmet with horns_41
+  - first:
+      213: -6095136806685381060
+    second: Viking Helmet with horns_42
+  - first:
+      213: -7638316863551840882
+    second: Viking Helmet with horns_43
+  - first:
+      213: 7925936808964585008
+    second: Viking Helmet with horns_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Viking Helmet with horns_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 417
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e269b7367c02b0ed0800000000000000
+      internalID: -2446825931806108114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 417
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0819a0cb879c46c70800000000000000
+      internalID: 8963510678762197376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 418
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f08d402ec5bb3490800000000000000
+      internalID: -7765413235560447758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 418
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9b5ffe6a932dc30800000000000000
+      internalID: 4382628776538126820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 418
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79d3fd183b33ddc0800000000000000
+      internalID: -3615480963641648774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 353
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6bcfd08c59a7280800000000000000
+      internalID: -9044752215159556431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 353
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84fba5b39639a830800000000000000
+      internalID: 4082854545224103055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 354
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e515b2082063698c0800000000000000
+      internalID: -3992944635249208994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 354
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411246ae93bf61af0800000000000000
+      internalID: -425876888575794924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 353
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a606bbc28ee7bb80800000000000000
+      internalID: -8378966336168655200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 353
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57073278e48ed72e0800000000000000
+      internalID: -2126288025076666251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 354
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d22b6b4be7ed55c0800000000000000
+      internalID: -4224965877635013927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 354
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae80a2b0e4fc05d0800000000000000
+      internalID: -3094829598003654998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_13
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 290
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3bcf17d2ad21010800000000000000
+      internalID: 1158227942908408828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_14
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 289
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032acdce25a6d9d60800000000000000
+      internalID: 7898586225871462960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_15
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 290
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921ffdc86fa7615f0800000000000000
+      internalID: -786305885585542871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_16
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 290
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a0f2cae7c8a7960800000000000000
+      internalID: 7600541796823665229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_17
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 290
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3a4926a5ee460c0800000000000000
+      internalID: -4583276448787946514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_18
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 289
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2929bfc1e20f110800000000000000
+      internalID: 1292583795069981345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_19
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 290
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afdf66e4e847b460800000000000000
+      internalID: 7257349472486678438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_20
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 290
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84f8de8a05cac120800000000000000
+      internalID: 2434975197684102285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 229
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a5a2646d2eba370800000000000000
+      internalID: 8335004945307294313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 229
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56aa6c27718e14db0800000000000000
+      internalID: -4809307739647464859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 229
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7552e0226aec78010800000000000000
+      internalID: 1191147839394030935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 229
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca9577ad7186f780800000000000000
+      internalID: -8649583657638061361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 163
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc64a05930e2ae80800000000000000
+      internalID: -8168720237325947701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 163
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fa9c8896d73f330800000000000000
+      internalID: 3743473607494971205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 163
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb84953b3ba3ce220800000000000000
+      internalID: 2516450835275794623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 163
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a7a3dac7ad87730800000000000000
+      internalID: 3997184898308405815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_29
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 97
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09e060afd4588a30800000000000000
+      internalID: 4217714370477615372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 97
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049452b6667103fd0800000000000000
+      internalID: -2364364075717801664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 98
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc6f2443785ceb70800000000000000
+      internalID: 8929609413257292980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_32
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 98
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c453159b981f81b0800000000000000
+      internalID: -5652271950826613567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_33
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 95
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ecc6957b7c76be0800000000000000
+      internalID: -1483997961902043621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_34
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 97
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d518adb24180ee0800000000000000
+      internalID: -1294762714286957292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_35
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 33
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f426cd0f4caec10800000000000000
+      internalID: 2083694316380901225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_36
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 31
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40b1d19d217f85a0800000000000000
+      internalID: -6516865695247912886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_37
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 26
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e47dd063c3423150800000000000000
+      internalID: 5850813372330505441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_38
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 25
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542b51ce0dd2cde50800000000000000
+      internalID: 6835388709778862661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_39
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 26
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc679f7fef9b6850800000000000000
+      internalID: 6371361948832328923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_40
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 25
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e37b7e5f2bbd330800000000000000
+      internalID: 3736777085058235991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_41
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 25
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d70ed5703ea7870800000000000000
+      internalID: 8681500852489321769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_42
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 0
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3eeb142e59b96ba0800000000000000
+      internalID: -6095136806685381060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_43
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 0
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ddd1a384f3ff590800000000000000
+      internalID: -7638316863551840882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Viking Helmet with horns_44
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 0
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036f68ac8859efd60800000000000000
+      internalID: 7925936808964585008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Viking Helmet with horns_0: -2446825931806108114
+      Viking Helmet with horns_1: 8963510678762197376
+      Viking Helmet with horns_10: -2126288025076666251
+      Viking Helmet with horns_11: -4224965877635013927
+      Viking Helmet with horns_12: -3094829598003654998
+      Viking Helmet with horns_13: 1158227942908408828
+      Viking Helmet with horns_14: 7898586225871462960
+      Viking Helmet with horns_15: -786305885585542871
+      Viking Helmet with horns_16: 7600541796823665229
+      Viking Helmet with horns_17: -4583276448787946514
+      Viking Helmet with horns_18: 1292583795069981345
+      Viking Helmet with horns_19: 7257349472486678438
+      Viking Helmet with horns_2: -7765413235560447758
+      Viking Helmet with horns_20: 2434975197684102285
+      Viking Helmet with horns_21: 8335004945307294313
+      Viking Helmet with horns_22: -4809307739647464859
+      Viking Helmet with horns_23: 1191147839394030935
+      Viking Helmet with horns_24: -8649583657638061361
+      Viking Helmet with horns_25: -8168720237325947701
+      Viking Helmet with horns_26: 3743473607494971205
+      Viking Helmet with horns_27: 2516450835275794623
+      Viking Helmet with horns_28: 3997184898308405815
+      Viking Helmet with horns_29: 4217714370477615372
+      Viking Helmet with horns_3: 4382628776538126820
+      Viking Helmet with horns_30: -2364364075717801664
+      Viking Helmet with horns_31: 8929609413257292980
+      Viking Helmet with horns_32: -5652271950826613567
+      Viking Helmet with horns_33: -1483997961902043621
+      Viking Helmet with horns_34: -1294762714286957292
+      Viking Helmet with horns_35: 2083694316380901225
+      Viking Helmet with horns_36: -6516865695247912886
+      Viking Helmet with horns_37: 5850813372330505441
+      Viking Helmet with horns_38: 6835388709778862661
+      Viking Helmet with horns_39: 6371361948832328923
+      Viking Helmet with horns_4: -3615480963641648774
+      Viking Helmet with horns_40: 3736777085058235991
+      Viking Helmet with horns_41: 8681500852489321769
+      Viking Helmet with horns_42: -6095136806685381060
+      Viking Helmet with horns_43: -7638316863551840882
+      Viking Helmet with horns_44: 7925936808964585008
+      Viking Helmet with horns_5: -9044752215159556431
+      Viking Helmet with horns_6: 4082854545224103055
+      Viking Helmet with horns_7: -3992944635249208994
+      Viking Helmet with horns_8: -425876888575794924
+      Viking Helmet with horns_9: -8378966336168655200
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

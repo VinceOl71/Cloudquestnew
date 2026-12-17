@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: d65a8aea167a9714daace3c0579b91e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4930954582726695669
+    second: Fancy Hair_0
+  - first:
+      213: -2647081855383157375
+    second: Fancy Hair_1
+  - first:
+      213: 904513184491815759
+    second: Fancy Hair_2
+  - first:
+      213: 195345749509505267
+    second: Fancy Hair_3
+  - first:
+      213: -7996641148837282447
+    second: Fancy Hair_4
+  - first:
+      213: 3049327370601660181
+    second: Fancy Hair_5
+  - first:
+      213: 147084290655605433
+    second: Fancy Hair_6
+  - first:
+      213: -97007118754416366
+    second: Fancy Hair_7
+  - first:
+      213: 6834002443286694231
+    second: Fancy Hair_8
+  - first:
+      213: 7936759028065197026
+    second: Fancy Hair_9
+  - first:
+      213: 4622798016825380856
+    second: Fancy Hair_10
+  - first:
+      213: 7747908925001877287
+    second: Fancy Hair_11
+  - first:
+      213: 8474835067658966634
+    second: Fancy Hair_12
+  - first:
+      213: -1309243196293482558
+    second: Fancy Hair_13
+  - first:
+      213: -8325724950089099543
+    second: Fancy Hair_14
+  - first:
+      213: -5080541003547347108
+    second: Fancy Hair_15
+  - first:
+      213: -1887130610489983273
+    second: Fancy Hair_16
+  - first:
+      213: -6505142086059562103
+    second: Fancy Hair_17
+  - first:
+      213: -3633821310025411113
+    second: Fancy Hair_18
+  - first:
+      213: -1917664238798664236
+    second: Fancy Hair_19
+  - first:
+      213: 2663164663016376220
+    second: Fancy Hair_20
+  - first:
+      213: 7249347956300866073
+    second: Fancy Hair_21
+  - first:
+      213: -5805266247941080516
+    second: Fancy Hair_22
+  - first:
+      213: 7312974316766213794
+    second: Fancy Hair_23
+  - first:
+      213: 228677879341175868
+    second: Fancy Hair_24
+  - first:
+      213: -4722784888632792241
+    second: Fancy Hair_25
+  - first:
+      213: -4708693368387172060
+    second: Fancy Hair_26
+  - first:
+      213: -1695604680718687106
+    second: Fancy Hair_27
+  - first:
+      213: -1397830614618534867
+    second: Fancy Hair_28
+  - first:
+      213: -8725966632164525396
+    second: Fancy Hair_29
+  - first:
+      213: 2009735791290253500
+    second: Fancy Hair_30
+  - first:
+      213: -7521716595991233454
+    second: Fancy Hair_31
+  - first:
+      213: -931224936158666215
+    second: Fancy Hair_32
+  - first:
+      213: 7758988672782298478
+    second: Fancy Hair_33
+  - first:
+      213: 7032654697608992610
+    second: Fancy Hair_34
+  - first:
+      213: -6718225661980775378
+    second: Fancy Hair_35
+  - first:
+      213: -1303384392578609311
+    second: Fancy Hair_36
+  - first:
+      213: -8581838973791095123
+    second: Fancy Hair_37
+  - first:
+      213: 4095149487781207406
+    second: Fancy Hair_38
+  - first:
+      213: 2251174919921523982
+    second: Fancy Hair_39
+  - first:
+      213: 3526579954653587842
+    second: Fancy Hair_40
+  - first:
+      213: -607274380982018962
+    second: Fancy Hair_41
+  - first:
+      213: -593482103017883672
+    second: Fancy Hair_42
+  - first:
+      213: -3967432639593287014
+    second: Fancy Hair_43
+  - first:
+      213: -8841250377297626373
+    second: Fancy Hair_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fancy Hair_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 414
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05adfcaeeab19bb0800000000000000
+      internalID: -4930954582726695669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 414
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185418ec31da34bd0800000000000000
+      internalID: -2647081855383157375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 415
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43ca40f2f97d8c00800000000000000
+      internalID: 904513184491815759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 415
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f085e79ce106b200800000000000000
+      internalID: 195345749509505267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 415
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d384f3e39360190800000000000000
+      internalID: -7996641148837282447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 350
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f76986613615a20800000000000000
+      internalID: 3049327370601660181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 350
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b25190126c8a0200800000000000000
+      internalID: 147084290655605433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 351
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21975f91a8c57aef0800000000000000
+      internalID: -97007118754416366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 351
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759414a930147de50800000000000000
+      internalID: 6834002443286694231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 350
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb53b70948052e60800000000000000
+      internalID: 7936759028065197026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 350
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffc14dbd4a772040800000000000000
+      internalID: 4622798016825380856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 351
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727c0dafd1a168b60800000000000000
+      internalID: 7747908925001877287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 351
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6616d9a799ac9570800000000000000
+      internalID: 8474835067658966634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 287
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c77458ef32a4dde0800000000000000
+      internalID: -1309243196293482558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_14
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 286
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6155cf445157c80800000000000000
+      internalID: -8325724950089099543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 287
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57f0c800ea4e79b0800000000000000
+      internalID: -5080541003547347108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 287
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de7afc45b09fc5e0800000000000000
+      internalID: -1887130610489983273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_17
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 287
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98be9fa0db719b5a0800000000000000
+      internalID: -6505142086059562103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 286
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5d0b675c2129dc0800000000000000
+      internalID: -3633821310025411113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 287
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd8fe7f8861365e0800000000000000
+      internalID: -1917664238798664236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_20
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 287
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97c675a62675f420800000000000000
+      internalID: 2663164663016376220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 226
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912648cbe8bda9460800000000000000
+      internalID: 7249347956300866073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 226
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a38e8ea1d8f6fa0800000000000000
+      internalID: -5805266247941080516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 226
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6b7623567ec7560800000000000000
+      internalID: 7312974316766213794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 226
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34de16d15d6c2300800000000000000
+      internalID: 228677879341175868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 159
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ba57a8a2c457eb0800000000000000
+      internalID: -4722784888632792241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_26
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 159
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4298b05445c57aeb0800000000000000
+      internalID: -4708693368387172060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_27
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 159
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74e54ec6800878e0800000000000000
+      internalID: -1695604680718687106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_28
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 159
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c0f774678e99ce0800000000000000
+      internalID: -1397830614618534867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_29
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 94
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caafbe7849327e680800000000000000
+      internalID: -8725966632164525396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_30
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 94
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb08e3cdd0404eb10800000000000000
+      internalID: 2009735791290253500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 95
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c38c29b9e7d9790800000000000000
+      internalID: -7521716595991233454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 95
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912e64abadf9313f0800000000000000
+      internalID: -931224936158666215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_33
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 93
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6de779c6177dab60800000000000000
+      internalID: 7758988672782298478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_34
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 94
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26757f6df22099160800000000000000
+      internalID: 7032654697608992610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_35
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 30
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ce8b8ea5114c2a0800000000000000
+      internalID: -6718225661980775378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 28
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f4092fcc279ede0800000000000000
+      internalID: -1303384392578609311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_37
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 22
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6349ffbee27e880800000000000000
+      internalID: -8581838973791095123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_38
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 20
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d525913c4e4d830800000000000000
+      internalID: 4095149487781207406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_39
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 22
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dd03599a7cd3f10800000000000000
+      internalID: 2251174919921523982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 21
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289e32db8cde0f030800000000000000
+      internalID: 3526579954653587842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 21
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c1f500b278297f0800000000000000
+      internalID: -607274380982018962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e73115fb2783c7f0800000000000000
+      internalID: -593482103017883672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9270ced809d0f8c0800000000000000
+      internalID: -3967432639593287014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Hair_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfaf2e2ff919d4580800000000000000
+      internalID: -8841250377297626373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fancy Hair_0: -4930954582726695669
+      Fancy Hair_1: -2647081855383157375
+      Fancy Hair_10: 4622798016825380856
+      Fancy Hair_11: 7747908925001877287
+      Fancy Hair_12: 8474835067658966634
+      Fancy Hair_13: -1309243196293482558
+      Fancy Hair_14: -8325724950089099543
+      Fancy Hair_15: -5080541003547347108
+      Fancy Hair_16: -1887130610489983273
+      Fancy Hair_17: -6505142086059562103
+      Fancy Hair_18: -3633821310025411113
+      Fancy Hair_19: -1917664238798664236
+      Fancy Hair_2: 904513184491815759
+      Fancy Hair_20: 2663164663016376220
+      Fancy Hair_21: 7249347956300866073
+      Fancy Hair_22: -5805266247941080516
+      Fancy Hair_23: 7312974316766213794
+      Fancy Hair_24: 228677879341175868
+      Fancy Hair_25: -4722784888632792241
+      Fancy Hair_26: -4708693368387172060
+      Fancy Hair_27: -1695604680718687106
+      Fancy Hair_28: -1397830614618534867
+      Fancy Hair_29: -8725966632164525396
+      Fancy Hair_3: 195345749509505267
+      Fancy Hair_30: 2009735791290253500
+      Fancy Hair_31: -7521716595991233454
+      Fancy Hair_32: -931224936158666215
+      Fancy Hair_33: 7758988672782298478
+      Fancy Hair_34: 7032654697608992610
+      Fancy Hair_35: -6718225661980775378
+      Fancy Hair_36: -1303384392578609311
+      Fancy Hair_37: -8581838973791095123
+      Fancy Hair_38: 4095149487781207406
+      Fancy Hair_39: 2251174919921523982
+      Fancy Hair_4: -7996641148837282447
+      Fancy Hair_40: 3526579954653587842
+      Fancy Hair_41: -607274380982018962
+      Fancy Hair_42: -593482103017883672
+      Fancy Hair_43: -3967432639593287014
+      Fancy Hair_44: -8841250377297626373
+      Fancy Hair_5: 3049327370601660181
+      Fancy Hair_6: 147084290655605433
+      Fancy Hair_7: -97007118754416366
+      Fancy Hair_8: 6834002443286694231
+      Fancy Hair_9: 7936759028065197026
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

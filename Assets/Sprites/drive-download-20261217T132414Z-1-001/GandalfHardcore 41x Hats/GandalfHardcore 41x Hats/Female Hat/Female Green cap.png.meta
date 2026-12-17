@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 0a184ad1119645544acc1c5a34c7ecd9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7447205731094476815
+    second: Female Green cap_0
+  - first:
+      213: -6327479585911820966
+    second: Female Green cap_1
+  - first:
+      213: -8138577727030050425
+    second: Female Green cap_2
+  - first:
+      213: -5705315481210782836
+    second: Female Green cap_3
+  - first:
+      213: -4663834823718389645
+    second: Female Green cap_4
+  - first:
+      213: -8290761030980039920
+    second: Female Green cap_5
+  - first:
+      213: -5537662026647870420
+    second: Female Green cap_6
+  - first:
+      213: 5099768639503796222
+    second: Female Green cap_7
+  - first:
+      213: 5865358800997916459
+    second: Female Green cap_8
+  - first:
+      213: -5882834843441882772
+    second: Female Green cap_9
+  - first:
+      213: -8683309260943453549
+    second: Female Green cap_10
+  - first:
+      213: 8779353182223199322
+    second: Female Green cap_11
+  - first:
+      213: -7436749292456210099
+    second: Female Green cap_12
+  - first:
+      213: -137996134047622139
+    second: Female Green cap_13
+  - first:
+      213: -8847291471295744805
+    second: Female Green cap_14
+  - first:
+      213: 194432109509911791
+    second: Female Green cap_15
+  - first:
+      213: 70948711248313795
+    second: Female Green cap_16
+  - first:
+      213: 5505155023880490656
+    second: Female Green cap_17
+  - first:
+      213: -4055660024443090150
+    second: Female Green cap_18
+  - first:
+      213: 8624284673818021150
+    second: Female Green cap_19
+  - first:
+      213: 6327967748804079160
+    second: Female Green cap_20
+  - first:
+      213: -2194641815445971657
+    second: Female Green cap_21
+  - first:
+      213: 4058824969633229444
+    second: Female Green cap_22
+  - first:
+      213: 6171247370414022465
+    second: Female Green cap_23
+  - first:
+      213: 997058839817349359
+    second: Female Green cap_24
+  - first:
+      213: -1793442141400745903
+    second: Female Green cap_25
+  - first:
+      213: -3055867932255969207
+    second: Female Green cap_26
+  - first:
+      213: -4612143626488363456
+    second: Female Green cap_27
+  - first:
+      213: -2154114371954836551
+    second: Female Green cap_28
+  - first:
+      213: -8161445341024582493
+    second: Female Green cap_29
+  - first:
+      213: 7139401871740191862
+    second: Female Green cap_30
+  - first:
+      213: 1530999159586412660
+    second: Female Green cap_31
+  - first:
+      213: 2829451011828333428
+    second: Female Green cap_32
+  - first:
+      213: 5115773271097904416
+    second: Female Green cap_33
+  - first:
+      213: 5855960617043042307
+    second: Female Green cap_34
+  - first:
+      213: -4231469344801732331
+    second: Female Green cap_35
+  - first:
+      213: 2950510787151849251
+    second: Female Green cap_36
+  - first:
+      213: -4985098538121784089
+    second: Female Green cap_37
+  - first:
+      213: -8403064383132222864
+    second: Female Green cap_38
+  - first:
+      213: -4567907680037462640
+    second: Female Green cap_39
+  - first:
+      213: -4268975513417662967
+    second: Female Green cap_40
+  - first:
+      213: 7217085620657678655
+    second: Female Green cap_41
+  - first:
+      213: -7122365671855887174
+    second: Female Green cap_42
+  - first:
+      213: 2149249032118453668
+    second: Female Green cap_43
+  - first:
+      213: 9007892194196314234
+    second: Female Green cap_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Green cap_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08b32bc72ac95760800000000000000
+      internalID: 7447205731094476815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5da03e47d64038a0800000000000000
+      internalID: -6327479585911820966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781c7736da6fd0f80800000000000000
+      internalID: -8138577727030050425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bf4e24cc5a2d0b0800000000000000
+      internalID: -5705315481210782836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3783b2910fab64fb0800000000000000
+      internalID: -4663834823718389645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b88c6c4cc41fc80800000000000000
+      internalID: -8290761030980039920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24eb7ff9b54623b0800000000000000
+      internalID: -5537662026647870420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef70d42de8406c640800000000000000
+      internalID: 5099768639503796222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f11b5e0c0f56150800000000000000
+      internalID: 5865358800997916459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c691b54e0e8fb5ea0800000000000000
+      internalID: -5882834843441882772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3921b9abb30be7780800000000000000
+      internalID: -8683309260943453549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ceb18443786d970800000000000000
+      internalID: 8779353182223199322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41928b8beb5bc890800000000000000
+      internalID: -7436749292456210099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cd6b94f3db51ef0800000000000000
+      internalID: -137996134047622139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4f215284b183580800000000000000
+      internalID: -8847291471295744805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4a44439f2c2b200800000000000000
+      internalID: 194432109509911791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd3a3b1a7f0cf000800000000000000
+      internalID: 70948711248313795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae8adf935d366c40800000000000000
+      internalID: 5505155023880490656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b415112b667b7c0800000000000000
+      internalID: -4055660024443090150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1dc4c8a73d9fa770800000000000000
+      internalID: 8624284673818021150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e6899f32571d750800000000000000
+      internalID: 6327967748804079160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ddf1585e01b81e0800000000000000
+      internalID: -2194641815445971657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a69782ec7d35830800000000000000
+      internalID: 4058824969633229444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f579669cca4a550800000000000000
+      internalID: 6171247370414022465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8e97f6bb346dd00800000000000000
+      internalID: 997058839817349359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158b79cdfd96c17e0800000000000000
+      internalID: -1793442141400745903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94020696e406795d0800000000000000
+      internalID: -3055867932255969207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0464412decf5effb0800000000000000
+      internalID: -4612143626488363456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb7116446c0b12e0800000000000000
+      internalID: -2154114371954836551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4867a14b8bcbe80800000000000000
+      internalID: -8161445341024582493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67445d91d20441360800000000000000
+      internalID: 7139401871740191862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478d192cf933f3510800000000000000
+      internalID: 1530999159586412660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bb56544ba344720800000000000000
+      internalID: 2829451011828333428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 99
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d8a3f7fa0eef640800000000000000
+      internalID: 5115773271097904416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300278da72d844150800000000000000
+      internalID: 5855960617043042307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 36
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5194329dc0dc645c0800000000000000
+      internalID: -4231469344801732331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 35
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327e42eade152f820800000000000000
+      internalID: 2950510787151849251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e49ee0ba4f51dab0800000000000000
+      internalID: -4985098538121784089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_38
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07abaa20771526b80800000000000000
+      internalID: -8403064383132222864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_39
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d9694ba288b90c0800000000000000
+      internalID: -4567907680037462640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_40
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e36e7736d81c4c0800000000000000
+      internalID: -4268975513417662967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_41
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 26
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3961ec522d382460800000000000000
+      internalID: 7217085620657678655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abce7984826482d90800000000000000
+      internalID: -7122365671855887174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5c5458b9aa3dd10800000000000000
+      internalID: 2149249032118453668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Green cap_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78d51a8936720d70800000000000000
+      internalID: 9007892194196314234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Green cap_0: 7447205731094476815
+      Female Green cap_1: -6327479585911820966
+      Female Green cap_10: -8683309260943453549
+      Female Green cap_11: 8779353182223199322
+      Female Green cap_12: -7436749292456210099
+      Female Green cap_13: -137996134047622139
+      Female Green cap_14: -8847291471295744805
+      Female Green cap_15: 194432109509911791
+      Female Green cap_16: 70948711248313795
+      Female Green cap_17: 5505155023880490656
+      Female Green cap_18: -4055660024443090150
+      Female Green cap_19: 8624284673818021150
+      Female Green cap_2: -8138577727030050425
+      Female Green cap_20: 6327967748804079160
+      Female Green cap_21: -2194641815445971657
+      Female Green cap_22: 4058824969633229444
+      Female Green cap_23: 6171247370414022465
+      Female Green cap_24: 997058839817349359
+      Female Green cap_25: -1793442141400745903
+      Female Green cap_26: -3055867932255969207
+      Female Green cap_27: -4612143626488363456
+      Female Green cap_28: -2154114371954836551
+      Female Green cap_29: -8161445341024582493
+      Female Green cap_3: -5705315481210782836
+      Female Green cap_30: 7139401871740191862
+      Female Green cap_31: 1530999159586412660
+      Female Green cap_32: 2829451011828333428
+      Female Green cap_33: 5115773271097904416
+      Female Green cap_34: 5855960617043042307
+      Female Green cap_35: -4231469344801732331
+      Female Green cap_36: 2950510787151849251
+      Female Green cap_37: -4985098538121784089
+      Female Green cap_38: -8403064383132222864
+      Female Green cap_39: -4567907680037462640
+      Female Green cap_4: -4663834823718389645
+      Female Green cap_40: -4268975513417662967
+      Female Green cap_41: 7217085620657678655
+      Female Green cap_42: -7122365671855887174
+      Female Green cap_43: 2149249032118453668
+      Female Green cap_44: 9007892194196314234
+      Female Green cap_5: -8290761030980039920
+      Female Green cap_6: -5537662026647870420
+      Female Green cap_7: 5099768639503796222
+      Female Green cap_8: 5865358800997916459
+      Female Green cap_9: -5882834843441882772
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 9e1b26dd8ca23764e89ba2466ccf33a3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6280056678313484200
+    second: Purple swim trunks_0
+  - first:
+      213: 2725566102406631430
+    second: Purple swim trunks_1
+  - first:
+      213: -2551678707446400056
+    second: Purple swim trunks_2
+  - first:
+      213: -7573781042109699136
+    second: Purple swim trunks_3
+  - first:
+      213: 1473081935605379995
+    second: Purple swim trunks_4
+  - first:
+      213: 3664742449573400413
+    second: Purple swim trunks_5
+  - first:
+      213: 8564768554894197370
+    second: Purple swim trunks_6
+  - first:
+      213: -1046554781439161805
+    second: Purple swim trunks_7
+  - first:
+      213: 3868466757866404632
+    second: Purple swim trunks_8
+  - first:
+      213: 1798847269807576906
+    second: Purple swim trunks_9
+  - first:
+      213: 7243212409348747991
+    second: Purple swim trunks_10
+  - first:
+      213: 871620996598844286
+    second: Purple swim trunks_11
+  - first:
+      213: 2105775309188712639
+    second: Purple swim trunks_12
+  - first:
+      213: -903120733427911839
+    second: Purple swim trunks_13
+  - first:
+      213: 463083826331190086
+    second: Purple swim trunks_14
+  - first:
+      213: 8006284578681704104
+    second: Purple swim trunks_15
+  - first:
+      213: -7677997279570475713
+    second: Purple swim trunks_16
+  - first:
+      213: 5451880978127095823
+    second: Purple swim trunks_17
+  - first:
+      213: -1087550176876303175
+    second: Purple swim trunks_18
+  - first:
+      213: -2731692282790589050
+    second: Purple swim trunks_19
+  - first:
+      213: -7032235865514644288
+    second: Purple swim trunks_20
+  - first:
+      213: -6828682112540836759
+    second: Purple swim trunks_21
+  - first:
+      213: -3168983110149047923
+    second: Purple swim trunks_22
+  - first:
+      213: -5165975551233379862
+    second: Purple swim trunks_23
+  - first:
+      213: -7155759865379035591
+    second: Purple swim trunks_24
+  - first:
+      213: 2321319116012272038
+    second: Purple swim trunks_25
+  - first:
+      213: -7194901682842272951
+    second: Purple swim trunks_26
+  - first:
+      213: 556977216400656407
+    second: Purple swim trunks_27
+  - first:
+      213: 7704219473952830310
+    second: Purple swim trunks_28
+  - first:
+      213: 1877640774980369247
+    second: Purple swim trunks_29
+  - first:
+      213: -9096909534110723914
+    second: Purple swim trunks_30
+  - first:
+      213: -432517528817998738
+    second: Purple swim trunks_31
+  - first:
+      213: -3615499618653567860
+    second: Purple swim trunks_32
+  - first:
+      213: -1541451642146300624
+    second: Purple swim trunks_33
+  - first:
+      213: 3400724729038106293
+    second: Purple swim trunks_34
+  - first:
+      213: 2330518631496014568
+    second: Purple swim trunks_35
+  - first:
+      213: -1120910456079403540
+    second: Purple swim trunks_36
+  - first:
+      213: 8932846286562524190
+    second: Purple swim trunks_37
+  - first:
+      213: -179634432554659347
+    second: Purple swim trunks_38
+  - first:
+      213: -386935878908077849
+    second: Purple swim trunks_39
+  - first:
+      213: -6814904676466350478
+    second: Purple swim trunks_40
+  - first:
+      213: -411722605162534527
+    second: Purple swim trunks_41
+  - first:
+      213: -5456058438488657297
+    second: Purple swim trunks_42
+  - first:
+      213: 2325192483838365444
+    second: Purple swim trunks_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple swim trunks_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afd138964e372750800000000000000
+      internalID: 6280056678313484200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6001bc1fde723d520800000000000000
+      internalID: 2725566102406631430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbbab52cbd969cd0800000000000000
+      internalID: -2551678707446400056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cba672154684e690800000000000000
+      internalID: -7573781042109699136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93bdc83730717410800000000000000
+      internalID: 1473081935605379995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 330
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f0e1c57d7cbd230800000000000000
+      internalID: 3664742449573400413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 330
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7287e16f9b2cd670800000000000000
+      internalID: 8564768554894197370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a055e98f3e971f0800000000000000
+      internalID: -1046554781439161805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 332
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81bb800350e8fa530800000000000000
+      internalID: 3868466757866404632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47df0aaf0ac6f810800000000000000
+      internalID: 1798847269807576906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 331
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2fee36f4f058460800000000000000
+      internalID: 7243212409348747991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bcb09adae981c00800000000000000
+      internalID: 871620996598844286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb84bf0ac77393d10800000000000000
+      internalID: 2105775309188712639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 267
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1633db65a787773f0800000000000000
+      internalID: -903120733427911839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64303b959443d6600800000000000000
+      internalID: 463083826331190086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 268
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aec20bb7690c1f60800000000000000
+      internalID: 8006284578681704104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 268
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3549cc6726427590800000000000000
+      internalID: -7677997279570475713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 268
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0889f24dd8f8ab40800000000000000
+      internalID: 5451880978127095823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcefdf40ee38e0f0800000000000000
+      internalID: -1087550176876303175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d47988754171ad0800000000000000
+      internalID: -2731692282790589050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccec3b1dba786e90800000000000000
+      internalID: -7032235865514644288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c70fd6cc5ab31a0800000000000000
+      internalID: -6828682112540836759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_22
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d897a5cb6a28504d0800000000000000
+      internalID: -3168983110149047923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_23
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1b16e4b94ce48b0800000000000000
+      internalID: -5165975551233379862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_24
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936e516b052a1bc90800000000000000
+      internalID: -7155759865379035591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a93c38ef6bf63020800000000000000
+      internalID: 2321319116012272038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b73582a03962c90800000000000000
+      internalID: -7194901682842272951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7180c8bc3d7cab700800000000000000
+      internalID: 556977216400656407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663fa98fac2eaea60800000000000000
+      internalID: 7704219473952830310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b7e703658be0a10800000000000000
+      internalID: 1877640774980369247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b05779e9f841c180800000000000000
+      internalID: -9096909534110723914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e646caf59936ff9f0800000000000000
+      internalID: -432517528817998738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c840898a04a23ddc0800000000000000
+      internalID: -3615499618653567860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_33
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d5d6ff5e9ab9ae0800000000000000
+      internalID: -1541451642146300624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_34
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bee33d8f1dc13f20800000000000000
+      internalID: 3400724729038106293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 11
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eadfb4095aa75020800000000000000
+      internalID: 2330518631496014568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 9
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5bd5801e9b170f0800000000000000
+      internalID: -1120910456079403540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1cf9bf8e58d7fb70800000000000000
+      internalID: 8932846286562524190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de196227f6fc18df0800000000000000
+      internalID: -179634432554659347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e894d24ed351aaf0800000000000000
+      internalID: -386935878908077849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 3
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276231dbd489c61a0800000000000000
+      internalID: -6814904676466350478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_41
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189e945d874494af0800000000000000
+      internalID: -411722605162534527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_42
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f627c14f1cf2844b0800000000000000
+      internalID: -5456058438488657297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple swim trunks_43
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 85
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f0891ae3eb44020800000000000000
+      internalID: 2325192483838365444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple swim trunks_0: 6280056678313484200
+      Purple swim trunks_1: 2725566102406631430
+      Purple swim trunks_10: 7243212409348747991
+      Purple swim trunks_11: 871620996598844286
+      Purple swim trunks_12: 2105775309188712639
+      Purple swim trunks_13: -903120733427911839
+      Purple swim trunks_14: 463083826331190086
+      Purple swim trunks_15: 8006284578681704104
+      Purple swim trunks_16: -7677997279570475713
+      Purple swim trunks_17: 5451880978127095823
+      Purple swim trunks_18: -1087550176876303175
+      Purple swim trunks_19: -2731692282790589050
+      Purple swim trunks_2: -2551678707446400056
+      Purple swim trunks_20: -7032235865514644288
+      Purple swim trunks_21: -6828682112540836759
+      Purple swim trunks_22: -3168983110149047923
+      Purple swim trunks_23: -5165975551233379862
+      Purple swim trunks_24: -7155759865379035591
+      Purple swim trunks_25: 2321319116012272038
+      Purple swim trunks_26: -7194901682842272951
+      Purple swim trunks_27: 556977216400656407
+      Purple swim trunks_28: 7704219473952830310
+      Purple swim trunks_29: 1877640774980369247
+      Purple swim trunks_3: -7573781042109699136
+      Purple swim trunks_30: -9096909534110723914
+      Purple swim trunks_31: -432517528817998738
+      Purple swim trunks_32: -3615499618653567860
+      Purple swim trunks_33: -1541451642146300624
+      Purple swim trunks_34: 3400724729038106293
+      Purple swim trunks_35: 2330518631496014568
+      Purple swim trunks_36: -1120910456079403540
+      Purple swim trunks_37: 8932846286562524190
+      Purple swim trunks_38: -179634432554659347
+      Purple swim trunks_39: -386935878908077849
+      Purple swim trunks_4: 1473081935605379995
+      Purple swim trunks_40: -6814904676466350478
+      Purple swim trunks_41: -411722605162534527
+      Purple swim trunks_42: -5456058438488657297
+      Purple swim trunks_43: 2325192483838365444
+      Purple swim trunks_5: 3664742449573400413
+      Purple swim trunks_6: 8564768554894197370
+      Purple swim trunks_7: -1046554781439161805
+      Purple swim trunks_8: 3868466757866404632
+      Purple swim trunks_9: 1798847269807576906
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

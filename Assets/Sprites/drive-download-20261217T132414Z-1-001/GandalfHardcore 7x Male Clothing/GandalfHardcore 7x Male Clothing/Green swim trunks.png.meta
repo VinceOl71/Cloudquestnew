@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 645ed53cddb4f4245b86015ece456eda
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6552164667886462269
+    second: Green swim trunks_0
+  - first:
+      213: -3491936238746514189
+    second: Green swim trunks_1
+  - first:
+      213: -1445122631105973675
+    second: Green swim trunks_2
+  - first:
+      213: 892805164662539564
+    second: Green swim trunks_3
+  - first:
+      213: -3013212505003225642
+    second: Green swim trunks_4
+  - first:
+      213: 4488745457597458106
+    second: Green swim trunks_5
+  - first:
+      213: -6276138133337565174
+    second: Green swim trunks_6
+  - first:
+      213: 7690558475868831737
+    second: Green swim trunks_7
+  - first:
+      213: 3978961692926144025
+    second: Green swim trunks_8
+  - first:
+      213: -7627632919878277189
+    second: Green swim trunks_9
+  - first:
+      213: 4813015803447040223
+    second: Green swim trunks_10
+  - first:
+      213: -8155625125403093480
+    second: Green swim trunks_11
+  - first:
+      213: 2980937055874366503
+    second: Green swim trunks_12
+  - first:
+      213: 9032088032495868966
+    second: Green swim trunks_13
+  - first:
+      213: 6565187804286342120
+    second: Green swim trunks_14
+  - first:
+      213: -5599257731256454990
+    second: Green swim trunks_15
+  - first:
+      213: -5487672760091864551
+    second: Green swim trunks_16
+  - first:
+      213: -8558985582209620833
+    second: Green swim trunks_17
+  - first:
+      213: -4412330616282921102
+    second: Green swim trunks_18
+  - first:
+      213: -5767624629424319387
+    second: Green swim trunks_19
+  - first:
+      213: 8279643514946688010
+    second: Green swim trunks_20
+  - first:
+      213: -7126047355835567261
+    second: Green swim trunks_21
+  - first:
+      213: 3084976224665342885
+    second: Green swim trunks_22
+  - first:
+      213: -6570296221487773073
+    second: Green swim trunks_23
+  - first:
+      213: -3583051004398879103
+    second: Green swim trunks_24
+  - first:
+      213: 5552130138678431166
+    second: Green swim trunks_25
+  - first:
+      213: -864105073980133889
+    second: Green swim trunks_26
+  - first:
+      213: 4746753320470790762
+    second: Green swim trunks_27
+  - first:
+      213: 212832110649105119
+    second: Green swim trunks_28
+  - first:
+      213: -8981638365956056596
+    second: Green swim trunks_29
+  - first:
+      213: -5625581252080802837
+    second: Green swim trunks_30
+  - first:
+      213: 690697352042213305
+    second: Green swim trunks_31
+  - first:
+      213: -4397508804907285250
+    second: Green swim trunks_32
+  - first:
+      213: -8777072990380197600
+    second: Green swim trunks_33
+  - first:
+      213: -4205462775069419023
+    second: Green swim trunks_34
+  - first:
+      213: -9208562825401947497
+    second: Green swim trunks_35
+  - first:
+      213: 199020273598261794
+    second: Green swim trunks_36
+  - first:
+      213: -8725539681660365966
+    second: Green swim trunks_37
+  - first:
+      213: 5620553897480949467
+    second: Green swim trunks_38
+  - first:
+      213: -774722410513640653
+    second: Green swim trunks_39
+  - first:
+      213: -5344542014586948114
+    second: Green swim trunks_40
+  - first:
+      213: -6768334667958974432
+    second: Green swim trunks_41
+  - first:
+      213: 3037946690208523745
+    second: Green swim trunks_42
+  - first:
+      213: -6324406099017003061
+    second: Green swim trunks_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Green swim trunks_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35ec33fc07fdea50800000000000000
+      internalID: 6552164667886462269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc433fed762a8fc0800000000000000
+      internalID: -3491936238746514189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552fc04af94e1fbe0800000000000000
+      internalID: -1445122631105973675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2548552191e36c00800000000000000
+      internalID: 892805164662539564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd848ef03bee26d0800000000000000
+      internalID: -3013212505003225642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 330
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6ae37163a3b4e30800000000000000
+      internalID: 4488745457597458106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 330
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a089121ce9da6e8a0800000000000000
+      internalID: -6276138133337565174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fff78eff2a5aba60800000000000000
+      internalID: 7690558475868831737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 332
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91eefb9049c183730800000000000000
+      internalID: 3978961692926144025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb76495b544352690800000000000000
+      internalID: -7627632919878277189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 331
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd85dce6f544bc240800000000000000
+      internalID: 4813015803447040223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8161917a82661de80800000000000000
+      internalID: -8155625125403093480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cb039657a6e5920800000000000000
+      internalID: 2980937055874366503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 267
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c19f4263c685d70800000000000000
+      internalID: 9032088032495868966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3d63e268b3c1b50800000000000000
+      internalID: 6565187804286342120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 268
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0799272c07b42b0800000000000000
+      internalID: -5599257731256454990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 268
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912132b13bed7d3b0800000000000000
+      internalID: -5487672760091864551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 268
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94a4bed5ff583980800000000000000
+      internalID: -8558985582209620833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27740e89ea044c2c0800000000000000
+      internalID: -4412330616282921102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5649e5d25f745ffa0800000000000000
+      internalID: -5767624629424319387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04934fc8e337e270800000000000000
+      internalID: 8279643514946688010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3633fce6fa13b1d90800000000000000
+      internalID: -7126047355835567261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_22
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a314bb088900da20800000000000000
+      internalID: 3084976224665342885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_23
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a4121c56e91d4a0800000000000000
+      internalID: -6570296221487773073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_24
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18eb2b66812764ec0800000000000000
+      internalID: -3583051004398879103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd0ba6d1f02d0d40800000000000000
+      internalID: 5552130138678431166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd2dc073051204f0800000000000000
+      internalID: -864105073980133889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62411fdefadfd140800000000000000
+      internalID: 4746753320470790762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda59005da124f200800000000000000
+      internalID: 212832110649105119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce95b203e7fca5380800000000000000
+      internalID: -8981638365956056596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be360a628abede1b0800000000000000
+      internalID: -5625581252080802837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf67cb0599d59900800000000000000
+      internalID: 690697352042213305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef449da7a09e8f2c0800000000000000
+      internalID: -4397508804907285250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_33
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02976b04e92913680800000000000000
+      internalID: -8777072990380197600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_34
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9dbd733e133a5c0800000000000000
+      internalID: -4205462775069419023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 11
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aac0c36ec943080800000000000000
+      internalID: -9208562825401947497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 9
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22aece662ef03c200800000000000000
+      internalID: 199020273598261794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2731f01b3e7a8e680800000000000000
+      internalID: -8725539681660365966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde0a44adf7300e40800000000000000
+      internalID: 5620553897480949467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333dcc18212af35f0800000000000000
+      internalID: -774722410513640653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 3
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5f465ba5f54d5b0800000000000000
+      internalID: -5344542014586948114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_41
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028085bca7b0212a0800000000000000
+      internalID: -6768334667958974432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_42
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5e3744b64f82a20800000000000000
+      internalID: 3037946690208523745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green swim trunks_43
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 85
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf07cc39223b38a0800000000000000
+      internalID: -6324406099017003061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Green swim trunks_0: 6552164667886462269
+      Green swim trunks_1: -3491936238746514189
+      Green swim trunks_10: 4813015803447040223
+      Green swim trunks_11: -8155625125403093480
+      Green swim trunks_12: 2980937055874366503
+      Green swim trunks_13: 9032088032495868966
+      Green swim trunks_14: 6565187804286342120
+      Green swim trunks_15: -5599257731256454990
+      Green swim trunks_16: -5487672760091864551
+      Green swim trunks_17: -8558985582209620833
+      Green swim trunks_18: -4412330616282921102
+      Green swim trunks_19: -5767624629424319387
+      Green swim trunks_2: -1445122631105973675
+      Green swim trunks_20: 8279643514946688010
+      Green swim trunks_21: -7126047355835567261
+      Green swim trunks_22: 3084976224665342885
+      Green swim trunks_23: -6570296221487773073
+      Green swim trunks_24: -3583051004398879103
+      Green swim trunks_25: 5552130138678431166
+      Green swim trunks_26: -864105073980133889
+      Green swim trunks_27: 4746753320470790762
+      Green swim trunks_28: 212832110649105119
+      Green swim trunks_29: -8981638365956056596
+      Green swim trunks_3: 892805164662539564
+      Green swim trunks_30: -5625581252080802837
+      Green swim trunks_31: 690697352042213305
+      Green swim trunks_32: -4397508804907285250
+      Green swim trunks_33: -8777072990380197600
+      Green swim trunks_34: -4205462775069419023
+      Green swim trunks_35: -9208562825401947497
+      Green swim trunks_36: 199020273598261794
+      Green swim trunks_37: -8725539681660365966
+      Green swim trunks_38: 5620553897480949467
+      Green swim trunks_39: -774722410513640653
+      Green swim trunks_4: -3013212505003225642
+      Green swim trunks_40: -5344542014586948114
+      Green swim trunks_41: -6768334667958974432
+      Green swim trunks_42: 3037946690208523745
+      Green swim trunks_43: -6324406099017003061
+      Green swim trunks_5: 4488745457597458106
+      Green swim trunks_6: -6276138133337565174
+      Green swim trunks_7: 7690558475868831737
+      Green swim trunks_8: 3978961692926144025
+      Green swim trunks_9: -7627632919878277189
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

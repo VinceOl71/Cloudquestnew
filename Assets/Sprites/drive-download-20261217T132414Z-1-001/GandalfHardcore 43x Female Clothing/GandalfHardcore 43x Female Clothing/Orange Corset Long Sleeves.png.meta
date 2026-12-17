@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: 9269ca42ed2116040b14f1fa88c9db2f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7756314003687570017
+    second: Orange Corset Long Sleeves_0
+  - first:
+      213: 1092467888454418492
+    second: Orange Corset Long Sleeves_1
+  - first:
+      213: 8153640273229374564
+    second: Orange Corset Long Sleeves_2
+  - first:
+      213: 1361535812544516244
+    second: Orange Corset Long Sleeves_3
+  - first:
+      213: -7460280290694078963
+    second: Orange Corset Long Sleeves_4
+  - first:
+      213: 4772417629812456419
+    second: Orange Corset Long Sleeves_5
+  - first:
+      213: -5287752605090253141
+    second: Orange Corset Long Sleeves_6
+  - first:
+      213: 4987498222443756752
+    second: Orange Corset Long Sleeves_7
+  - first:
+      213: 7381267931583223070
+    second: Orange Corset Long Sleeves_8
+  - first:
+      213: -8111002626497371060
+    second: Orange Corset Long Sleeves_9
+  - first:
+      213: 8326417101103543952
+    second: Orange Corset Long Sleeves_10
+  - first:
+      213: -715963127549484149
+    second: Orange Corset Long Sleeves_11
+  - first:
+      213: 4089728930900267070
+    second: Orange Corset Long Sleeves_12
+  - first:
+      213: -5580709951916837601
+    second: Orange Corset Long Sleeves_13
+  - first:
+      213: -1981626107103443399
+    second: Orange Corset Long Sleeves_14
+  - first:
+      213: -4101150286636927093
+    second: Orange Corset Long Sleeves_15
+  - first:
+      213: 5129503246428888479
+    second: Orange Corset Long Sleeves_16
+  - first:
+      213: 6727348286381121184
+    second: Orange Corset Long Sleeves_17
+  - first:
+      213: 8950857445895483609
+    second: Orange Corset Long Sleeves_18
+  - first:
+      213: -2972113214067651097
+    second: Orange Corset Long Sleeves_19
+  - first:
+      213: 9022828168205340783
+    second: Orange Corset Long Sleeves_20
+  - first:
+      213: -225473661723512355
+    second: Orange Corset Long Sleeves_21
+  - first:
+      213: -6441963277656927260
+    second: Orange Corset Long Sleeves_22
+  - first:
+      213: -2903984205855480946
+    second: Orange Corset Long Sleeves_23
+  - first:
+      213: -7632738210701220402
+    second: Orange Corset Long Sleeves_24
+  - first:
+      213: -2953006735391763659
+    second: Orange Corset Long Sleeves_25
+  - first:
+      213: -4735969251820422950
+    second: Orange Corset Long Sleeves_26
+  - first:
+      213: 5451755659303708841
+    second: Orange Corset Long Sleeves_27
+  - first:
+      213: -1642255197384541903
+    second: Orange Corset Long Sleeves_28
+  - first:
+      213: -7776717933589188307
+    second: Orange Corset Long Sleeves_29
+  - first:
+      213: 6331607033923315662
+    second: Orange Corset Long Sleeves_30
+  - first:
+      213: 1206441642102493645
+    second: Orange Corset Long Sleeves_31
+  - first:
+      213: 2038069451935725366
+    second: Orange Corset Long Sleeves_32
+  - first:
+      213: -3741315438718436426
+    second: Orange Corset Long Sleeves_33
+  - first:
+      213: -557149265657525633
+    second: Orange Corset Long Sleeves_34
+  - first:
+      213: -717468805094487336
+    second: Orange Corset Long Sleeves_35
+  - first:
+      213: -8051456611999252585
+    second: Orange Corset Long Sleeves_36
+  - first:
+      213: 3284828405798323784
+    second: Orange Corset Long Sleeves_37
+  - first:
+      213: -684243084910076975
+    second: Orange Corset Long Sleeves_38
+  - first:
+      213: -5521680975690939899
+    second: Orange Corset Long Sleeves_39
+  - first:
+      213: -5466582531841362754
+    second: Orange Corset Long Sleeves_40
+  - first:
+      213: -8809789038316145520
+    second: Orange Corset Long Sleeves_41
+  - first:
+      213: 2743033214465338805
+    second: Orange Corset Long Sleeves_42
+  - first:
+      213: 6261955014368273894
+    second: Orange Corset Long Sleeves_43
+  - first:
+      213: -1133786804976519422
+    second: Orange Corset Long Sleeves_44
+  - first:
+      213: -4328962849015602475
+    second: Orange Corset Long Sleeves_45
+  - first:
+      213: 7917888859216704724
+    second: Orange Corset Long Sleeves_46
+  - first:
+      213: -2563025726815563599
+    second: Orange Corset Long Sleeves_47
+  - first:
+      213: 6287391279175845606
+    second: Orange Corset Long Sleeves_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9580d322890c5490800000000000000
+      internalID: -7756314003687570017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30c8d3a1c9392f00800000000000000
+      internalID: 1092467888454418492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464e720f0ac872170800000000000000
+      internalID: 8153640273229374564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49050b79b9525e210800000000000000
+      internalID: 1361535812544516244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ed4541a92c77890800000000000000
+      internalID: -7460280290694078963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb78c88c880b3240800000000000000
+      internalID: 4772417629812456419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6f27975012e96b0800000000000000
+      internalID: -5287752605090253141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 334
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcf6aa5537273540800000000000000
+      internalID: 4987498222443756752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15100e73188f6660800000000000000
+      internalID: 7381267931583223070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c442d5bc51eef6f80800000000000000
+      internalID: -8111002626497371060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096b30bfc306d8370800000000000000
+      internalID: 8326417101103543952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 334
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83a22e24536016f0800000000000000
+      internalID: -715963127549484149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30d2f95bc2a1c830800000000000000
+      internalID: 4089728930900267070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 271
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f157289ddd55d82b0800000000000000
+      internalID: -5580709951916837601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 273
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93685700e89df74e0800000000000000
+      internalID: -1981626107103443399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 270
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87b38a0b89c517c0800000000000000
+      internalID: -4101150286636927093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d5b9d7608af2740800000000000000
+      internalID: 5129503246428888479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae541a9f975c5d50800000000000000
+      internalID: 6727348286381121184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0b2c16c65d73c70800000000000000
+      internalID: 8950857445895483609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 270
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edc04b57cee0c6d0800000000000000
+      internalID: -2972113214067651097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60944bf966873d70800000000000000
+      internalID: 9022828168205340783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd173c636e4fedcf0800000000000000
+      internalID: -225473661723512355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3d52ba78c8996a0800000000000000
+      internalID: -6441963277656927260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83a3a030c9f2b7d0800000000000000
+      internalID: -2903984205855480946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 209
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec56a9f8901131690800000000000000
+      internalID: -7632738210701220402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53353a51500d407d0800000000000000
+      internalID: -2953006735391763659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad83216ce05764eb0800000000000000
+      internalID: -4735969251820422950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_27
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8e50333e688ab40800000000000000
+      internalID: 5451755659303708841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_28
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139fa5959998539e0800000000000000
+      internalID: -1642255197384541903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_29
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21b1020e3c831490800000000000000
+      internalID: -7776717933589188307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec72d521d036ed750800000000000000
+      internalID: 6331607033923315662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc112cf08442eb010800000000000000
+      internalID: 1206441642102493645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_32
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637343e4e5da84c10800000000000000
+      internalID: 2038069451935725366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_33
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbb08a4e6d241cc0800000000000000
+      internalID: -3741315438718436426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_34
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 78
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a0d9dd1bb9448f0800000000000000
+      internalID: -557149265657525633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_35
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da4bee4ce90b06f0800000000000000
+      internalID: -717468805094487336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f705daeda734090800000000000000
+      internalID: -8051456611999252585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_37
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 78
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846c8b3080e069d20800000000000000
+      internalID: 3284828405798323784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_38
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 78
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbdaef1a841186f0800000000000000
+      internalID: -684243084910076975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_39
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502c8e0686c0f53b0800000000000000
+      internalID: -5521680975690939899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_40
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb47d36862cc224b0800000000000000
+      internalID: -5466582531841362754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_41
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0943901cb875db580800000000000000
+      internalID: -8809789038316145520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_42
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bded43ec26311620800000000000000
+      internalID: 2743033214465338805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_43
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5a5e688eee6e650800000000000000
+      internalID: 6261955014368273894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207795e68eaf340f0800000000000000
+      internalID: -1133786804976519422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 4
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2ef82893f6ce3c0800000000000000
+      internalID: -4328962849015602475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_46
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d472a877fdf1ed60800000000000000
+      internalID: 7917888859216704724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_47
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 0
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b098f25ead4e6cd0800000000000000
+      internalID: -2563025726815563599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Corset Long Sleeves_48
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e64a2f6e0d414750800000000000000
+      internalID: 6287391279175845606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Orange Corset Long Sleeves_0: -7756314003687570017
+      Orange Corset Long Sleeves_1: 1092467888454418492
+      Orange Corset Long Sleeves_10: 8326417101103543952
+      Orange Corset Long Sleeves_11: -715963127549484149
+      Orange Corset Long Sleeves_12: 4089728930900267070
+      Orange Corset Long Sleeves_13: -5580709951916837601
+      Orange Corset Long Sleeves_14: -1981626107103443399
+      Orange Corset Long Sleeves_15: -4101150286636927093
+      Orange Corset Long Sleeves_16: 5129503246428888479
+      Orange Corset Long Sleeves_17: 6727348286381121184
+      Orange Corset Long Sleeves_18: 8950857445895483609
+      Orange Corset Long Sleeves_19: -2972113214067651097
+      Orange Corset Long Sleeves_2: 8153640273229374564
+      Orange Corset Long Sleeves_20: 9022828168205340783
+      Orange Corset Long Sleeves_21: -225473661723512355
+      Orange Corset Long Sleeves_22: -6441963277656927260
+      Orange Corset Long Sleeves_23: -2903984205855480946
+      Orange Corset Long Sleeves_24: -7632738210701220402
+      Orange Corset Long Sleeves_25: -2953006735391763659
+      Orange Corset Long Sleeves_26: -4735969251820422950
+      Orange Corset Long Sleeves_27: 5451755659303708841
+      Orange Corset Long Sleeves_28: -1642255197384541903
+      Orange Corset Long Sleeves_29: -7776717933589188307
+      Orange Corset Long Sleeves_3: 1361535812544516244
+      Orange Corset Long Sleeves_30: 6331607033923315662
+      Orange Corset Long Sleeves_31: 1206441642102493645
+      Orange Corset Long Sleeves_32: 2038069451935725366
+      Orange Corset Long Sleeves_33: -3741315438718436426
+      Orange Corset Long Sleeves_34: -557149265657525633
+      Orange Corset Long Sleeves_35: -717468805094487336
+      Orange Corset Long Sleeves_36: -8051456611999252585
+      Orange Corset Long Sleeves_37: 3284828405798323784
+      Orange Corset Long Sleeves_38: -684243084910076975
+      Orange Corset Long Sleeves_39: -5521680975690939899
+      Orange Corset Long Sleeves_4: -7460280290694078963
+      Orange Corset Long Sleeves_40: -5466582531841362754
+      Orange Corset Long Sleeves_41: -8809789038316145520
+      Orange Corset Long Sleeves_42: 2743033214465338805
+      Orange Corset Long Sleeves_43: 6261955014368273894
+      Orange Corset Long Sleeves_44: -1133786804976519422
+      Orange Corset Long Sleeves_45: -4328962849015602475
+      Orange Corset Long Sleeves_46: 7917888859216704724
+      Orange Corset Long Sleeves_47: -2563025726815563599
+      Orange Corset Long Sleeves_48: 6287391279175845606
+      Orange Corset Long Sleeves_5: 4772417629812456419
+      Orange Corset Long Sleeves_6: -5287752605090253141
+      Orange Corset Long Sleeves_7: 4987498222443756752
+      Orange Corset Long Sleeves_8: 7381267931583223070
+      Orange Corset Long Sleeves_9: -8111002626497371060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

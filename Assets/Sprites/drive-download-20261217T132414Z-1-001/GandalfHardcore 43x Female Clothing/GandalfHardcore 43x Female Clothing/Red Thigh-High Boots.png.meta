@@ -1,0 +1,1937 @@
+fileFormatVersion: 2
+guid: 4ed2d9e1a3fc09346a7eee24b3862cc3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -41037878019782916
+    second: Red Thigh-High Boots_0
+  - first:
+      213: -1240134864886806963
+    second: Red Thigh-High Boots_1
+  - first:
+      213: 7134757086005861282
+    second: Red Thigh-High Boots_2
+  - first:
+      213: 3788581092605728849
+    second: Red Thigh-High Boots_3
+  - first:
+      213: -2354899423615086489
+    second: Red Thigh-High Boots_4
+  - first:
+      213: 8924048472751861446
+    second: Red Thigh-High Boots_5
+  - first:
+      213: 2894941498492533203
+    second: Red Thigh-High Boots_6
+  - first:
+      213: -8425958563322217453
+    second: Red Thigh-High Boots_7
+  - first:
+      213: 8852636059110426606
+    second: Red Thigh-High Boots_8
+  - first:
+      213: -3779472202586269621
+    second: Red Thigh-High Boots_9
+  - first:
+      213: 111265190281478125
+    second: Red Thigh-High Boots_10
+  - first:
+      213: 8176318886529399044
+    second: Red Thigh-High Boots_11
+  - first:
+      213: 5302772539866409889
+    second: Red Thigh-High Boots_12
+  - first:
+      213: 2756878676311219902
+    second: Red Thigh-High Boots_13
+  - first:
+      213: 4117922840033395619
+    second: Red Thigh-High Boots_14
+  - first:
+      213: 5513426129546049943
+    second: Red Thigh-High Boots_15
+  - first:
+      213: -3744668098698509866
+    second: Red Thigh-High Boots_16
+  - first:
+      213: -7619458288750865823
+    second: Red Thigh-High Boots_17
+  - first:
+      213: -8488414597190877925
+    second: Red Thigh-High Boots_18
+  - first:
+      213: -3952913561277741991
+    second: Red Thigh-High Boots_19
+  - first:
+      213: -2294935322415683184
+    second: Red Thigh-High Boots_20
+  - first:
+      213: -4445620717578700704
+    second: Red Thigh-High Boots_21
+  - first:
+      213: 2772987685159759726
+    second: Red Thigh-High Boots_22
+  - first:
+      213: -1291477186817504683
+    second: Red Thigh-High Boots_23
+  - first:
+      213: -8277575862837789086
+    second: Red Thigh-High Boots_24
+  - first:
+      213: 1227065198380512207
+    second: Red Thigh-High Boots_25
+  - first:
+      213: 8249385932556928807
+    second: Red Thigh-High Boots_26
+  - first:
+      213: 3829111787837906268
+    second: Red Thigh-High Boots_27
+  - first:
+      213: -6620260084229369095
+    second: Red Thigh-High Boots_28
+  - first:
+      213: 654508058087683563
+    second: Red Thigh-High Boots_29
+  - first:
+      213: -1201405099160869791
+    second: Red Thigh-High Boots_30
+  - first:
+      213: 8068141503344538428
+    second: Red Thigh-High Boots_31
+  - first:
+      213: 3978384147634997641
+    second: Red Thigh-High Boots_32
+  - first:
+      213: -5724198941677579473
+    second: Red Thigh-High Boots_33
+  - first:
+      213: -702282609058843033
+    second: Red Thigh-High Boots_34
+  - first:
+      213: -2502158847308579602
+    second: Red Thigh-High Boots_35
+  - first:
+      213: -8026680629539832197
+    second: Red Thigh-High Boots_36
+  - first:
+      213: -6441693547470883884
+    second: Red Thigh-High Boots_37
+  - first:
+      213: 5099051827715341658
+    second: Red Thigh-High Boots_38
+  - first:
+      213: -3974369714392030313
+    second: Red Thigh-High Boots_39
+  - first:
+      213: -7842796032722453861
+    second: Red Thigh-High Boots_40
+  - first:
+      213: 6824623569680677931
+    second: Red Thigh-High Boots_41
+  - first:
+      213: -7434351502423243994
+    second: Red Thigh-High Boots_42
+  - first:
+      213: 4818115070416313504
+    second: Red Thigh-High Boots_43
+  - first:
+      213: -5798903535239297919
+    second: Red Thigh-High Boots_44
+  - first:
+      213: 1058808205132926336
+    second: Red Thigh-High Boots_45
+  - first:
+      213: 8865119975582767344
+    second: Red Thigh-High Boots_46
+  - first:
+      213: -840630628764936256
+    second: Red Thigh-High Boots_47
+  - first:
+      213: -8485832608759616771
+    second: Red Thigh-High Boots_48
+  - first:
+      213: 1819345505250276089
+    second: Red Thigh-High Boots_49
+  - first:
+      213: 2494612953167807934
+    second: Red Thigh-High Boots_50
+  - first:
+      213: -7261945718269050664
+    second: Red Thigh-High Boots_51
+  - first:
+      213: 1442903918135903773
+    second: Red Thigh-High Boots_52
+  - first:
+      213: -8575152356720789955
+    second: Red Thigh-High Boots_53
+  - first:
+      213: -4342255797038535375
+    second: Red Thigh-High Boots_54
+  - first:
+      213: -5339029212274422229
+    second: Red Thigh-High Boots_55
+  - first:
+      213: -3759028484741749207
+    second: Red Thigh-High Boots_56
+  - first:
+      213: 6959297100746405259
+    second: Red Thigh-High Boots_57
+  - first:
+      213: -5735236758690927928
+    second: Red Thigh-High Boots_58
+  - first:
+      213: 9020956885673834755
+    second: Red Thigh-High Boots_59
+  - first:
+      213: -3968540818064487916
+    second: Red Thigh-High Boots_60
+  - first:
+      213: -7048937267950757042
+    second: Red Thigh-High Boots_61
+  - first:
+      213: -46291289385171691
+    second: Red Thigh-High Boots_62
+  - first:
+      213: 1264240992105638612
+    second: Red Thigh-High Boots_63
+  - first:
+      213: 7867354079149072331
+    second: Red Thigh-High Boots_64
+  - first:
+      213: -3163646101627993492
+    second: Red Thigh-High Boots_65
+  - first:
+      213: 3967981152539324636
+    second: Red Thigh-High Boots_66
+  - first:
+      213: -2576835315737863331
+    second: Red Thigh-High Boots_67
+  - first:
+      213: -8641642515556585778
+    second: Red Thigh-High Boots_68
+  - first:
+      213: 7785201490035462791
+    second: Red Thigh-High Boots_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf68b4274443e6ff0800000000000000
+      internalID: -41037878019782916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4648d039e72acee0800000000000000
+      internalID: -1240134864886806963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_2
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab9416a4cfb30360800000000000000
+      internalID: 7134757086005861282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15896835e6eb39430800000000000000
+      internalID: 3788581092605728849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76096a57377b15fd0800000000000000
+      internalID: -2354899423615086489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_5
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ceedb8edc698db70800000000000000
+      internalID: 8924048472751861446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_6
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d93f2f64f5ec2820800000000000000
+      internalID: 2894941498492533203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_7
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cb40d445bf01b80800000000000000
+      internalID: -8425958563322217453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_8
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7471da791eada70800000000000000
+      internalID: 8852636059110426606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_9
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48d1666e0e9c8bc0800000000000000
+      internalID: -3779472202586269621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 323
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deff79ed91b4b8100800000000000000
+      internalID: 111265190281478125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 319
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409f6e115be187170800000000000000
+      internalID: 8176318886529399044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_12
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abee6b978b379940800000000000000
+      internalID: 5302772539866409889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_13
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 319
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe116eac86624620800000000000000
+      internalID: 2756878676311219902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 319
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a388ac510dc52930800000000000000
+      internalID: 4117922840033395619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_15
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 319
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799f2fa7adf938c40800000000000000
+      internalID: 5513426129546049943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_16
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 319
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1865f4434480cc0800000000000000
+      internalID: -3744668098698509866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_17
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 319
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16259165e0f324690800000000000000
+      internalID: -7619458288750865823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_18
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 319
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d723cb5e7133a80800000000000000
+      internalID: -8488414597190877925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_19
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 319
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95447383f0e6429c0800000000000000
+      internalID: -3952913561277741991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 260
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099aaecbb70c620e0800000000000000
+      internalID: -2294935322415683184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 255
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068ba92e28bfd42c0800000000000000
+      internalID: -4445620717578700704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fea749b91ab7620800000000000000
+      internalID: 2772987685159759726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_23
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 259
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ac8345750c31ee0800000000000000
+      internalID: -1291477186817504683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_24
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 255
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26eb436fb94202d80800000000000000
+      internalID: -8277575862837789086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_25
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 255
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3f6b1fb49670110800000000000000
+      internalID: 1227065198380512207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_26
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 255
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727092d6cc4bb7270800000000000000
+      internalID: 8249385932556928807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_27
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 255
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dd65f22ecb32530800000000000000
+      internalID: 3829111787837906268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_28
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 261
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f29fce678c1024a0800000000000000
+      internalID: -6620260084229369095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_29
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 255
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be572f07c97451900800000000000000
+      internalID: 654508058087683563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_30
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 255
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1646c297d60c35fe0800000000000000
+      internalID: -1201405099160869791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_31
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33ff6053fbc7ff60800000000000000
+      internalID: 8068141503344538428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_32
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98944dbcd4f063730800000000000000
+      internalID: 3978384147634997641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_33
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2314a1046f8f80b0800000000000000
+      internalID: -5724198941677579473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_34
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766fc1b10bdf046f0800000000000000
+      internalID: -702282609058843033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_35
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec329e09cb864dd0800000000000000
+      internalID: -2502158847308579602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_36
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ef4ce9e708b9090800000000000000
+      internalID: -8026680629539832197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3721f19d18a96a0800000000000000
+      internalID: -6441693547470883884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_38
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d77421f9873c640800000000000000
+      internalID: 5099051827715341658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_39
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793a7974dc338d8c0800000000000000
+      internalID: -3974369714392030313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_40
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a3cb7af8ac82390800000000000000
+      internalID: -7842796032722453861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_41
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c339c6afee5be50800000000000000
+      internalID: 6824623569680677931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_42
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623cbaa82b0e3d890800000000000000
+      internalID: -7434351502423243994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_43
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acde1b01226dd240800000000000000
+      internalID: 4818115070416313504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_44
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1840e4765f7268fa0800000000000000
+      internalID: -5798903535239297919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_45
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 63
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d8738e374a1be00800000000000000
+      internalID: 1058808205132926336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_46
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f894dbf5ab370b70800000000000000
+      internalID: 8865119975582767344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_47
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c71721a5ea7554f0800000000000000
+      internalID: -840630628764936256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_48
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfae473c3344c3a80800000000000000
+      internalID: -8485832608759616771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_49
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f27524091d9f3910800000000000000
+      internalID: 1819345505250276089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_50
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5c7ad8345ae9220800000000000000
+      internalID: 2494612953167807934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_51
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0876c38d2683b90800000000000000
+      internalID: -7261945718269050664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_52
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 63
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16828df779360410800000000000000
+      internalID: 1442903918135903773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_53
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36bdca5d50fef880800000000000000
+      internalID: -8575152356720789955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_54
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d23addb553db3c0800000000000000
+      internalID: -4342255797038535375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_55
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e03f40835f7e5b0800000000000000
+      internalID: -5339029212274422229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_56
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926a462628f35dbc0800000000000000
+      internalID: -3759028484741749207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_57
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85356857d3649060800000000000000
+      internalID: 6959297100746405259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_58
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cae677fd885860b0800000000000000
+      internalID: -5735236758690927928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_59
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309f3b01e70e03d70800000000000000
+      internalID: 9020956885673834755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_60
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ac0a6f629ece8c0800000000000000
+      internalID: -3968540818064487916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_61
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b58c3d6e42d2e90800000000000000
+      internalID: -7048937267950757042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_62
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515800c415a8b5ff0800000000000000
+      internalID: -46291289385171691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_63
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4daa1fceb7c7b8110800000000000000
+      internalID: 1264240992105638612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_64
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf96e91ad47e2d60800000000000000
+      internalID: 7867354079149072331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_65
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c620a6dd1a87814d0800000000000000
+      internalID: -3163646101627993492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_66
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 0
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd03d80c5d9111730800000000000000
+      internalID: 3967981152539324636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_67
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b53c8deed3d3cd0800000000000000
+      internalID: -2576835315737863331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_68
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece2650eae7b21880800000000000000
+      internalID: -8641642515556585778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red Thigh-High Boots_69
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782d766e1879a0c60800000000000000
+      internalID: 7785201490035462791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Red Thigh-High Boots_0: -41037878019782916
+      Red Thigh-High Boots_1: -1240134864886806963
+      Red Thigh-High Boots_10: 111265190281478125
+      Red Thigh-High Boots_11: 8176318886529399044
+      Red Thigh-High Boots_12: 5302772539866409889
+      Red Thigh-High Boots_13: 2756878676311219902
+      Red Thigh-High Boots_14: 4117922840033395619
+      Red Thigh-High Boots_15: 5513426129546049943
+      Red Thigh-High Boots_16: -3744668098698509866
+      Red Thigh-High Boots_17: -7619458288750865823
+      Red Thigh-High Boots_18: -8488414597190877925
+      Red Thigh-High Boots_19: -3952913561277741991
+      Red Thigh-High Boots_2: 7134757086005861282
+      Red Thigh-High Boots_20: -2294935322415683184
+      Red Thigh-High Boots_21: -4445620717578700704
+      Red Thigh-High Boots_22: 2772987685159759726
+      Red Thigh-High Boots_23: -1291477186817504683
+      Red Thigh-High Boots_24: -8277575862837789086
+      Red Thigh-High Boots_25: 1227065198380512207
+      Red Thigh-High Boots_26: 8249385932556928807
+      Red Thigh-High Boots_27: 3829111787837906268
+      Red Thigh-High Boots_28: -6620260084229369095
+      Red Thigh-High Boots_29: 654508058087683563
+      Red Thigh-High Boots_3: 3788581092605728849
+      Red Thigh-High Boots_30: -1201405099160869791
+      Red Thigh-High Boots_31: 8068141503344538428
+      Red Thigh-High Boots_32: 3978384147634997641
+      Red Thigh-High Boots_33: -5724198941677579473
+      Red Thigh-High Boots_34: -702282609058843033
+      Red Thigh-High Boots_35: -2502158847308579602
+      Red Thigh-High Boots_36: -8026680629539832197
+      Red Thigh-High Boots_37: -6441693547470883884
+      Red Thigh-High Boots_38: 5099051827715341658
+      Red Thigh-High Boots_39: -3974369714392030313
+      Red Thigh-High Boots_4: -2354899423615086489
+      Red Thigh-High Boots_40: -7842796032722453861
+      Red Thigh-High Boots_41: 6824623569680677931
+      Red Thigh-High Boots_42: -7434351502423243994
+      Red Thigh-High Boots_43: 4818115070416313504
+      Red Thigh-High Boots_44: -5798903535239297919
+      Red Thigh-High Boots_45: 1058808205132926336
+      Red Thigh-High Boots_46: 8865119975582767344
+      Red Thigh-High Boots_47: -840630628764936256
+      Red Thigh-High Boots_48: -8485832608759616771
+      Red Thigh-High Boots_49: 1819345505250276089
+      Red Thigh-High Boots_5: 8924048472751861446
+      Red Thigh-High Boots_50: 2494612953167807934
+      Red Thigh-High Boots_51: -7261945718269050664
+      Red Thigh-High Boots_52: 1442903918135903773
+      Red Thigh-High Boots_53: -8575152356720789955
+      Red Thigh-High Boots_54: -4342255797038535375
+      Red Thigh-High Boots_55: -5339029212274422229
+      Red Thigh-High Boots_56: -3759028484741749207
+      Red Thigh-High Boots_57: 6959297100746405259
+      Red Thigh-High Boots_58: -5735236758690927928
+      Red Thigh-High Boots_59: 9020956885673834755
+      Red Thigh-High Boots_6: 2894941498492533203
+      Red Thigh-High Boots_60: -3968540818064487916
+      Red Thigh-High Boots_61: -7048937267950757042
+      Red Thigh-High Boots_62: -46291289385171691
+      Red Thigh-High Boots_63: 1264240992105638612
+      Red Thigh-High Boots_64: 7867354079149072331
+      Red Thigh-High Boots_65: -3163646101627993492
+      Red Thigh-High Boots_66: 3967981152539324636
+      Red Thigh-High Boots_67: -2576835315737863331
+      Red Thigh-High Boots_68: -8641642515556585778
+      Red Thigh-High Boots_69: 7785201490035462791
+      Red Thigh-High Boots_7: -8425958563322217453
+      Red Thigh-High Boots_8: 8852636059110426606
+      Red Thigh-High Boots_9: -3779472202586269621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

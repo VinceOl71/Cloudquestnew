@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: cf8bcac26d8ba17488e995844f3bb8cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3003903618246870165
+    second: Male Ghost skin_0
+  - first:
+      213: -6537372187894110517
+    second: Male Ghost skin_1
+  - first:
+      213: -3670999091339836480
+    second: Male Ghost skin_2
+  - first:
+      213: -5973751271554475395
+    second: Male Ghost skin_3
+  - first:
+      213: -4275576350920867272
+    second: Male Ghost skin_4
+  - first:
+      213: 1021366315896955624
+    second: Male Ghost skin_5
+  - first:
+      213: -7791871043575340579
+    second: Male Ghost skin_6
+  - first:
+      213: 2504088042944871076
+    second: Male Ghost skin_7
+  - first:
+      213: -361964611750920042
+    second: Male Ghost skin_8
+  - first:
+      213: -7225379471541472408
+    second: Male Ghost skin_9
+  - first:
+      213: -6927666585643636374
+    second: Male Ghost skin_10
+  - first:
+      213: 7479406028800847173
+    second: Male Ghost skin_11
+  - first:
+      213: -7147812172459279505
+    second: Male Ghost skin_12
+  - first:
+      213: -4124586727552373719
+    second: Male Ghost skin_13
+  - first:
+      213: -4124279361953503730
+    second: Male Ghost skin_14
+  - first:
+      213: -7368185349174884426
+    second: Male Ghost skin_15
+  - first:
+      213: 7290610844660140432
+    second: Male Ghost skin_16
+  - first:
+      213: -2792763540134695302
+    second: Male Ghost skin_17
+  - first:
+      213: -8261482301303684517
+    second: Male Ghost skin_18
+  - first:
+      213: 666586400468982728
+    second: Male Ghost skin_19
+  - first:
+      213: 8294769056972266648
+    second: Male Ghost skin_20
+  - first:
+      213: -3499140166772957347
+    second: Male Ghost skin_21
+  - first:
+      213: -4811479300746477111
+    second: Male Ghost skin_22
+  - first:
+      213: 6112534843883864132
+    second: Male Ghost skin_23
+  - first:
+      213: -4090079875028156844
+    second: Male Ghost skin_24
+  - first:
+      213: 4099490773499298449
+    second: Male Ghost skin_25
+  - first:
+      213: -1768991743845958496
+    second: Male Ghost skin_26
+  - first:
+      213: 5119227958592761006
+    second: Male Ghost skin_27
+  - first:
+      213: -1865830059064186751
+    second: Male Ghost skin_28
+  - first:
+      213: -2022295760916972235
+    second: Male Ghost skin_29
+  - first:
+      213: 8714591946753552008
+    second: Male Ghost skin_30
+  - first:
+      213: 8275689237449608846
+    second: Male Ghost skin_31
+  - first:
+      213: -7345475418896591351
+    second: Male Ghost skin_32
+  - first:
+      213: 7346507238015659927
+    second: Male Ghost skin_33
+  - first:
+      213: -3940418241175807111
+    second: Male Ghost skin_34
+  - first:
+      213: 3496882093326747950
+    second: Male Ghost skin_35
+  - first:
+      213: 1335132180295442922
+    second: Male Ghost skin_36
+  - first:
+      213: -8648884194825918099
+    second: Male Ghost skin_37
+  - first:
+      213: 4959472990437526552
+    second: Male Ghost skin_38
+  - first:
+      213: 5920906223840570045
+    second: Male Ghost skin_39
+  - first:
+      213: 6483614123889052705
+    second: Male Ghost skin_40
+  - first:
+      213: 6596529029673086965
+    second: Male Ghost skin_41
+  - first:
+      213: -2289899652179543760
+    second: Male Ghost skin_42
+  - first:
+      213: 3365959613504619910
+    second: Male Ghost skin_43
+  - first:
+      213: -8064720341752192017
+    second: Male Ghost skin_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Ghost skin_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 383
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5948d19ec6200b920800000000000000
+      internalID: 3003903618246870165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 383
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6ad00b1a69645a0800000000000000
+      internalID: -6537372187894110517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c348e5b6cdfd0dc0800000000000000
+      internalID: -3670999091339836480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a157a6ed8f81da0800000000000000
+      internalID: -5973751271554475395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_4
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8320d4936f91aa4c0800000000000000
+      internalID: -4275576350920867272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2669cb04f9c2e00800000000000000
+      internalID: 1021366315896955624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd12a08a196bdd390800000000000000
+      internalID: -7791871043575340579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 319
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa380ecece40c220800000000000000
+      internalID: 2504088042944871076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69003577a1b0afaf0800000000000000
+      internalID: -361964611750920042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863fe5ff6ab4abb90800000000000000
+      internalID: -7225379471541472408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a692e58d1fbfbdf90800000000000000
+      internalID: -6927666585643636374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54de695d7203cc760800000000000000
+      internalID: 7479406028800847173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bf95b23beddcc90800000000000000
+      internalID: -7147812172459279505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 255
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c23fa693682c6c0800000000000000
+      internalID: -4124586727552373719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 255
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06694c85cd93c6c0800000000000000
+      internalID: -4124279361953503730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 255
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b781379672feb990800000000000000
+      internalID: -7368185349174884426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 255
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09904979fe37d2560800000000000000
+      internalID: 7290610844660140432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 255
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7eeb906b5c1e39d0800000000000000
+      internalID: -2792763540134695302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_18
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 255
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b520e904e91595d80800000000000000
+      internalID: -8261482301303684517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 255
+        width: 20
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb5f0cacc0304900800000000000000
+      internalID: 666586400468982728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_20
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 256
+        width: 22
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cdbbe7280fc1370800000000000000
+      internalID: 8294769056972266648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f523cbe8e807fc0800000000000000
+      internalID: -3499140166772957347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c18cda71113a3db0800000000000000
+      internalID: -4811479300746477111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44045ee0e0614d450800000000000000
+      internalID: 6112534843883864132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ef8f9160e1d37c0800000000000000
+      internalID: -4090079875028156844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192ca62732154e830800000000000000
+      internalID: 4099490773499298449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac7679a1674377e0800000000000000
+      internalID: -1768991743845958496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_27
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac6b2c94b62b0740800000000000000
+      internalID: 5119227958592761006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_28
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188ab36627d3b16e0800000000000000
+      internalID: -1865830059064186751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53df3c358bc5fe3e0800000000000000
+      internalID: -2022295760916972235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_30
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 63
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ea9b4243370f870800000000000000
+      internalID: 8714591946753552008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_31
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 63
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e05b5d38729d270800000000000000
+      internalID: 8275689237449608846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_32
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 63
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9061e464601af0a90800000000000000
+      internalID: -7345475418896591351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 63
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f62c5d86904f560800000000000000
+      internalID: 7346507238015659927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b1f34ac72d059c0800000000000000
+      internalID: -3940418241175807111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_35
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e294a229cbb678030800000000000000
+      internalID: 3496882093326747950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_36
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1e3b6e4a7578210800000000000000
+      internalID: 1335132180295442922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_37
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6929e706adf8f780800000000000000
+      internalID: -8648884194825918099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_38
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c4c2c886693d440800000000000000
+      internalID: 4959472990437526552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_39
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbaaa6c17d84b2250800000000000000
+      internalID: 5920906223840570045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ccc1ba1bc6af950800000000000000
+      internalID: 6483614123889052705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff673cd3349b8b50800000000000000
+      internalID: 6596529029673086965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0393c841664a830e0800000000000000
+      internalID: -2289899652179543760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 48
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68501435f6a46be20800000000000000
+      internalID: 3365959613504619910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Ghost skin_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 48
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe36ef0f39b541090800000000000000
+      internalID: -8064720341752192017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Ghost skin_0: 3003903618246870165
+      Male Ghost skin_1: -6537372187894110517
+      Male Ghost skin_10: -6927666585643636374
+      Male Ghost skin_11: 7479406028800847173
+      Male Ghost skin_12: -7147812172459279505
+      Male Ghost skin_13: -4124586727552373719
+      Male Ghost skin_14: -4124279361953503730
+      Male Ghost skin_15: -7368185349174884426
+      Male Ghost skin_16: 7290610844660140432
+      Male Ghost skin_17: -2792763540134695302
+      Male Ghost skin_18: -8261482301303684517
+      Male Ghost skin_19: 666586400468982728
+      Male Ghost skin_2: -3670999091339836480
+      Male Ghost skin_20: 8294769056972266648
+      Male Ghost skin_21: -3499140166772957347
+      Male Ghost skin_22: -4811479300746477111
+      Male Ghost skin_23: 6112534843883864132
+      Male Ghost skin_24: -4090079875028156844
+      Male Ghost skin_25: 4099490773499298449
+      Male Ghost skin_26: -1768991743845958496
+      Male Ghost skin_27: 5119227958592761006
+      Male Ghost skin_28: -1865830059064186751
+      Male Ghost skin_29: -2022295760916972235
+      Male Ghost skin_3: -5973751271554475395
+      Male Ghost skin_30: 8714591946753552008
+      Male Ghost skin_31: 8275689237449608846
+      Male Ghost skin_32: -7345475418896591351
+      Male Ghost skin_33: 7346507238015659927
+      Male Ghost skin_34: -3940418241175807111
+      Male Ghost skin_35: 3496882093326747950
+      Male Ghost skin_36: 1335132180295442922
+      Male Ghost skin_37: -8648884194825918099
+      Male Ghost skin_38: 4959472990437526552
+      Male Ghost skin_39: 5920906223840570045
+      Male Ghost skin_4: -4275576350920867272
+      Male Ghost skin_40: 6483614123889052705
+      Male Ghost skin_41: 6596529029673086965
+      Male Ghost skin_42: -2289899652179543760
+      Male Ghost skin_43: 3365959613504619910
+      Male Ghost skin_44: -8064720341752192017
+      Male Ghost skin_5: 1021366315896955624
+      Male Ghost skin_6: -7791871043575340579
+      Male Ghost skin_7: 2504088042944871076
+      Male Ghost skin_8: -361964611750920042
+      Male Ghost skin_9: -7225379471541472408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

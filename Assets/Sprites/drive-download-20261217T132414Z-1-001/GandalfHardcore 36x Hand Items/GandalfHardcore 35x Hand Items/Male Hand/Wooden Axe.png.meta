@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 306dd4ee72448254abf30ee59723c7dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6525596163956550304
+    second: Wooden Axe_0
+  - first:
+      213: 83051988956678837
+    second: Wooden Axe_1
+  - first:
+      213: 3334202819917434310
+    second: Wooden Axe_2
+  - first:
+      213: 4563220960864040931
+    second: Wooden Axe_3
+  - first:
+      213: -1796765089735226259
+    second: Wooden Axe_4
+  - first:
+      213: 8123812596489531621
+    second: Wooden Axe_5
+  - first:
+      213: 4898335125169864554
+    second: Wooden Axe_6
+  - first:
+      213: 4066112032176565660
+    second: Wooden Axe_7
+  - first:
+      213: 8670613872898677298
+    second: Wooden Axe_8
+  - first:
+      213: 8663130967411717765
+    second: Wooden Axe_9
+  - first:
+      213: -3928754402740980502
+    second: Wooden Axe_10
+  - first:
+      213: 6788517655772565075
+    second: Wooden Axe_11
+  - first:
+      213: 4822794573197665298
+    second: Wooden Axe_12
+  - first:
+      213: -8946412555742397001
+    second: Wooden Axe_13
+  - first:
+      213: -5644841863476917740
+    second: Wooden Axe_14
+  - first:
+      213: 7477245964858562577
+    second: Wooden Axe_15
+  - first:
+      213: -5865303726630671610
+    second: Wooden Axe_16
+  - first:
+      213: -2968680694045995869
+    second: Wooden Axe_17
+  - first:
+      213: -4107851797005274888
+    second: Wooden Axe_18
+  - first:
+      213: -2963154125714983386
+    second: Wooden Axe_19
+  - first:
+      213: -5206218587195573981
+    second: Wooden Axe_20
+  - first:
+      213: -6169045464300719826
+    second: Wooden Axe_21
+  - first:
+      213: -2670873641957582213
+    second: Wooden Axe_22
+  - first:
+      213: -3591989015226054976
+    second: Wooden Axe_23
+  - first:
+      213: 2791806911817102784
+    second: Wooden Axe_24
+  - first:
+      213: 5135823992438335241
+    second: Wooden Axe_25
+  - first:
+      213: 3955763917879913046
+    second: Wooden Axe_26
+  - first:
+      213: 6011679041171603611
+    second: Wooden Axe_27
+  - first:
+      213: -3306184111957550640
+    second: Wooden Axe_28
+  - first:
+      213: 664273119669524580
+    second: Wooden Axe_29
+  - first:
+      213: 5262924208366582584
+    second: Wooden Axe_30
+  - first:
+      213: -3787562908086936229
+    second: Wooden Axe_31
+  - first:
+      213: 6420582493910120200
+    second: Wooden Axe_32
+  - first:
+      213: 3788100057417315372
+    second: Wooden Axe_33
+  - first:
+      213: 1996995369116668619
+    second: Wooden Axe_34
+  - first:
+      213: -5849238169771389444
+    second: Wooden Axe_35
+  - first:
+      213: -6991041416360461740
+    second: Wooden Axe_36
+  - first:
+      213: 5658750554933212504
+    second: Wooden Axe_37
+  - first:
+      213: 8741538064491384202
+    second: Wooden Axe_38
+  - first:
+      213: -7017178625558204820
+    second: Wooden Axe_39
+  - first:
+      213: -998529650038873662
+    second: Wooden Axe_40
+  - first:
+      213: -3564581578757358641
+    second: Wooden Axe_41
+  - first:
+      213: 7166718590801563629
+    second: Wooden Axe_42
+  - first:
+      213: 2441890224195439873
+    second: Wooden Axe_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wooden Axe_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 384
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa284413239f8a50800000000000000
+      internalID: 6525596163956550304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba07ab085f072100800000000000000
+      internalID: 83051988956678837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 386
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdc842acc7754e20800000000000000
+      internalID: 3334202819917434310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7fae37941d35f30800000000000000
+      internalID: 4563220960864040931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c4289abab9017e0800000000000000
+      internalID: -1796765089735226259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 333
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e03a93c3849db070800000000000000
+      internalID: 8123812596489531621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_6
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 333
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f719608d16af340800000000000000
+      internalID: 4898335125169864554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_7
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 333
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d63de995bbd6830800000000000000
+      internalID: 4066112032176565660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_8
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 334
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a13b6e065345870800000000000000
+      internalID: 8670613872898677298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_9
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 334
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586f24337bf993870800000000000000
+      internalID: 8663130967411717765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_10
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 334
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae43fd6afa24a79c0800000000000000
+      internalID: -3928754402740980502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_11
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 336
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e8acf37d8a53e50800000000000000
+      internalID: 6788517655772565075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_12
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 336
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214e020bc120ee240800000000000000
+      internalID: 4822794573197665298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_13
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 275
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd31e04e25f7d380800000000000000
+      internalID: -8946412555742397001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 270
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a443a9b3e79a1b0800000000000000
+      internalID: -5644841863476917740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_15
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 269
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1181e91c69384c760800000000000000
+      internalID: 7477245964858562577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_16
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 270
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b676a16514a9ea0800000000000000
+      internalID: -5865303726630671610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_17
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 272
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac04d333a02dc6d0800000000000000
+      internalID: -2968680694045995869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_18
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 271
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0fc811e8afdf6c0800000000000000
+      internalID: -4107851797005274888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_19
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 272
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626760aa503c0e6d0800000000000000
+      internalID: -2963154125714983386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_20
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 274
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329fb2757cbcfb7b0800000000000000
+      internalID: -5206218587195573981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_21
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 197
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21fe11d5d5236aa0800000000000000
+      internalID: -6169045464300719826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 197
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a1a23d2962fead0800000000000000
+      internalID: -2670873641957582213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_23
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 197
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c688569501b62ec0800000000000000
+      internalID: -3591989015226054976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_24
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 197
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5b65c389d7eb620800000000000000
+      internalID: 2791806911817102784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 173
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907273ad5bc164740800000000000000
+      internalID: 5135823992438335241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_26
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 173
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a2a842352b5e630800000000000000
+      internalID: 3955763917879913046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_27
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 173
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90c1b89c36cd6350800000000000000
+      internalID: 6011679041171603611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_28
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 173
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9dabc21131e12d0800000000000000
+      internalID: -3306184111957550640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 105
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4681eb302e8f73900800000000000000
+      internalID: 664273119669524580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 104
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b7e7feea9a90940800000000000000
+      internalID: 5262924208366582584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 104
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d580b3a9fdf6bc0800000000000000
+      internalID: -3787562908086936229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 82
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807ba90b2cd7a1950800000000000000
+      internalID: 6420582493910120200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24fef79ee8029430800000000000000
+      internalID: 3788100057417315372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 64
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc29c4a25b0c6bb10800000000000000
+      internalID: 1996995369116668619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_35
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 72
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdce1c00e453dea0800000000000000
+      internalID: -5849238169771389444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_36
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 0
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a7ac73fd4dafe90800000000000000
+      internalID: -6991041416360461740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_37
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 6
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855b65bf5abe78e40800000000000000
+      internalID: 5658750554933212504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_38
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d80941e8e205970800000000000000
+      internalID: 8741538064491384202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_39
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ea32af739fd9e90800000000000000
+      internalID: -7017178625558204820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_40
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1ecbfd2928422f0800000000000000
+      internalID: -998529650038873662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb3449a0ff088ec0800000000000000
+      internalID: -3564581578757358641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def4ae1669c457360800000000000000
+      internalID: 7166718590801563629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Axe_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d0ba1a83653e120800000000000000
+      internalID: 2441890224195439873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wooden Axe_0: 6525596163956550304
+      Wooden Axe_1: 83051988956678837
+      Wooden Axe_10: -3928754402740980502
+      Wooden Axe_11: 6788517655772565075
+      Wooden Axe_12: 4822794573197665298
+      Wooden Axe_13: -8946412555742397001
+      Wooden Axe_14: -5644841863476917740
+      Wooden Axe_15: 7477245964858562577
+      Wooden Axe_16: -5865303726630671610
+      Wooden Axe_17: -2968680694045995869
+      Wooden Axe_18: -4107851797005274888
+      Wooden Axe_19: -2963154125714983386
+      Wooden Axe_2: 3334202819917434310
+      Wooden Axe_20: -5206218587195573981
+      Wooden Axe_21: -6169045464300719826
+      Wooden Axe_22: -2670873641957582213
+      Wooden Axe_23: -3591989015226054976
+      Wooden Axe_24: 2791806911817102784
+      Wooden Axe_25: 5135823992438335241
+      Wooden Axe_26: 3955763917879913046
+      Wooden Axe_27: 6011679041171603611
+      Wooden Axe_28: -3306184111957550640
+      Wooden Axe_29: 664273119669524580
+      Wooden Axe_3: 4563220960864040931
+      Wooden Axe_30: 5262924208366582584
+      Wooden Axe_31: -3787562908086936229
+      Wooden Axe_32: 6420582493910120200
+      Wooden Axe_33: 3788100057417315372
+      Wooden Axe_34: 1996995369116668619
+      Wooden Axe_35: -5849238169771389444
+      Wooden Axe_36: -6991041416360461740
+      Wooden Axe_37: 5658750554933212504
+      Wooden Axe_38: 8741538064491384202
+      Wooden Axe_39: -7017178625558204820
+      Wooden Axe_4: -1796765089735226259
+      Wooden Axe_40: -998529650038873662
+      Wooden Axe_41: -3564581578757358641
+      Wooden Axe_42: 7166718590801563629
+      Wooden Axe_43: 2441890224195439873
+      Wooden Axe_5: 8123812596489531621
+      Wooden Axe_6: 4898335125169864554
+      Wooden Axe_7: 4066112032176565660
+      Wooden Axe_8: 8670613872898677298
+      Wooden Axe_9: 8663130967411717765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

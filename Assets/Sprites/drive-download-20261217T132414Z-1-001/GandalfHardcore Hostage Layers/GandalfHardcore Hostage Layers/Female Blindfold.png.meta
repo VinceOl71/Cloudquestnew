@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 36f47914a1f7008439b9c76fa69a68cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2539375290102176032
+    second: Female Blindfold_0
+  - first:
+      213: -319234418592572014
+    second: Female Blindfold_1
+  - first:
+      213: -760346308008454870
+    second: Female Blindfold_2
+  - first:
+      213: 3872618042176901626
+    second: Female Blindfold_3
+  - first:
+      213: -8437980068648387446
+    second: Female Blindfold_4
+  - first:
+      213: -468546057327641241
+    second: Female Blindfold_5
+  - first:
+      213: 1776742719437878599
+    second: Female Blindfold_6
+  - first:
+      213: -1928506270091831887
+    second: Female Blindfold_7
+  - first:
+      213: -4152642843063899994
+    second: Female Blindfold_8
+  - first:
+      213: 5184516608418743650
+    second: Female Blindfold_9
+  - first:
+      213: -8691884968892528220
+    second: Female Blindfold_10
+  - first:
+      213: 6067383044508580715
+    second: Female Blindfold_11
+  - first:
+      213: -2758801931784580699
+    second: Female Blindfold_12
+  - first:
+      213: 8964427795670667081
+    second: Female Blindfold_13
+  - first:
+      213: 4396095844686113829
+    second: Female Blindfold_14
+  - first:
+      213: 2251465766990916720
+    second: Female Blindfold_15
+  - first:
+      213: -309571391376216209
+    second: Female Blindfold_16
+  - first:
+      213: 1299110004462805434
+    second: Female Blindfold_17
+  - first:
+      213: -1749918162835601409
+    second: Female Blindfold_18
+  - first:
+      213: -706532815222618421
+    second: Female Blindfold_19
+  - first:
+      213: -7977470352830808017
+    second: Female Blindfold_20
+  - first:
+      213: 3297446958071431963
+    second: Female Blindfold_21
+  - first:
+      213: -1886189369442425097
+    second: Female Blindfold_22
+  - first:
+      213: 5840545072869341166
+    second: Female Blindfold_23
+  - first:
+      213: 1778362272166154339
+    second: Female Blindfold_24
+  - first:
+      213: 1018922743134596462
+    second: Female Blindfold_25
+  - first:
+      213: 5604725775558207559
+    second: Female Blindfold_26
+  - first:
+      213: 238830787700714026
+    second: Female Blindfold_27
+  - first:
+      213: 2408054159430551727
+    second: Female Blindfold_28
+  - first:
+      213: -1886747606384876106
+    second: Female Blindfold_29
+  - first:
+      213: 4509728244577499286
+    second: Female Blindfold_30
+  - first:
+      213: 9155238255872717708
+    second: Female Blindfold_31
+  - first:
+      213: 4249599592581697315
+    second: Female Blindfold_32
+  - first:
+      213: 7934320267275357967
+    second: Female Blindfold_33
+  - first:
+      213: -2563211007722286837
+    second: Female Blindfold_34
+  - first:
+      213: -831753561750140254
+    second: Female Blindfold_35
+  - first:
+      213: -7258866017161902573
+    second: Female Blindfold_36
+  - first:
+      213: 8837476533942221599
+    second: Female Blindfold_37
+  - first:
+      213: 1627204942088106800
+    second: Female Blindfold_38
+  - first:
+      213: -4413216147179399892
+    second: Female Blindfold_39
+  - first:
+      213: -4020292803871081580
+    second: Female Blindfold_40
+  - first:
+      213: 4062994615008562154
+    second: Female Blindfold_41
+  - first:
+      213: -3356244031353029937
+    second: Female Blindfold_42
+  - first:
+      213: 796921713147380837
+    second: Female Blindfold_43
+  - first:
+      213: 5058029805468871525
+    second: Female Blindfold_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Blindfold_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 416
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029d1f54f5cad3320800000000000000
+      internalID: 2539375290102176032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 416
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d16b7dcf9d19bf0800000000000000
+      internalID: -319234418592572014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 417
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2550e4bf05b275f0800000000000000
+      internalID: -760346308008454870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 417
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af119b2679d4eb530800000000000000
+      internalID: 3872618042176901626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 417
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cf26a75d546ea80800000000000000
+      internalID: -8437980068648387446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 352
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d7314e7d36f79f0800000000000000
+      internalID: -468546057327641241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 352
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7453b59f61248a810800000000000000
+      internalID: 1776742719437878599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b51018d3c19c35e0800000000000000
+      internalID: -1928506270091831887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8ab1cf559de56c0800000000000000
+      internalID: -4152642843063899994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 352
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26589e8f26a13f740800000000000000
+      internalID: 5184516608418743650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 352
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a98a902ca8306780800000000000000
+      internalID: -8691884968892528220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_11
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b792c8bbca33450800000000000000
+      internalID: 6067383044508580715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_12
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a191528244c6b9d0800000000000000
+      internalID: -2758801931784580699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f8697a59b086c70800000000000000
+      internalID: 8964427795670667081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_14
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 288
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c261511e1120d30800000000000000
+      internalID: 4396095844686113829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c2271bf20de3f10800000000000000
+      internalID: 2251465766990916720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fa560b57e24bbf0800000000000000
+      internalID: -309571391376216209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_17
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab169248aad570210800000000000000
+      internalID: 1299110004462805434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 288
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff70e2ec3ba07b7e0800000000000000
+      internalID: -1749918162835601409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6cf7ed524e136f0800000000000000
+      internalID: -706532815222618421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_20
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f204f450bf45a4190800000000000000
+      internalID: -7977470352830808017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b134a89a982e2cd20800000000000000
+      internalID: 3297446958071431963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6244f03c8e2d5e0800000000000000
+      internalID: -1886189369442425097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7f80b9cc8cd0150800000000000000
+      internalID: 5840545072869341166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_24
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3609b6a70130ea810800000000000000
+      internalID: 1778362272166154339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 161
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6daa1e16d0f32e00800000000000000
+      internalID: 1018922743134596462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_26
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 161
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7486f93d56cf7cd40800000000000000
+      internalID: 5604725775558207559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 161
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ae356065f705300800000000000000
+      internalID: 238830787700714026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_28
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 161
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa882c4ef702b6120800000000000000
+      internalID: 2408054159430551727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 96
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b56c946c0de0d5e0800000000000000
+      internalID: -1886747606384876106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_30
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 96
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6987693e1f5c59e30800000000000000
+      internalID: 4509728244577499286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 97
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c833c5befa0fd0f70800000000000000
+      internalID: 9155238255872717708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_32
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 97
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f0a79605c99fa30800000000000000
+      internalID: 4249599592581697315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_33
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 95
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f4129ce3e5c1e60800000000000000
+      internalID: 7934320267275357967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_34
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 96
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0197504b25ad6cd0800000000000000
+      internalID: -2563211007722286837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 32
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa873bda840574f0800000000000000
+      internalID: -831753561750140254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_36
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 30
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31609e601d3534b90800000000000000
+      internalID: -7258866017161902573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_37
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 24
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bf97ca51605aa70800000000000000
+      internalID: 8837476533942221599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_38
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 24
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033fbe5064ef49610800000000000000
+      internalID: 1627204942088106800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_39
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 23
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c259a5edb4b11c2c0800000000000000
+      internalID: -4413216147179399892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 23
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b743ccefc0538c0800000000000000
+      internalID: -4020292803871081580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_41
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 23
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb09ef5318a26830800000000000000
+      internalID: 4062994615008562154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca7dabe5d93c61d0800000000000000
+      internalID: -3356244031353029937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_43
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56402f9631c3f0b00800000000000000
+      internalID: 796921713147380837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blindfold_44
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b6f4a3f4bb13640800000000000000
+      internalID: 5058029805468871525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Blindfold_0: 2539375290102176032
+      Female Blindfold_1: -319234418592572014
+      Female Blindfold_10: -8691884968892528220
+      Female Blindfold_11: 6067383044508580715
+      Female Blindfold_12: -2758801931784580699
+      Female Blindfold_13: 8964427795670667081
+      Female Blindfold_14: 4396095844686113829
+      Female Blindfold_15: 2251465766990916720
+      Female Blindfold_16: -309571391376216209
+      Female Blindfold_17: 1299110004462805434
+      Female Blindfold_18: -1749918162835601409
+      Female Blindfold_19: -706532815222618421
+      Female Blindfold_2: -760346308008454870
+      Female Blindfold_20: -7977470352830808017
+      Female Blindfold_21: 3297446958071431963
+      Female Blindfold_22: -1886189369442425097
+      Female Blindfold_23: 5840545072869341166
+      Female Blindfold_24: 1778362272166154339
+      Female Blindfold_25: 1018922743134596462
+      Female Blindfold_26: 5604725775558207559
+      Female Blindfold_27: 238830787700714026
+      Female Blindfold_28: 2408054159430551727
+      Female Blindfold_29: -1886747606384876106
+      Female Blindfold_3: 3872618042176901626
+      Female Blindfold_30: 4509728244577499286
+      Female Blindfold_31: 9155238255872717708
+      Female Blindfold_32: 4249599592581697315
+      Female Blindfold_33: 7934320267275357967
+      Female Blindfold_34: -2563211007722286837
+      Female Blindfold_35: -831753561750140254
+      Female Blindfold_36: -7258866017161902573
+      Female Blindfold_37: 8837476533942221599
+      Female Blindfold_38: 1627204942088106800
+      Female Blindfold_39: -4413216147179399892
+      Female Blindfold_4: -8437980068648387446
+      Female Blindfold_40: -4020292803871081580
+      Female Blindfold_41: 4062994615008562154
+      Female Blindfold_42: -3356244031353029937
+      Female Blindfold_43: 796921713147380837
+      Female Blindfold_44: 5058029805468871525
+      Female Blindfold_5: -468546057327641241
+      Female Blindfold_6: 1776742719437878599
+      Female Blindfold_7: -1928506270091831887
+      Female Blindfold_8: -4152642843063899994
+      Female Blindfold_9: 5184516608418743650
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

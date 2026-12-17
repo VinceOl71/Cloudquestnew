@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 1aa4785817df9164d98e3018940eb3d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4213646295307093052
+    second: Female Zombie skin_0
+  - first:
+      213: 3408481763077437809
+    second: Female Zombie skin_1
+  - first:
+      213: -145121536248141691
+    second: Female Zombie skin_2
+  - first:
+      213: -4595679117253704576
+    second: Female Zombie skin_3
+  - first:
+      213: 1114913517082460298
+    second: Female Zombie skin_4
+  - first:
+      213: -5725876961370804835
+    second: Female Zombie skin_5
+  - first:
+      213: 3829782895254767321
+    second: Female Zombie skin_6
+  - first:
+      213: 2571460690968061342
+    second: Female Zombie skin_7
+  - first:
+      213: -4495658283553067237
+    second: Female Zombie skin_8
+  - first:
+      213: 157529059365523988
+    second: Female Zombie skin_9
+  - first:
+      213: -6137050534119062100
+    second: Female Zombie skin_10
+  - first:
+      213: -2137618157025427610
+    second: Female Zombie skin_11
+  - first:
+      213: -5595766891132606292
+    second: Female Zombie skin_12
+  - first:
+      213: 1557084103965541917
+    second: Female Zombie skin_13
+  - first:
+      213: 3934708536541875651
+    second: Female Zombie skin_14
+  - first:
+      213: -7598467051144787325
+    second: Female Zombie skin_15
+  - first:
+      213: 8784319556547161393
+    second: Female Zombie skin_16
+  - first:
+      213: 6868233804661321412
+    second: Female Zombie skin_17
+  - first:
+      213: 6237261763138459444
+    second: Female Zombie skin_18
+  - first:
+      213: -846609629195280235
+    second: Female Zombie skin_19
+  - first:
+      213: -2194351754947001849
+    second: Female Zombie skin_20
+  - first:
+      213: -2531537551695118724
+    second: Female Zombie skin_21
+  - first:
+      213: 9193068709010649040
+    second: Female Zombie skin_22
+  - first:
+      213: -8543173310941129957
+    second: Female Zombie skin_23
+  - first:
+      213: 1998788261911555468
+    second: Female Zombie skin_24
+  - first:
+      213: -7352602530082565497
+    second: Female Zombie skin_25
+  - first:
+      213: 2262721343423082105
+    second: Female Zombie skin_26
+  - first:
+      213: -4003514457663085857
+    second: Female Zombie skin_27
+  - first:
+      213: -3431020541143418320
+    second: Female Zombie skin_28
+  - first:
+      213: 8659784274018994222
+    second: Female Zombie skin_29
+  - first:
+      213: -5902133557141538132
+    second: Female Zombie skin_30
+  - first:
+      213: 6606704456463165681
+    second: Female Zombie skin_31
+  - first:
+      213: 705903957770118183
+    second: Female Zombie skin_32
+  - first:
+      213: 7345598889289756303
+    second: Female Zombie skin_33
+  - first:
+      213: -582706061372916375
+    second: Female Zombie skin_34
+  - first:
+      213: -8238469890530177642
+    second: Female Zombie skin_35
+  - first:
+      213: -1748641106382012115
+    second: Female Zombie skin_36
+  - first:
+      213: 4517849368213306152
+    second: Female Zombie skin_37
+  - first:
+      213: 170988422816858959
+    second: Female Zombie skin_38
+  - first:
+      213: -4531766163097894294
+    second: Female Zombie skin_39
+  - first:
+      213: -7818019402789494683
+    second: Female Zombie skin_40
+  - first:
+      213: 2135366559065832287
+    second: Female Zombie skin_41
+  - first:
+      213: -9157763823311479016
+    second: Female Zombie skin_42
+  - first:
+      213: -2134597388423838909
+    second: Female Zombie skin_43
+  - first:
+      213: 6856221815141344283
+    second: Female Zombie skin_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Zombie skin_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 383
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c348be01bf0e97a30800000000000000
+      internalID: 4213646295307093052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 383
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179b0a7ca1c5d4f20800000000000000
+      internalID: 3408481763077437809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 383
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588abae4bbc6cfdf0800000000000000
+      internalID: -145121536248141691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 383
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084896a113ed830c0800000000000000
+      internalID: -4595679117253704576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 383
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a804bfccfe7f87f00800000000000000
+      internalID: 1114913517082460298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 319
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d66e99d399980b0800000000000000
+      internalID: -5725876961370804835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 319
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6078e804f162530800000000000000
+      internalID: 3829782895254767321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95280fcfd9afa320800000000000000
+      internalID: 2571460690968061342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 319
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fe6413c963c91c0800000000000000
+      internalID: -4495658283553067237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 319
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412984948d7af2200800000000000000
+      internalID: 157529059365523988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 319
+        width: 20
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca546310e01d4daa0800000000000000
+      internalID: -6137050534119062100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 319
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ff21d9c97a552e0800000000000000
+      internalID: -2137618157025427610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 319
+        width: 16
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8262009a7d752b0800000000000000
+      internalID: -5595766891132606292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 255
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1606462ebfdb9510800000000000000
+      internalID: 1557084103965541917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_14
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 255
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd86472194ea9630800000000000000
+      internalID: 3934708536541875651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 255
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a4103b972dc8690800000000000000
+      internalID: -7598467051144787325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 255
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13da289681c28e970800000000000000
+      internalID: 8784319556547161393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_17
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 255
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ceea21814ed05f50800000000000000
+      internalID: 6868233804661321412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 255
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4379ef2f6843f8650800000000000000
+      internalID: 6237261763138459444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 255
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590e36c170d3044f0800000000000000
+      internalID: -846609629195280235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 255
+        width: 16
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702012e74b81c81e0800000000000000
+      internalID: -2194351754947001849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_21
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e76a7620c2edcd0800000000000000
+      internalID: -2531537551695118724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_22
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfa65ca847549f70800000000000000
+      internalID: 9193068709010649040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_23
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1391ca232d807980800000000000000
+      internalID: -8543173310941129957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_24
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d657c855f1dbb10800000000000000
+      internalID: 1998788261911555468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_25
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7825ac364fe46f990800000000000000
+      internalID: -7352602530082565497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_26
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e6d6cc21dc66f10800000000000000
+      internalID: 2262721343423082105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_27
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2e9d1ffc8a078c0800000000000000
+      internalID: -4003514457663085857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03af3140ff09260d0800000000000000
+      internalID: -3431020541143418320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 63
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e288a6c6aebbd2870800000000000000
+      internalID: 8659784274018994222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_30
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 63
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa7aa5fcc8671ea0800000000000000
+      internalID: -5902133557141538132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 63
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f82a7703babfab50800000000000000
+      internalID: 6606704456463165681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_32
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 63
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7242e68d8efdbc900800000000000000
+      internalID: 705903957770118183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 63
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eae9a654fc0f560800000000000000
+      internalID: 7345598889289756303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 63
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d766bacefc9e7f0800000000000000
+      internalID: -582706061372916375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 17
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d823aa8431bad80800000000000000
+      internalID: -8238469890530177642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21447ead249bb7e0800000000000000
+      internalID: -1748641106382012115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bb3155010a2be30800000000000000
+      internalID: 4517849368213306152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_38
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4304ba80197f5200800000000000000
+      internalID: 170988422816858959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a624a6b5faeeb11c0800000000000000
+      internalID: -4531766163097894294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560ee9956c0d08390800000000000000
+      internalID: -7818019402789494683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bfd52629852ad10800000000000000
+      internalID: 2135366559065832287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_42
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 0
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f9896925619e080800000000000000
+      internalID: -9157763823311479016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_43
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 0
+        width: 46
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343458c1cf26062e0800000000000000
+      internalID: -2134597388423838909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Zombie skin_44
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 0
+        width: 46
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14a8c04a61362f50800000000000000
+      internalID: 6856221815141344283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Zombie skin_0: 4213646295307093052
+      Female Zombie skin_1: 3408481763077437809
+      Female Zombie skin_10: -6137050534119062100
+      Female Zombie skin_11: -2137618157025427610
+      Female Zombie skin_12: -5595766891132606292
+      Female Zombie skin_13: 1557084103965541917
+      Female Zombie skin_14: 3934708536541875651
+      Female Zombie skin_15: -7598467051144787325
+      Female Zombie skin_16: 8784319556547161393
+      Female Zombie skin_17: 6868233804661321412
+      Female Zombie skin_18: 6237261763138459444
+      Female Zombie skin_19: -846609629195280235
+      Female Zombie skin_2: -145121536248141691
+      Female Zombie skin_20: -2194351754947001849
+      Female Zombie skin_21: -2531537551695118724
+      Female Zombie skin_22: 9193068709010649040
+      Female Zombie skin_23: -8543173310941129957
+      Female Zombie skin_24: 1998788261911555468
+      Female Zombie skin_25: -7352602530082565497
+      Female Zombie skin_26: 2262721343423082105
+      Female Zombie skin_27: -4003514457663085857
+      Female Zombie skin_28: -3431020541143418320
+      Female Zombie skin_29: 8659784274018994222
+      Female Zombie skin_3: -4595679117253704576
+      Female Zombie skin_30: -5902133557141538132
+      Female Zombie skin_31: 6606704456463165681
+      Female Zombie skin_32: 705903957770118183
+      Female Zombie skin_33: 7345598889289756303
+      Female Zombie skin_34: -582706061372916375
+      Female Zombie skin_35: -8238469890530177642
+      Female Zombie skin_36: -1748641106382012115
+      Female Zombie skin_37: 4517849368213306152
+      Female Zombie skin_38: 170988422816858959
+      Female Zombie skin_39: -4531766163097894294
+      Female Zombie skin_4: 1114913517082460298
+      Female Zombie skin_40: -7818019402789494683
+      Female Zombie skin_41: 2135366559065832287
+      Female Zombie skin_42: -9157763823311479016
+      Female Zombie skin_43: -2134597388423838909
+      Female Zombie skin_44: 6856221815141344283
+      Female Zombie skin_5: -5725876961370804835
+      Female Zombie skin_6: 3829782895254767321
+      Female Zombie skin_7: 2571460690968061342
+      Female Zombie skin_8: -4495658283553067237
+      Female Zombie skin_9: 157529059365523988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

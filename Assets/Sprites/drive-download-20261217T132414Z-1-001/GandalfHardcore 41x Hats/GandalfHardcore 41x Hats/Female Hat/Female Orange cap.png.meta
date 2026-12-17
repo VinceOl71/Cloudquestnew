@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 36f14ffec5262044f8d4107ac3872fd7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3239616443853612413
+    second: Female Orange cap_0
+  - first:
+      213: 8366002707457321667
+    second: Female Orange cap_1
+  - first:
+      213: 835205630916744024
+    second: Female Orange cap_2
+  - first:
+      213: -6978202654762025996
+    second: Female Orange cap_3
+  - first:
+      213: -3716358097542609707
+    second: Female Orange cap_4
+  - first:
+      213: -2471568003611293495
+    second: Female Orange cap_5
+  - first:
+      213: -8121667903795963184
+    second: Female Orange cap_6
+  - first:
+      213: 5444810600535840093
+    second: Female Orange cap_7
+  - first:
+      213: 7378081229779213581
+    second: Female Orange cap_8
+  - first:
+      213: 1635440580277837871
+    second: Female Orange cap_9
+  - first:
+      213: -3041090853412774621
+    second: Female Orange cap_10
+  - first:
+      213: 893239735156091805
+    second: Female Orange cap_11
+  - first:
+      213: 3183453598521100182
+    second: Female Orange cap_12
+  - first:
+      213: 1830024028534318166
+    second: Female Orange cap_13
+  - first:
+      213: -1006805690619949417
+    second: Female Orange cap_14
+  - first:
+      213: 1391819321100159668
+    second: Female Orange cap_15
+  - first:
+      213: 2371277792279640968
+    second: Female Orange cap_16
+  - first:
+      213: -6977452904827864295
+    second: Female Orange cap_17
+  - first:
+      213: 3546691300930104420
+    second: Female Orange cap_18
+  - first:
+      213: -5994528236655717125
+    second: Female Orange cap_19
+  - first:
+      213: -2154327287236914085
+    second: Female Orange cap_20
+  - first:
+      213: -41062461539725226
+    second: Female Orange cap_21
+  - first:
+      213: 7949614896184480458
+    second: Female Orange cap_22
+  - first:
+      213: 3984130406399870922
+    second: Female Orange cap_23
+  - first:
+      213: -382854384582022710
+    second: Female Orange cap_24
+  - first:
+      213: -6925012890484060411
+    second: Female Orange cap_25
+  - first:
+      213: -7865201453195170871
+    second: Female Orange cap_26
+  - first:
+      213: -2337951166449207864
+    second: Female Orange cap_27
+  - first:
+      213: 4115833418066093898
+    second: Female Orange cap_28
+  - first:
+      213: -4108200605695873053
+    second: Female Orange cap_29
+  - first:
+      213: -6315753809892437949
+    second: Female Orange cap_30
+  - first:
+      213: -4431829906888192303
+    second: Female Orange cap_31
+  - first:
+      213: -6551270239546436089
+    second: Female Orange cap_32
+  - first:
+      213: -386544181846315353
+    second: Female Orange cap_33
+  - first:
+      213: 3486448800701968748
+    second: Female Orange cap_34
+  - first:
+      213: -2787534018210827299
+    second: Female Orange cap_35
+  - first:
+      213: 3571389306502092250
+    second: Female Orange cap_36
+  - first:
+      213: -7135235836945990604
+    second: Female Orange cap_37
+  - first:
+      213: 9110060749232074580
+    second: Female Orange cap_38
+  - first:
+      213: 900305314599934459
+    second: Female Orange cap_39
+  - first:
+      213: -2426983673099068065
+    second: Female Orange cap_40
+  - first:
+      213: 7312884589782737481
+    second: Female Orange cap_41
+  - first:
+      213: -1157566319520512932
+    second: Female Orange cap_42
+  - first:
+      213: 6384180339384848479
+    second: Female Orange cap_43
+  - first:
+      213: -2551537627823562267
+    second: Female Orange cap_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Orange cap_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a579f22029a03d0800000000000000
+      internalID: -3239616443853612413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca23ff23230a1470800000000000000
+      internalID: 8366002707457321667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853d231a81f379b00800000000000000
+      internalID: 835205630916744024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbb83858a1782f90800000000000000
+      internalID: -6978202654762025996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d483d91008dc6cc0800000000000000
+      internalID: -3716358097542609707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c80782eef933bdd0800000000000000
+      internalID: -2471568003611293495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dadc8a621a0a4f80800000000000000
+      internalID: -8121667903795963184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d555832b46adf8b40800000000000000
+      internalID: 5444810600535840093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d97f8a9c5346660800000000000000
+      internalID: 7378081229779213581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2028b6fa8042b610800000000000000
+      internalID: 1635440580277837871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d54a03bffdbc5d0800000000000000
+      internalID: -3041090853412774621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b2e397ecc656c00800000000000000
+      internalID: 893239735156091805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6970ac26e26ed2c20800000000000000
+      internalID: 3183453598521100182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654a737782d856910800000000000000
+      internalID: 1830024028534318166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e81c40f8b1702f0800000000000000
+      internalID: -1006805690619949417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba43b16c4cb05310800000000000000
+      internalID: 1391819321100159668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bb998a69878e020800000000000000
+      internalID: 2371277792279640968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bb7ba1d8b1b2f90800000000000000
+      internalID: -6977452904827864295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c28ef62f0683130800000000000000
+      internalID: 3546691300930104420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4561244582fcca0800000000000000
+      internalID: -5994528236655717125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5410521fba4a12e0800000000000000
+      internalID: -2154327287236914085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6505256a8ed1e6ff0800000000000000
+      internalID: -41062461539725226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2da3411a4b25e60800000000000000
+      internalID: 7949614896184480458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac70c4cee797a4730800000000000000
+      internalID: 3984130406399870922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9a94637f3dfaaf0800000000000000
+      internalID: -382854384582022710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f42b5677965ef90800000000000000
+      internalID: -6925012890484060411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb6a6f23f039d290800000000000000
+      internalID: -7865201453195170871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5b5951dcded8fd0800000000000000
+      internalID: -2337951166449207864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47e286efa06e1930800000000000000
+      internalID: 4115833418066093898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efe377b05dbcf6c0800000000000000
+      internalID: -4108200605695873053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3409a884f5fe958a0800000000000000
+      internalID: -6315753809892437949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de0af63e2afe72c0800000000000000
+      internalID: -4431829906888192303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7061f306d663515a0800000000000000
+      internalID: -6551270239546436089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 99
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae6e075d18b2aaf0800000000000000
+      internalID: -386544181846315353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c617d6556ba526030800000000000000
+      internalID: 3486448800701968748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 36
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3f9355490b059d0800000000000000
+      internalID: -2787534018210827299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 35
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad59fa8f6af109130800000000000000
+      internalID: 3571389306502092250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c72367fcc8afc90800000000000000
+      internalID: -7135235836945990604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_38
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fe438fbff6d6e70800000000000000
+      internalID: 9110060749232074580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_39
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf91022e9e68e7c00800000000000000
+      internalID: 900305314599934459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_40
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5dd141453f915ed0800000000000000
+      internalID: -2426983673099068065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_41
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 26
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942ad610ac59c7560800000000000000
+      internalID: 7312884589782737481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c540601c09f7fefe0800000000000000
+      internalID: -1157566319520512932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50111f913a299850800000000000000
+      internalID: 6384180339384848479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Orange cap_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1a88ecb0e179cd0800000000000000
+      internalID: -2551537627823562267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Orange cap_0: -3239616443853612413
+      Female Orange cap_1: 8366002707457321667
+      Female Orange cap_10: -3041090853412774621
+      Female Orange cap_11: 893239735156091805
+      Female Orange cap_12: 3183453598521100182
+      Female Orange cap_13: 1830024028534318166
+      Female Orange cap_14: -1006805690619949417
+      Female Orange cap_15: 1391819321100159668
+      Female Orange cap_16: 2371277792279640968
+      Female Orange cap_17: -6977452904827864295
+      Female Orange cap_18: 3546691300930104420
+      Female Orange cap_19: -5994528236655717125
+      Female Orange cap_2: 835205630916744024
+      Female Orange cap_20: -2154327287236914085
+      Female Orange cap_21: -41062461539725226
+      Female Orange cap_22: 7949614896184480458
+      Female Orange cap_23: 3984130406399870922
+      Female Orange cap_24: -382854384582022710
+      Female Orange cap_25: -6925012890484060411
+      Female Orange cap_26: -7865201453195170871
+      Female Orange cap_27: -2337951166449207864
+      Female Orange cap_28: 4115833418066093898
+      Female Orange cap_29: -4108200605695873053
+      Female Orange cap_3: -6978202654762025996
+      Female Orange cap_30: -6315753809892437949
+      Female Orange cap_31: -4431829906888192303
+      Female Orange cap_32: -6551270239546436089
+      Female Orange cap_33: -386544181846315353
+      Female Orange cap_34: 3486448800701968748
+      Female Orange cap_35: -2787534018210827299
+      Female Orange cap_36: 3571389306502092250
+      Female Orange cap_37: -7135235836945990604
+      Female Orange cap_38: 9110060749232074580
+      Female Orange cap_39: 900305314599934459
+      Female Orange cap_4: -3716358097542609707
+      Female Orange cap_40: -2426983673099068065
+      Female Orange cap_41: 7312884589782737481
+      Female Orange cap_42: -1157566319520512932
+      Female Orange cap_43: 6384180339384848479
+      Female Orange cap_44: -2551537627823562267
+      Female Orange cap_5: -2471568003611293495
+      Female Orange cap_6: -8121667903795963184
+      Female Orange cap_7: 5444810600535840093
+      Female Orange cap_8: 7378081229779213581
+      Female Orange cap_9: 1635440580277837871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

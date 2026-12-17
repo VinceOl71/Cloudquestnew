@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: f76d9a335e85c5c4ea4359e043ec6125
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1430910746778525341
+    second: Blue swim trunks_0
+  - first:
+      213: 3256720663069900693
+    second: Blue swim trunks_1
+  - first:
+      213: 7375544182535944489
+    second: Blue swim trunks_2
+  - first:
+      213: 441659902331770157
+    second: Blue swim trunks_3
+  - first:
+      213: -8417708237910695491
+    second: Blue swim trunks_4
+  - first:
+      213: 7141897977918181587
+    second: Blue swim trunks_5
+  - first:
+      213: -5614102127714545852
+    second: Blue swim trunks_6
+  - first:
+      213: -6853119120994946715
+    second: Blue swim trunks_7
+  - first:
+      213: -5625588465328167855
+    second: Blue swim trunks_8
+  - first:
+      213: -9212824922364079403
+    second: Blue swim trunks_9
+  - first:
+      213: -5004684187752166762
+    second: Blue swim trunks_10
+  - first:
+      213: 58734957159411272
+    second: Blue swim trunks_11
+  - first:
+      213: -7229233662106021248
+    second: Blue swim trunks_12
+  - first:
+      213: -2033000373842110275
+    second: Blue swim trunks_13
+  - first:
+      213: 1481354487861775699
+    second: Blue swim trunks_14
+  - first:
+      213: -1045287103703977591
+    second: Blue swim trunks_15
+  - first:
+      213: 5954075021933372519
+    second: Blue swim trunks_16
+  - first:
+      213: -1305714345942173433
+    second: Blue swim trunks_17
+  - first:
+      213: 7755224950968060793
+    second: Blue swim trunks_18
+  - first:
+      213: 6052749188848355728
+    second: Blue swim trunks_19
+  - first:
+      213: -9219320414363849379
+    second: Blue swim trunks_20
+  - first:
+      213: -4801585898906090310
+    second: Blue swim trunks_21
+  - first:
+      213: -8879825288494738837
+    second: Blue swim trunks_22
+  - first:
+      213: 7262411483580794443
+    second: Blue swim trunks_23
+  - first:
+      213: 8906882179037351722
+    second: Blue swim trunks_24
+  - first:
+      213: 5495435821186803671
+    second: Blue swim trunks_25
+  - first:
+      213: -778245300417137822
+    second: Blue swim trunks_26
+  - first:
+      213: -6037672470061086885
+    second: Blue swim trunks_27
+  - first:
+      213: -8251830621937755529
+    second: Blue swim trunks_28
+  - first:
+      213: -6810400831173661623
+    second: Blue swim trunks_29
+  - first:
+      213: 7364983043779800891
+    second: Blue swim trunks_30
+  - first:
+      213: 9008182974585271133
+    second: Blue swim trunks_31
+  - first:
+      213: -4505916599687408799
+    second: Blue swim trunks_32
+  - first:
+      213: 2741646970054483080
+    second: Blue swim trunks_33
+  - first:
+      213: -3243560373710220678
+    second: Blue swim trunks_34
+  - first:
+      213: 1596043757041732831
+    second: Blue swim trunks_35
+  - first:
+      213: 2912686695249172986
+    second: Blue swim trunks_36
+  - first:
+      213: -748286555656678783
+    second: Blue swim trunks_37
+  - first:
+      213: -7937745281160929788
+    second: Blue swim trunks_38
+  - first:
+      213: -822349578874046490
+    second: Blue swim trunks_39
+  - first:
+      213: -5040563888344200467
+    second: Blue swim trunks_40
+  - first:
+      213: 4908040367338654905
+    second: Blue swim trunks_41
+  - first:
+      213: -7210494716597593411
+    second: Blue swim trunks_42
+  - first:
+      213: 3121334356349013364
+    second: Blue swim trunks_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue swim trunks_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ed50f2ebd9bd310800000000000000
+      internalID: 1430910746778525341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fb4fe2032323d20800000000000000
+      internalID: 3256720663069900693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929f0415b523b5660800000000000000
+      internalID: 7375544182535944489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25d4065757112600800000000000000
+      internalID: 441659902331770157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db12470e4fa4e2b80800000000000000
+      internalID: -8417708237910695491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 330
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0d4eb1f5e1d1360800000000000000
+      internalID: 7141897977918181587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 330
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f4fc01cd3b612b0800000000000000
+      internalID: -5614102127714545852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561b8a50874d4e0a0800000000000000
+      internalID: -6853119120994946715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 332
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154649fa815ede1b0800000000000000
+      internalID: -5625588465328167855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d29f947b88752080800000000000000
+      internalID: -9212824922364079403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 331
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a84084f3acb8ab0800000000000000
+      internalID: -5004684187752166762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e6261e12ba0d000800000000000000
+      internalID: 58734957159411272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082dfd3594a9cab90800000000000000
+      internalID: -7229233662106021248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 267
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db897e86ee459c3e0800000000000000
+      internalID: -2033000373842110275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d8e63ee04de8410800000000000000
+      internalID: 1481354487861775699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 268
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9817d67dae46e71f0800000000000000
+      internalID: -1045287103703977591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 268
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7646d58bfaf11a250800000000000000
+      internalID: 5954075021933372519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 268
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7093cf768bb21ede0800000000000000
+      internalID: -1305714345942173433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b82b3010810ab60800000000000000
+      internalID: 7755224950968060793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09907d3815faff350800000000000000
+      internalID: 6052749188848355728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5de55fdde46e0080800000000000000
+      internalID: -9219320414363849379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab48d2990175d5db0800000000000000
+      internalID: -4801585898906090310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_22
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b629dbb82f584c480800000000000000
+      internalID: -8879825288494738837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_23
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b460d8334c449c460800000000000000
+      internalID: 7262411483580794443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_24
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f47c1b62a9b9b70800000000000000
+      internalID: 8906882179037351722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7ebc763c5b34c40800000000000000
+      internalID: 5495435821186803671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263f488c50e1335f0800000000000000
+      internalID: -778245300417137822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b578adf90e0e53ca0800000000000000
+      internalID: -6037672470061086885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a95b8f4cb9b7d80800000000000000
+      internalID: -8251830621937755529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c6edfe6889c71a0800000000000000
+      internalID: -6810400831173661623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f25459e0da53660800000000000000
+      internalID: 7364983043779800891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5370ef10be730d70800000000000000
+      internalID: 9008182974585271133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1639818d9b4c771c0800000000000000
+      internalID: -4505916599687408799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_33
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c9f95b4694c0620800000000000000
+      internalID: 2741646970054483080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_34
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a721875760f8cf2d0800000000000000
+      internalID: -3243560373710220678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 11
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcc3704759462610800000000000000
+      internalID: 1596043757041732831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 9
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af955540e11fb6820800000000000000
+      internalID: 2912686695249172986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18212eb975d8d95f0800000000000000
+      internalID: -748286555656678783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e9ed609b677d190800000000000000
+      internalID: -7937745281160929788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7350e3a6d6694f0800000000000000
+      internalID: -822349578874046490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 3
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea059f79d15c0ab0800000000000000
+      internalID: -5040563888344200467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_41
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc8f7ec5bcdc1440800000000000000
+      internalID: 4908040367338654905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_42
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba9e52124d2feb90800000000000000
+      internalID: -7210494716597593411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue swim trunks_43
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 85
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dc76f3f05315b20800000000000000
+      internalID: 3121334356349013364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue swim trunks_0: 1430910746778525341
+      Blue swim trunks_1: 3256720663069900693
+      Blue swim trunks_10: -5004684187752166762
+      Blue swim trunks_11: 58734957159411272
+      Blue swim trunks_12: -7229233662106021248
+      Blue swim trunks_13: -2033000373842110275
+      Blue swim trunks_14: 1481354487861775699
+      Blue swim trunks_15: -1045287103703977591
+      Blue swim trunks_16: 5954075021933372519
+      Blue swim trunks_17: -1305714345942173433
+      Blue swim trunks_18: 7755224950968060793
+      Blue swim trunks_19: 6052749188848355728
+      Blue swim trunks_2: 7375544182535944489
+      Blue swim trunks_20: -9219320414363849379
+      Blue swim trunks_21: -4801585898906090310
+      Blue swim trunks_22: -8879825288494738837
+      Blue swim trunks_23: 7262411483580794443
+      Blue swim trunks_24: 8906882179037351722
+      Blue swim trunks_25: 5495435821186803671
+      Blue swim trunks_26: -778245300417137822
+      Blue swim trunks_27: -6037672470061086885
+      Blue swim trunks_28: -8251830621937755529
+      Blue swim trunks_29: -6810400831173661623
+      Blue swim trunks_3: 441659902331770157
+      Blue swim trunks_30: 7364983043779800891
+      Blue swim trunks_31: 9008182974585271133
+      Blue swim trunks_32: -4505916599687408799
+      Blue swim trunks_33: 2741646970054483080
+      Blue swim trunks_34: -3243560373710220678
+      Blue swim trunks_35: 1596043757041732831
+      Blue swim trunks_36: 2912686695249172986
+      Blue swim trunks_37: -748286555656678783
+      Blue swim trunks_38: -7937745281160929788
+      Blue swim trunks_39: -822349578874046490
+      Blue swim trunks_4: -8417708237910695491
+      Blue swim trunks_40: -5040563888344200467
+      Blue swim trunks_41: 4908040367338654905
+      Blue swim trunks_42: -7210494716597593411
+      Blue swim trunks_43: 3121334356349013364
+      Blue swim trunks_5: 7141897977918181587
+      Blue swim trunks_6: -5614102127714545852
+      Blue swim trunks_7: -6853119120994946715
+      Blue swim trunks_8: -5625588465328167855
+      Blue swim trunks_9: -9212824922364079403
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

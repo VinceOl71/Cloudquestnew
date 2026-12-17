@@ -1,0 +1,1937 @@
+fileFormatVersion: 2
+guid: 1123c811bd1b81a49932a9f6ed789b59
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2401936442591652507
+    second: Black Thigh-High Boots_0
+  - first:
+      213: -7243773505150169395
+    second: Black Thigh-High Boots_1
+  - first:
+      213: -9221661419883084667
+    second: Black Thigh-High Boots_2
+  - first:
+      213: -5921687534461233765
+    second: Black Thigh-High Boots_3
+  - first:
+      213: -5869558967790300864
+    second: Black Thigh-High Boots_4
+  - first:
+      213: 8013479654302796992
+    second: Black Thigh-High Boots_5
+  - first:
+      213: 8703874969995628500
+    second: Black Thigh-High Boots_6
+  - first:
+      213: -8798678697124234130
+    second: Black Thigh-High Boots_7
+  - first:
+      213: 8310308968413767385
+    second: Black Thigh-High Boots_8
+  - first:
+      213: -7213001103928558926
+    second: Black Thigh-High Boots_9
+  - first:
+      213: -5969557483363993436
+    second: Black Thigh-High Boots_10
+  - first:
+      213: -2418263451694706421
+    second: Black Thigh-High Boots_11
+  - first:
+      213: 5198182598590011183
+    second: Black Thigh-High Boots_12
+  - first:
+      213: -3019209580511082429
+    second: Black Thigh-High Boots_13
+  - first:
+      213: 2746212029913314561
+    second: Black Thigh-High Boots_14
+  - first:
+      213: -1448320681475889973
+    second: Black Thigh-High Boots_15
+  - first:
+      213: -1795259122549207876
+    second: Black Thigh-High Boots_16
+  - first:
+      213: 7947408393735660097
+    second: Black Thigh-High Boots_17
+  - first:
+      213: -1580534823429715437
+    second: Black Thigh-High Boots_18
+  - first:
+      213: -8807384264547803639
+    second: Black Thigh-High Boots_19
+  - first:
+      213: -7810383400725165343
+    second: Black Thigh-High Boots_20
+  - first:
+      213: 4844598755218012320
+    second: Black Thigh-High Boots_21
+  - first:
+      213: -2510984032465805606
+    second: Black Thigh-High Boots_22
+  - first:
+      213: -2612921222179374604
+    second: Black Thigh-High Boots_23
+  - first:
+      213: 7250292413924426991
+    second: Black Thigh-High Boots_24
+  - first:
+      213: 8334601838949631441
+    second: Black Thigh-High Boots_25
+  - first:
+      213: 8362732281474199846
+    second: Black Thigh-High Boots_26
+  - first:
+      213: 1879677467677367200
+    second: Black Thigh-High Boots_27
+  - first:
+      213: -8660611830640650718
+    second: Black Thigh-High Boots_28
+  - first:
+      213: -7678863092485739248
+    second: Black Thigh-High Boots_29
+  - first:
+      213: 5914074087298052046
+    second: Black Thigh-High Boots_30
+  - first:
+      213: -1699059731647195374
+    second: Black Thigh-High Boots_31
+  - first:
+      213: 3587555750825954647
+    second: Black Thigh-High Boots_32
+  - first:
+      213: 9104005842849767119
+    second: Black Thigh-High Boots_33
+  - first:
+      213: -2475884912365928350
+    second: Black Thigh-High Boots_34
+  - first:
+      213: -2601907130665140505
+    second: Black Thigh-High Boots_35
+  - first:
+      213: -5518562328455392571
+    second: Black Thigh-High Boots_36
+  - first:
+      213: -2978534360071908308
+    second: Black Thigh-High Boots_37
+  - first:
+      213: -715813232022753963
+    second: Black Thigh-High Boots_38
+  - first:
+      213: 321381988251351381
+    second: Black Thigh-High Boots_39
+  - first:
+      213: 6853502094579951423
+    second: Black Thigh-High Boots_40
+  - first:
+      213: -6443925373603482269
+    second: Black Thigh-High Boots_41
+  - first:
+      213: -4726971280989281138
+    second: Black Thigh-High Boots_42
+  - first:
+      213: 9049033520921260192
+    second: Black Thigh-High Boots_43
+  - first:
+      213: 2922410753924327263
+    second: Black Thigh-High Boots_44
+  - first:
+      213: -4777126920681711242
+    second: Black Thigh-High Boots_45
+  - first:
+      213: 781148520377148001
+    second: Black Thigh-High Boots_46
+  - first:
+      213: 3035635027822919214
+    second: Black Thigh-High Boots_47
+  - first:
+      213: 232823941115924654
+    second: Black Thigh-High Boots_48
+  - first:
+      213: -3800515587483936814
+    second: Black Thigh-High Boots_49
+  - first:
+      213: 6559698591737543383
+    second: Black Thigh-High Boots_50
+  - first:
+      213: 3693261746267894374
+    second: Black Thigh-High Boots_51
+  - first:
+      213: -5290118144142431068
+    second: Black Thigh-High Boots_52
+  - first:
+      213: 4030399303583314107
+    second: Black Thigh-High Boots_53
+  - first:
+      213: -160922199987858248
+    second: Black Thigh-High Boots_54
+  - first:
+      213: -1023440229699552448
+    second: Black Thigh-High Boots_55
+  - first:
+      213: 908794918649382682
+    second: Black Thigh-High Boots_56
+  - first:
+      213: 8688123214922459561
+    second: Black Thigh-High Boots_57
+  - first:
+      213: 3551031362715767812
+    second: Black Thigh-High Boots_58
+  - first:
+      213: 6525000987200005286
+    second: Black Thigh-High Boots_59
+  - first:
+      213: -2602572017109898011
+    second: Black Thigh-High Boots_60
+  - first:
+      213: 2469970538933671391
+    second: Black Thigh-High Boots_61
+  - first:
+      213: 23470662544681836
+    second: Black Thigh-High Boots_62
+  - first:
+      213: -2689564304788349460
+    second: Black Thigh-High Boots_63
+  - first:
+      213: -5200070892133995021
+    second: Black Thigh-High Boots_64
+  - first:
+      213: -7895157159620388864
+    second: Black Thigh-High Boots_65
+  - first:
+      213: -3839639526601268984
+    second: Black Thigh-High Boots_66
+  - first:
+      213: -4262251284730093567
+    second: Black Thigh-High Boots_67
+  - first:
+      213: -5087642283388596584
+    second: Black Thigh-High Boots_68
+  - first:
+      213: 8918917077526226005
+    second: Black Thigh-High Boots_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9aadb1f774655120800000000000000
+      internalID: 2401936442591652507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce43205062f87b90800000000000000
+      internalID: -7243773505150169395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_2
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584c1fc0cc3160080800000000000000
+      internalID: -9221661419883084667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b955495df80f1dda0800000000000000
+      internalID: -5921687534461233765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04196a097332b8ea0800000000000000
+      internalID: -5869558967790300864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_5
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccc981d949953f60800000000000000
+      internalID: 8013479654302796992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_6
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfc00c8b206ac870800000000000000
+      internalID: 8703874969995628500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_7
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cfc15a750d4e580800000000000000
+      internalID: -8798678697124234130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_8
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6ab041af5245370800000000000000
+      internalID: 8310308968413767385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_9
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba76db46b546eb90800000000000000
+      internalID: -7213001103928558926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 323
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a870d1d81fd72da0800000000000000
+      internalID: -5969557483363993436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 319
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b015d64043a907ed0800000000000000
+      internalID: -2418263451694706421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_12
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2713924887a32840800000000000000
+      internalID: 5198182598590011183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_13
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 319
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3484e2b02ec9916d0800000000000000
+      internalID: -3019209580511082429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 319
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10533e88a418c1620800000000000000
+      internalID: 2746212029913314561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_15
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 319
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc427c3830886ebe0800000000000000
+      internalID: -1448320681475889973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_16
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 319
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbccca8f655f517e0800000000000000
+      internalID: -1795259122549207876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_17
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 319
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1426291b3ddda4e60800000000000000
+      internalID: 7947408393735660097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_18
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 319
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a465eb3ffc01ae0800000000000000
+      internalID: -1580534823429715437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_19
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 319
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e5347cca2e5c580800000000000000
+      internalID: -8807384264547803639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 260
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea4b20ada1fb9390800000000000000
+      internalID: -7810383400725165343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 255
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8b11c66e87b3340800000000000000
+      internalID: 4844598755218012320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade92348351372dd0800000000000000
+      internalID: -2510984032465805606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_23
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 259
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f93be50ef90dbbd0800000000000000
+      internalID: -2612921222179374604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_24
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 255
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4cca969863e9460800000000000000
+      internalID: 7250292413924426991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_25
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 255
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d509e2c6347aa370800000000000000
+      internalID: 8334601838949631441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_26
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 255
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62136fcc3b46e0470800000000000000
+      internalID: 8362732281474199846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_27
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 255
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab1739a2b4f51a10800000000000000
+      internalID: 1879677467677367200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_28
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 261
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2265e190d635fc780800000000000000
+      internalID: -8660611830640650718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_29
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 255
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01da785a3b23f6590800000000000000
+      internalID: -7678863092485739248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_30
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 255
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf2ebc5c03031250800000000000000
+      internalID: 5914074087298052046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_31
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2179ff21d2abb68e0800000000000000
+      internalID: -1699059731647195374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_32
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d04eb92fe89c130800000000000000
+      internalID: 3587555750825954647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_33
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce1428341de75e70800000000000000
+      internalID: 9104005842849767119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_34
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2600ead3ac3e3add0800000000000000
+      internalID: -2475884912365928350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_35
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eef52a004b24ebd0800000000000000
+      internalID: -2601907130665140505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_36
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c250950dc02a63b0800000000000000
+      internalID: -5518562328455392571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c245e9cc7ce1aa6d0800000000000000
+      internalID: -2978534360071908308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_38
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d62c378abe016f0800000000000000
+      internalID: -715813232022753963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_39
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5593eee2737c57400800000000000000
+      internalID: 321381988251351381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_40
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3765d6f7d78c1f50800000000000000
+      internalID: 6853502094579951423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_41
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365fc3b93049296a0800000000000000
+      internalID: -6443925373603482269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_42
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84292d1aac666eb0800000000000000
+      internalID: -4726971280989281138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_43
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a03d1f1b00a49d70800000000000000
+      internalID: 9049033520921260192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_44
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57e07bd81d7e8820800000000000000
+      internalID: 2922410753924327263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_45
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 63
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6799fcd306c34bdb0800000000000000
+      internalID: -4777126920681711242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_46
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162e6e9c07237da00800000000000000
+      internalID: 781148520377148001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_47
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e3e1d69fdb02a20800000000000000
+      internalID: 3035635027822919214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_48
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0db6114282b3300800000000000000
+      internalID: 232823941115924654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_49
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d75fac853bd14bc0800000000000000
+      internalID: -3800515587483936814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_50
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da752a4d1bb80b50800000000000000
+      internalID: 6559698591737543383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_51
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66236d09df9114330800000000000000
+      internalID: 3693261746267894374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_52
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 63
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4acaa8e7399b596b0800000000000000
+      internalID: -5290118144142431068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_53
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0b01900dadee730800000000000000
+      internalID: 4030399303583314107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_54
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4df399c1a44cdf0800000000000000
+      internalID: -160922199987858248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_55
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bf9e398820cc1f0800000000000000
+      internalID: -1023440229699552448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_56
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17c6cbd920bc9c00800000000000000
+      internalID: 908794918649382682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_57
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a92746480a629870800000000000000
+      internalID: 8688123214922459561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_58
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404d1f0d53cc74130800000000000000
+      internalID: 3551031362715767812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_59
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a42121b3d57d8a50800000000000000
+      internalID: 6525000987200005286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_60
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eceac91a8ec1ebd0800000000000000
+      internalID: -2602572017109898011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_61
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd552d26e19174220800000000000000
+      internalID: 2469970538933671391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_62
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b6e977172635000800000000000000
+      internalID: 23470662544681836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_63
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced1584c38fbcaad0800000000000000
+      internalID: -2689564304788349460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_64
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd21832313a5d7b0800000000000000
+      internalID: -5200070892133995021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_65
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008d1f6c464ce6290800000000000000
+      internalID: -7895157159620388864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_66
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 0
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801e16f913cd6bac0800000000000000
+      internalID: -3839639526601268984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_67
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100e536f90179d4c0800000000000000
+      internalID: -4262251284730093567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_68
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e8d5a7c401569b0800000000000000
+      internalID: -5087642283388596584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Black Thigh-High Boots_69
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554ad1bd3db56cb70800000000000000
+      internalID: 8918917077526226005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Black Thigh-High Boots_0: 2401936442591652507
+      Black Thigh-High Boots_1: -7243773505150169395
+      Black Thigh-High Boots_10: -5969557483363993436
+      Black Thigh-High Boots_11: -2418263451694706421
+      Black Thigh-High Boots_12: 5198182598590011183
+      Black Thigh-High Boots_13: -3019209580511082429
+      Black Thigh-High Boots_14: 2746212029913314561
+      Black Thigh-High Boots_15: -1448320681475889973
+      Black Thigh-High Boots_16: -1795259122549207876
+      Black Thigh-High Boots_17: 7947408393735660097
+      Black Thigh-High Boots_18: -1580534823429715437
+      Black Thigh-High Boots_19: -8807384264547803639
+      Black Thigh-High Boots_2: -9221661419883084667
+      Black Thigh-High Boots_20: -7810383400725165343
+      Black Thigh-High Boots_21: 4844598755218012320
+      Black Thigh-High Boots_22: -2510984032465805606
+      Black Thigh-High Boots_23: -2612921222179374604
+      Black Thigh-High Boots_24: 7250292413924426991
+      Black Thigh-High Boots_25: 8334601838949631441
+      Black Thigh-High Boots_26: 8362732281474199846
+      Black Thigh-High Boots_27: 1879677467677367200
+      Black Thigh-High Boots_28: -8660611830640650718
+      Black Thigh-High Boots_29: -7678863092485739248
+      Black Thigh-High Boots_3: -5921687534461233765
+      Black Thigh-High Boots_30: 5914074087298052046
+      Black Thigh-High Boots_31: -1699059731647195374
+      Black Thigh-High Boots_32: 3587555750825954647
+      Black Thigh-High Boots_33: 9104005842849767119
+      Black Thigh-High Boots_34: -2475884912365928350
+      Black Thigh-High Boots_35: -2601907130665140505
+      Black Thigh-High Boots_36: -5518562328455392571
+      Black Thigh-High Boots_37: -2978534360071908308
+      Black Thigh-High Boots_38: -715813232022753963
+      Black Thigh-High Boots_39: 321381988251351381
+      Black Thigh-High Boots_4: -5869558967790300864
+      Black Thigh-High Boots_40: 6853502094579951423
+      Black Thigh-High Boots_41: -6443925373603482269
+      Black Thigh-High Boots_42: -4726971280989281138
+      Black Thigh-High Boots_43: 9049033520921260192
+      Black Thigh-High Boots_44: 2922410753924327263
+      Black Thigh-High Boots_45: -4777126920681711242
+      Black Thigh-High Boots_46: 781148520377148001
+      Black Thigh-High Boots_47: 3035635027822919214
+      Black Thigh-High Boots_48: 232823941115924654
+      Black Thigh-High Boots_49: -3800515587483936814
+      Black Thigh-High Boots_5: 8013479654302796992
+      Black Thigh-High Boots_50: 6559698591737543383
+      Black Thigh-High Boots_51: 3693261746267894374
+      Black Thigh-High Boots_52: -5290118144142431068
+      Black Thigh-High Boots_53: 4030399303583314107
+      Black Thigh-High Boots_54: -160922199987858248
+      Black Thigh-High Boots_55: -1023440229699552448
+      Black Thigh-High Boots_56: 908794918649382682
+      Black Thigh-High Boots_57: 8688123214922459561
+      Black Thigh-High Boots_58: 3551031362715767812
+      Black Thigh-High Boots_59: 6525000987200005286
+      Black Thigh-High Boots_6: 8703874969995628500
+      Black Thigh-High Boots_60: -2602572017109898011
+      Black Thigh-High Boots_61: 2469970538933671391
+      Black Thigh-High Boots_62: 23470662544681836
+      Black Thigh-High Boots_63: -2689564304788349460
+      Black Thigh-High Boots_64: -5200070892133995021
+      Black Thigh-High Boots_65: -7895157159620388864
+      Black Thigh-High Boots_66: -3839639526601268984
+      Black Thigh-High Boots_67: -4262251284730093567
+      Black Thigh-High Boots_68: -5087642283388596584
+      Black Thigh-High Boots_69: 8918917077526226005
+      Black Thigh-High Boots_7: -8798678697124234130
+      Black Thigh-High Boots_8: 8310308968413767385
+      Black Thigh-High Boots_9: -7213001103928558926
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

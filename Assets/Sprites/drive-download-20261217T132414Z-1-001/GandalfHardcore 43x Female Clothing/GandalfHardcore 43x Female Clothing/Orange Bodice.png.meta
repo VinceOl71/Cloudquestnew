@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: c81a77fb02e4ce84b828d9154e12d48d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9160124449641374844
+    second: Orange Bodice_0
+  - first:
+      213: 2427702834003332776
+    second: Orange Bodice_1
+  - first:
+      213: 8676090073084486219
+    second: Orange Bodice_2
+  - first:
+      213: 1345469872082485822
+    second: Orange Bodice_3
+  - first:
+      213: 1918846023823840961
+    second: Orange Bodice_4
+  - first:
+      213: 2483207105726434228
+    second: Orange Bodice_5
+  - first:
+      213: -7263466929805119990
+    second: Orange Bodice_6
+  - first:
+      213: -5191016785919278221
+    second: Orange Bodice_7
+  - first:
+      213: -5687008279365776718
+    second: Orange Bodice_8
+  - first:
+      213: 1512556576419759621
+    second: Orange Bodice_9
+  - first:
+      213: -5722045320034894665
+    second: Orange Bodice_10
+  - first:
+      213: -2510727036490366722
+    second: Orange Bodice_11
+  - first:
+      213: 5937373159195882564
+    second: Orange Bodice_12
+  - first:
+      213: 7630585931083233863
+    second: Orange Bodice_13
+  - first:
+      213: -7791526839701971485
+    second: Orange Bodice_14
+  - first:
+      213: -8491652784376615187
+    second: Orange Bodice_15
+  - first:
+      213: 4900150930759284948
+    second: Orange Bodice_16
+  - first:
+      213: 8569358015739795060
+    second: Orange Bodice_17
+  - first:
+      213: -5479295716200355128
+    second: Orange Bodice_18
+  - first:
+      213: 5292606133907900624
+    second: Orange Bodice_19
+  - first:
+      213: -7391158497319170817
+    second: Orange Bodice_20
+  - first:
+      213: -2512085599975466910
+    second: Orange Bodice_21
+  - first:
+      213: 1225740107225539311
+    second: Orange Bodice_22
+  - first:
+      213: -5344070886446787066
+    second: Orange Bodice_23
+  - first:
+      213: 8382520731696916323
+    second: Orange Bodice_24
+  - first:
+      213: 1012767890974027431
+    second: Orange Bodice_25
+  - first:
+      213: -2056574808626111949
+    second: Orange Bodice_26
+  - first:
+      213: -6892168216305611060
+    second: Orange Bodice_27
+  - first:
+      213: 3286547722821585316
+    second: Orange Bodice_28
+  - first:
+      213: 7875902988694390323
+    second: Orange Bodice_29
+  - first:
+      213: -4973480119723111273
+    second: Orange Bodice_30
+  - first:
+      213: 2461447726768018776
+    second: Orange Bodice_31
+  - first:
+      213: 6964878491850427805
+    second: Orange Bodice_32
+  - first:
+      213: 4505202711604722450
+    second: Orange Bodice_33
+  - first:
+      213: 7563170079470277875
+    second: Orange Bodice_34
+  - first:
+      213: -7047458171216305300
+    second: Orange Bodice_35
+  - first:
+      213: 8190983961267566468
+    second: Orange Bodice_36
+  - first:
+      213: -8182346960540307167
+    second: Orange Bodice_37
+  - first:
+      213: -9048715969229153906
+    second: Orange Bodice_38
+  - first:
+      213: -3095977465933318369
+    second: Orange Bodice_39
+  - first:
+      213: 7376732008190643541
+    second: Orange Bodice_40
+  - first:
+      213: 1190548511829785687
+    second: Orange Bodice_41
+  - first:
+      213: 5189914394168531507
+    second: Orange Bodice_42
+  - first:
+      213: 4470572364454288442
+    second: Orange Bodice_43
+  - first:
+      213: -4085704220734868421
+    second: Orange Bodice_44
+  - first:
+      213: 2773768104355859231
+    second: Orange Bodice_45
+  - first:
+      213: 4557818055783742760
+    second: Orange Bodice_46
+  - first:
+      213: -3426248701689640402
+    second: Orange Bodice_47
+  - first:
+      213: 2153976072628605282
+    second: Orange Bodice_48
+  - first:
+      213: 3218134011200914902
+    second: Orange Bodice_49
+  - first:
+      213: -1164605849134156558
+    second: Orange Bodice_50
+  - first:
+      213: -7003429074481379071
+    second: Orange Bodice_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Orange Bodice_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74ae3f87ac4f1f70800000000000000
+      internalID: 9160124449641374844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae4af07ddee0b120800000000000000
+      internalID: 2427702834003332776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b426e7d14f9a76870800000000000000
+      internalID: 8676090073084486219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32877558b11ca210800000000000000
+      internalID: 1345469872082485822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6d0bcca4c11aa10800000000000000
+      internalID: 1918846023823840961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbcc80c4bf167220800000000000000
+      internalID: 2483207105726434228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e2b239f4bf23b90800000000000000
+      internalID: -7263466929805119990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37301348cbdc5f7b0800000000000000
+      internalID: -5191016785919278221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba82b9d910b311b0800000000000000
+      internalID: -5687008279365776718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5064e20413eadf410800000000000000
+      internalID: 1512556576419759621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc32ae19163790b0800000000000000
+      internalID: -5722045320034894665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0c50e001b182dd0800000000000000
+      internalID: -2510727036490366722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4443fc44e69c56250800000000000000
+      internalID: 5937373159195882564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a3f4ac97945e960800000000000000
+      internalID: 7630585931083233863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 271
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed54adde9feed390800000000000000
+      internalID: -7791526839701971485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee664788c6972a80800000000000000
+      internalID: -8491652784376615187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8f4b53f45d00440800000000000000
+      internalID: 4900150930759284948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_17
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476115186b97ce670800000000000000
+      internalID: 8569358015739795060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_18
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caee80a391a5f3b0800000000000000
+      internalID: -5479295716200355128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d842a3cc3d137940800000000000000
+      internalID: 5292606133907900624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc4ea8b1845d6990800000000000000
+      internalID: -7391158497319170817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_21
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2689618d477432dd0800000000000000
+      internalID: -2512085599975466910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2a02e1224b20110800000000000000
+      internalID: 1225740107225539311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60615d6c7db06d5b0800000000000000
+      internalID: -5344070886446787066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_24
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36764276132b45470800000000000000
+      internalID: 8382520731696916323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_25
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aead6de7031e0e00800000000000000
+      internalID: 1012767890974027431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ad2d59b149573e0800000000000000
+      internalID: -2056574808626111949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_27
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccecdd606891a50a0800000000000000
+      internalID: -6892168216305611060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_28
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a94624bdb92c9d20800000000000000
+      internalID: 3286547722821585316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_29
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33601963a04dc4d60800000000000000
+      internalID: 7875902988694390323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_30
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ccf668e26aafab0800000000000000
+      internalID: -4973480119723111273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_31
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 78
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855533b8aa1d82220800000000000000
+      internalID: 2461447726768018776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_32
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dc08a361838a060800000000000000
+      internalID: 6964878491850427805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b73522ff1b58e30800000000000000
+      internalID: 4505202711604722450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 87
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f450baad17c5f860800000000000000
+      internalID: 7563170079470277875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_35
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c636a3fd126623e90800000000000000
+      internalID: -7047458171216305300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 85
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487764cd3883ca170800000000000000
+      internalID: 8190983961267566468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_37
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 78
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1217ff39ac6727e80800000000000000
+      internalID: -8182346960540307167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_38
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 78
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8911b4a4c08c6280800000000000000
+      internalID: -9048715969229153906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_39
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f173e6ed5e0e805d0800000000000000
+      internalID: -3095977465933318369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_40
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d05778daa6f5660800000000000000
+      internalID: 7376732008190643541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_41
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cfb7f409da58010800000000000000
+      internalID: 1190548511829785687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_42
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a1a17e4a7460840800000000000000
+      internalID: 5189914394168531507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_43
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cd9fd11e9aa0e30800000000000000
+      internalID: 4470572364454288442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34b8c188a9ac47c0800000000000000
+      internalID: -4085704220734868421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 5
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b807515676e7620800000000000000
+      internalID: 2773768104355859231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_46
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82df9d59f5f904f30800000000000000
+      internalID: 4557818055783742760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_47
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a45a775f48370d0800000000000000
+      internalID: -3426248701689640402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_48
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26118b763d574ed10800000000000000
+      internalID: 2153976072628605282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_49
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5cb3135db19ac20800000000000000
+      internalID: 3218134011200914902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_50
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4340b862d76dfe0800000000000000
+      internalID: -1164605849134156558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice_51
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10905edcc52dece90800000000000000
+      internalID: -7003429074481379071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Orange Bodice_0: 9160124449641374844
+      Orange Bodice_1: 2427702834003332776
+      Orange Bodice_10: -5722045320034894665
+      Orange Bodice_11: -2510727036490366722
+      Orange Bodice_12: 5937373159195882564
+      Orange Bodice_13: 7630585931083233863
+      Orange Bodice_14: -7791526839701971485
+      Orange Bodice_15: -8491652784376615187
+      Orange Bodice_16: 4900150930759284948
+      Orange Bodice_17: 8569358015739795060
+      Orange Bodice_18: -5479295716200355128
+      Orange Bodice_19: 5292606133907900624
+      Orange Bodice_2: 8676090073084486219
+      Orange Bodice_20: -7391158497319170817
+      Orange Bodice_21: -2512085599975466910
+      Orange Bodice_22: 1225740107225539311
+      Orange Bodice_23: -5344070886446787066
+      Orange Bodice_24: 8382520731696916323
+      Orange Bodice_25: 1012767890974027431
+      Orange Bodice_26: -2056574808626111949
+      Orange Bodice_27: -6892168216305611060
+      Orange Bodice_28: 3286547722821585316
+      Orange Bodice_29: 7875902988694390323
+      Orange Bodice_3: 1345469872082485822
+      Orange Bodice_30: -4973480119723111273
+      Orange Bodice_31: 2461447726768018776
+      Orange Bodice_32: 6964878491850427805
+      Orange Bodice_33: 4505202711604722450
+      Orange Bodice_34: 7563170079470277875
+      Orange Bodice_35: -7047458171216305300
+      Orange Bodice_36: 8190983961267566468
+      Orange Bodice_37: -8182346960540307167
+      Orange Bodice_38: -9048715969229153906
+      Orange Bodice_39: -3095977465933318369
+      Orange Bodice_4: 1918846023823840961
+      Orange Bodice_40: 7376732008190643541
+      Orange Bodice_41: 1190548511829785687
+      Orange Bodice_42: 5189914394168531507
+      Orange Bodice_43: 4470572364454288442
+      Orange Bodice_44: -4085704220734868421
+      Orange Bodice_45: 2773768104355859231
+      Orange Bodice_46: 4557818055783742760
+      Orange Bodice_47: -3426248701689640402
+      Orange Bodice_48: 2153976072628605282
+      Orange Bodice_49: 3218134011200914902
+      Orange Bodice_5: 2483207105726434228
+      Orange Bodice_50: -1164605849134156558
+      Orange Bodice_51: -7003429074481379071
+      Orange Bodice_6: -7263466929805119990
+      Orange Bodice_7: -5191016785919278221
+      Orange Bodice_8: -5687008279365776718
+      Orange Bodice_9: 1512556576419759621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

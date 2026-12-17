@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 52f8abec225d1804cb0930e31d8a4cc8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2779270788842945735
+    second: Orange swim trunks_0
+  - first:
+      213: 7974229858772870601
+    second: Orange swim trunks_1
+  - first:
+      213: -4027416041425454803
+    second: Orange swim trunks_2
+  - first:
+      213: -7964973139272951881
+    second: Orange swim trunks_3
+  - first:
+      213: -1315123804978815094
+    second: Orange swim trunks_4
+  - first:
+      213: 8276699242164169770
+    second: Orange swim trunks_5
+  - first:
+      213: -241462038432580907
+    second: Orange swim trunks_6
+  - first:
+      213: -5147928591635191690
+    second: Orange swim trunks_7
+  - first:
+      213: 2782227755064115951
+    second: Orange swim trunks_8
+  - first:
+      213: -3095513132044349118
+    second: Orange swim trunks_9
+  - first:
+      213: 2823890648342259812
+    second: Orange swim trunks_10
+  - first:
+      213: 6759476174544264431
+    second: Orange swim trunks_11
+  - first:
+      213: -2828412739296468434
+    second: Orange swim trunks_12
+  - first:
+      213: -7826878275945684845
+    second: Orange swim trunks_13
+  - first:
+      213: 6340248963726076237
+    second: Orange swim trunks_14
+  - first:
+      213: -3094663082833818065
+    second: Orange swim trunks_15
+  - first:
+      213: -8255881595491632621
+    second: Orange swim trunks_16
+  - first:
+      213: -5719444563616098591
+    second: Orange swim trunks_17
+  - first:
+      213: -8238038019417643821
+    second: Orange swim trunks_18
+  - first:
+      213: 6725504339854632361
+    second: Orange swim trunks_19
+  - first:
+      213: 2897504938035689249
+    second: Orange swim trunks_20
+  - first:
+      213: -5086792709125433771
+    second: Orange swim trunks_21
+  - first:
+      213: 7146409001135333761
+    second: Orange swim trunks_22
+  - first:
+      213: 690908829722895724
+    second: Orange swim trunks_23
+  - first:
+      213: 5914392698001044476
+    second: Orange swim trunks_24
+  - first:
+      213: -7740240734279405087
+    second: Orange swim trunks_25
+  - first:
+      213: 77341849031989314
+    second: Orange swim trunks_26
+  - first:
+      213: -6003746171899806596
+    second: Orange swim trunks_27
+  - first:
+      213: 2567116114317971769
+    second: Orange swim trunks_28
+  - first:
+      213: 8280271176404887226
+    second: Orange swim trunks_29
+  - first:
+      213: 878034276509768884
+    second: Orange swim trunks_30
+  - first:
+      213: -1231833868359318811
+    second: Orange swim trunks_31
+  - first:
+      213: -4835507824485955442
+    second: Orange swim trunks_32
+  - first:
+      213: 6478198408137317239
+    second: Orange swim trunks_33
+  - first:
+      213: -5703638742731132066
+    second: Orange swim trunks_34
+  - first:
+      213: 8630536484672288554
+    second: Orange swim trunks_35
+  - first:
+      213: 5213910641472691944
+    second: Orange swim trunks_36
+  - first:
+      213: -1286373428376412454
+    second: Orange swim trunks_37
+  - first:
+      213: 8399282609837910148
+    second: Orange swim trunks_38
+  - first:
+      213: 3933982445922545803
+    second: Orange swim trunks_39
+  - first:
+      213: 4034781905614747760
+    second: Orange swim trunks_40
+  - first:
+      213: -1421972894155867416
+    second: Orange swim trunks_41
+  - first:
+      213: 833525967113421313
+    second: Orange swim trunks_42
+  - first:
+      213: 291365962231908503
+    second: Orange swim trunks_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Orange swim trunks_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933856851fb0e69d0800000000000000
+      internalID: -2779270788842945735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c56879aec72aae60800000000000000
+      internalID: 7974229858772870601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d293020d27ebb18c0800000000000000
+      internalID: -4027416041425454803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b79b1c412bb67190800000000000000
+      internalID: -7964973139272951881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fd3900eddbfbde0800000000000000
+      internalID: -1315123804978815094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 330
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ca0f1eb1ebcd270800000000000000
+      internalID: 8276699242164169770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 330
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dafb7c2e8726acf0800000000000000
+      internalID: -241462038432580907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678e1868832ee88b0800000000000000
+      internalID: -5147928591635191690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 332
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe244d007657c9620800000000000000
+      internalID: 2782227755064115951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24190f605378a05d0800000000000000
+      internalID: -3095513132044349118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 331
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468ecf24599703720800000000000000
+      internalID: 2823890648342259812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec5d6b74cb7ecd50800000000000000
+      internalID: 6759476174544264431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e226b0469957fb8d0800000000000000
+      internalID: -2828412739296468434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 267
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39029063da7516390800000000000000
+      internalID: -7826878275945684845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d496e6627d61df750800000000000000
+      internalID: 6340248963726076237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 268
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ecc28825c8d05d0800000000000000
+      internalID: -3094663082833818065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 268
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a39013e673d6d80800000000000000
+      internalID: -8255881595491632621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 268
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e69f19e87370a0b0800000000000000
+      internalID: -5719444563616098591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4e27e711c9cad80800000000000000
+      internalID: -8238038019417643821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a52268509ac55d50800000000000000
+      internalID: 6725504339854632361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127be86b361063820800000000000000
+      internalID: 2897504938035689249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55618866bf41869b0800000000000000
+      internalID: -5086792709125433771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_22
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181635c8f152d2360800000000000000
+      internalID: 7146409001135333761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_23
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6560d78be9969900800000000000000
+      internalID: 690908829722895724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_24
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf33482b2d4241250800000000000000
+      internalID: 5914392698001044476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1744dcf04259490800000000000000
+      internalID: -7740240734279405087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248d2dd7006c21100800000000000000
+      internalID: 77341849031989314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cfc467aa86eaca0800000000000000
+      internalID: -6003746171899806596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9319a1b318a30a320800000000000000
+      internalID: 2567116114317971769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6e481a3ce69e270800000000000000
+      internalID: 8280271176404887226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc5bffb5876f2c00800000000000000
+      internalID: 878034276509768884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2c52e8f95a7eee0800000000000000
+      internalID: -1231833868359318811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8884e4d043d4ecb0800000000000000
+      internalID: -4835507824485955442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_33
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b9685112f27e950800000000000000
+      internalID: 6478198408137317239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_34
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53fa5c58ca98d0b0800000000000000
+      internalID: -5703638742731132066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 11
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27b0fdc433d5c770800000000000000
+      internalID: 8630536484672288554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 9
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eedb9b9a188b5840800000000000000
+      internalID: 5213910641472691944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade5f11be22e52ee0800000000000000
+      internalID: -1286373428376412454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4882187480f309470800000000000000
+      internalID: 8399282609837910148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80f5d10130589630800000000000000
+      internalID: 3933982445922545803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 3
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078375614cc6ef730800000000000000
+      internalID: 4034781905614747760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_41
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eafa9bcf23244ce0800000000000000
+      internalID: -1421972894155867416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_42
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1020cdc6377419b00800000000000000
+      internalID: 833525967113421313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange swim trunks_43
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 85
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79809768cc32b0400800000000000000
+      internalID: 291365962231908503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Orange swim trunks_0: -2779270788842945735
+      Orange swim trunks_1: 7974229858772870601
+      Orange swim trunks_10: 2823890648342259812
+      Orange swim trunks_11: 6759476174544264431
+      Orange swim trunks_12: -2828412739296468434
+      Orange swim trunks_13: -7826878275945684845
+      Orange swim trunks_14: 6340248963726076237
+      Orange swim trunks_15: -3094663082833818065
+      Orange swim trunks_16: -8255881595491632621
+      Orange swim trunks_17: -5719444563616098591
+      Orange swim trunks_18: -8238038019417643821
+      Orange swim trunks_19: 6725504339854632361
+      Orange swim trunks_2: -4027416041425454803
+      Orange swim trunks_20: 2897504938035689249
+      Orange swim trunks_21: -5086792709125433771
+      Orange swim trunks_22: 7146409001135333761
+      Orange swim trunks_23: 690908829722895724
+      Orange swim trunks_24: 5914392698001044476
+      Orange swim trunks_25: -7740240734279405087
+      Orange swim trunks_26: 77341849031989314
+      Orange swim trunks_27: -6003746171899806596
+      Orange swim trunks_28: 2567116114317971769
+      Orange swim trunks_29: 8280271176404887226
+      Orange swim trunks_3: -7964973139272951881
+      Orange swim trunks_30: 878034276509768884
+      Orange swim trunks_31: -1231833868359318811
+      Orange swim trunks_32: -4835507824485955442
+      Orange swim trunks_33: 6478198408137317239
+      Orange swim trunks_34: -5703638742731132066
+      Orange swim trunks_35: 8630536484672288554
+      Orange swim trunks_36: 5213910641472691944
+      Orange swim trunks_37: -1286373428376412454
+      Orange swim trunks_38: 8399282609837910148
+      Orange swim trunks_39: 3933982445922545803
+      Orange swim trunks_4: -1315123804978815094
+      Orange swim trunks_40: 4034781905614747760
+      Orange swim trunks_41: -1421972894155867416
+      Orange swim trunks_42: 833525967113421313
+      Orange swim trunks_43: 291365962231908503
+      Orange swim trunks_5: 8276699242164169770
+      Orange swim trunks_6: -241462038432580907
+      Orange swim trunks_7: -5147928591635191690
+      Orange swim trunks_8: 2782227755064115951
+      Orange swim trunks_9: -3095513132044349118
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

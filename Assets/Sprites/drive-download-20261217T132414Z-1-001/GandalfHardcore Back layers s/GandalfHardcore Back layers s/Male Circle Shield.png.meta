@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: bf0c69d5f971af04897bfbd0d3084971
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1357985103516170342
+    second: Male Circle Shield_0
+  - first:
+      213: -7178897652966166577
+    second: Male Circle Shield_1
+  - first:
+      213: 1478227452383082547
+    second: Male Circle Shield_2
+  - first:
+      213: 5599895121838932734
+    second: Male Circle Shield_3
+  - first:
+      213: -5914007351848487243
+    second: Male Circle Shield_4
+  - first:
+      213: 5242616703290950147
+    second: Male Circle Shield_5
+  - first:
+      213: 8215554932422586768
+    second: Male Circle Shield_6
+  - first:
+      213: -6314854730463410747
+    second: Male Circle Shield_7
+  - first:
+      213: -5484961453254087201
+    second: Male Circle Shield_8
+  - first:
+      213: 5062963100192107982
+    second: Male Circle Shield_9
+  - first:
+      213: 3996131629427008884
+    second: Male Circle Shield_10
+  - first:
+      213: -1972127776239173090
+    second: Male Circle Shield_11
+  - first:
+      213: 3596355487653158954
+    second: Male Circle Shield_12
+  - first:
+      213: -8653387198167661351
+    second: Male Circle Shield_13
+  - first:
+      213: 1146342262042468033
+    second: Male Circle Shield_14
+  - first:
+      213: -3027982723566147076
+    second: Male Circle Shield_15
+  - first:
+      213: 7946853458295466102
+    second: Male Circle Shield_16
+  - first:
+      213: -592360570389740407
+    second: Male Circle Shield_17
+  - first:
+      213: 6988724482307250815
+    second: Male Circle Shield_18
+  - first:
+      213: 4922943210483396304
+    second: Male Circle Shield_19
+  - first:
+      213: 9102255403603256876
+    second: Male Circle Shield_20
+  - first:
+      213: -1121751427135946617
+    second: Male Circle Shield_21
+  - first:
+      213: 636074887126044212
+    second: Male Circle Shield_22
+  - first:
+      213: 6992334987890254179
+    second: Male Circle Shield_23
+  - first:
+      213: 3635769877854116126
+    second: Male Circle Shield_24
+  - first:
+      213: -4537786456023212334
+    second: Male Circle Shield_25
+  - first:
+      213: 8768554578391775359
+    second: Male Circle Shield_26
+  - first:
+      213: 4403996774112728119
+    second: Male Circle Shield_27
+  - first:
+      213: 6673131916965147762
+    second: Male Circle Shield_28
+  - first:
+      213: 3283120052947136954
+    second: Male Circle Shield_29
+  - first:
+      213: 5660233981686873877
+    second: Male Circle Shield_30
+  - first:
+      213: -5241938735768113749
+    second: Male Circle Shield_31
+  - first:
+      213: -7729112724135412748
+    second: Male Circle Shield_32
+  - first:
+      213: -7242935248018122545
+    second: Male Circle Shield_33
+  - first:
+      213: 5495672807700716326
+    second: Male Circle Shield_34
+  - first:
+      213: 4951405449315394808
+    second: Male Circle Shield_35
+  - first:
+      213: 2268086797755414149
+    second: Male Circle Shield_36
+  - first:
+      213: 6714596357352582616
+    second: Male Circle Shield_37
+  - first:
+      213: -366248978196843908
+    second: Male Circle Shield_38
+  - first:
+      213: 1110753062965782338
+    second: Male Circle Shield_39
+  - first:
+      213: 4417150531441760883
+    second: Male Circle Shield_40
+  - first:
+      213: -520119042496026241
+    second: Male Circle Shield_41
+  - first:
+      213: 6730987387710177125
+    second: Male Circle Shield_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Circle Shield_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 392
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6687a59b14888d210800000000000000
+      internalID: 1357985103516170342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 393
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfe01cbe9e6f5c90800000000000000
+      internalID: -7178897652966166577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 394
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33836843908b38410800000000000000
+      internalID: 1478227452383082547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 393
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef207ac91f2d6bd40800000000000000
+      internalID: 5599895121838932734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 393
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6b502b5a93deda0800000000000000
+      internalID: -5914007351848487243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_5
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 329
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302cf257d1481c840800000000000000
+      internalID: 5242616703290950147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 329
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091b1c3eea3830270800000000000000
+      internalID: 8215554932422586768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_7
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 330
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5888684112d58a0800000000000000
+      internalID: -6314854730463410747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_8
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 330
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd641c6e9081e3b0800000000000000
+      internalID: -5484961453254087201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_9
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 328
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd6cd96d12434640800000000000000
+      internalID: 5062963100192107982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_10
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 328
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47523b76b8c157730800000000000000
+      internalID: 3996131629427008884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_11
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 329
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12459d7c3891a4e0800000000000000
+      internalID: -1972127776239173090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_12
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 329
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20e79ff242d8e130800000000000000
+      internalID: 3596355487653158954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_13
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 265
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4cd4dd03ef8e780800000000000000
+      internalID: -8653387198167661351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_14
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 265
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce1f08b630a8ef00800000000000000
+      internalID: 1146342262042468033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_15
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 265
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9e1df71c17af5d0800000000000000
+      internalID: -3027982723566147076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_16
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 266
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67829c7bd15e84e60800000000000000
+      internalID: 7946853458295466102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_17
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 268
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984c8fe133387c7f0800000000000000
+      internalID: -592360570389740407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_18
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 266
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7adff883efecf060800000000000000
+      internalID: 6988724482307250815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_19
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 266
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dea84e54cec15440800000000000000
+      internalID: 4922943210483396304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_20
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 266
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26e6a25015b15e70800000000000000
+      internalID: 9102255403603256876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_21
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 205
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7804643350dbe60f0800000000000000
+      internalID: -1121751427135946617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 205
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ec1b16dbac3d800800000000000000
+      internalID: 636074887126044212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_23
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 205
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361ebbfdf93c90160800000000000000
+      internalID: 6992334987890254179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_24
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 205
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e195f86d079d47230800000000000000
+      internalID: 3635769877854116126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 164
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de582ea24b8601c0800000000000000
+      internalID: -4537786456023212334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_26
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 164
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78baa66ee920b970800000000000000
+      internalID: 8768554578391775359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_27
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 164
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73494f09bb32e1d30800000000000000
+      internalID: 4403996774112728119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 164
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274770a6f1abb9c50800000000000000
+      internalID: 6673131916965147762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_29
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 72
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab130ee1b4cff8d20800000000000000
+      internalID: 3283120052947136954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_30
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 75
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f7a0031d03d8e40800000000000000
+      internalID: 5660233981686873877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_31
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 76
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad6e282e74e047b0800000000000000
+      internalID: -5241938735768113749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_32
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 77
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbf4f09decacb490800000000000000
+      internalID: -7729112724135412748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_33
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 74
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc859b244cceb7b90800000000000000
+      internalID: -7242935248018122545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_34
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 73
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b56c02d4d844c40800000000000000
+      internalID: 5495672807700716326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_35
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 8
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4a061c50de6b440800000000000000
+      internalID: 4951405449315394808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_36
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 6
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586f6fbfcecd97f10800000000000000
+      internalID: 2268086797755414149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_37
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dde122cfc90f2d50800000000000000
+      internalID: 6714596357352582616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_38
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c723a3bae72daeaf0800000000000000
+      internalID: -366248978196843908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_39
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 0
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247a04796003a6f00800000000000000
+      internalID: 1110753062965782338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_40
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a930a510fdc4d30800000000000000
+      internalID: 4417150531441760883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_41
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79ab1f8c7a28c8f0800000000000000
+      internalID: -520119042496026241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Circle Shield_42
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f7918ed55496d50800000000000000
+      internalID: 6730987387710177125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Circle Shield_0: 1357985103516170342
+      Male Circle Shield_1: -7178897652966166577
+      Male Circle Shield_10: 3996131629427008884
+      Male Circle Shield_11: -1972127776239173090
+      Male Circle Shield_12: 3596355487653158954
+      Male Circle Shield_13: -8653387198167661351
+      Male Circle Shield_14: 1146342262042468033
+      Male Circle Shield_15: -3027982723566147076
+      Male Circle Shield_16: 7946853458295466102
+      Male Circle Shield_17: -592360570389740407
+      Male Circle Shield_18: 6988724482307250815
+      Male Circle Shield_19: 4922943210483396304
+      Male Circle Shield_2: 1478227452383082547
+      Male Circle Shield_20: 9102255403603256876
+      Male Circle Shield_21: -1121751427135946617
+      Male Circle Shield_22: 636074887126044212
+      Male Circle Shield_23: 6992334987890254179
+      Male Circle Shield_24: 3635769877854116126
+      Male Circle Shield_25: -4537786456023212334
+      Male Circle Shield_26: 8768554578391775359
+      Male Circle Shield_27: 4403996774112728119
+      Male Circle Shield_28: 6673131916965147762
+      Male Circle Shield_29: 3283120052947136954
+      Male Circle Shield_3: 5599895121838932734
+      Male Circle Shield_30: 5660233981686873877
+      Male Circle Shield_31: -5241938735768113749
+      Male Circle Shield_32: -7729112724135412748
+      Male Circle Shield_33: -7242935248018122545
+      Male Circle Shield_34: 5495672807700716326
+      Male Circle Shield_35: 4951405449315394808
+      Male Circle Shield_36: 2268086797755414149
+      Male Circle Shield_37: 6714596357352582616
+      Male Circle Shield_38: -366248978196843908
+      Male Circle Shield_39: 1110753062965782338
+      Male Circle Shield_4: -5914007351848487243
+      Male Circle Shield_40: 4417150531441760883
+      Male Circle Shield_41: -520119042496026241
+      Male Circle Shield_42: 6730987387710177125
+      Male Circle Shield_5: 5242616703290950147
+      Male Circle Shield_6: 8215554932422586768
+      Male Circle Shield_7: -6314854730463410747
+      Male Circle Shield_8: -5484961453254087201
+      Male Circle Shield_9: 5062963100192107982
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

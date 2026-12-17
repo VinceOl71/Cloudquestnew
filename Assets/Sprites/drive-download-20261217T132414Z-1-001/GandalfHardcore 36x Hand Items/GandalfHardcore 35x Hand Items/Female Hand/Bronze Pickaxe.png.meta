@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: f56222e95b8f1624e833e4d9f4c00dec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3103001835210985151
+    second: Bronze Pickaxe_0
+  - first:
+      213: 7821805051894162404
+    second: Bronze Pickaxe_1
+  - first:
+      213: -8772041744965899358
+    second: Bronze Pickaxe_2
+  - first:
+      213: 4519384616810060199
+    second: Bronze Pickaxe_3
+  - first:
+      213: 8454238719346745272
+    second: Bronze Pickaxe_4
+  - first:
+      213: -8504441229106365307
+    second: Bronze Pickaxe_5
+  - first:
+      213: 6475762700395856508
+    second: Bronze Pickaxe_6
+  - first:
+      213: 2657070103109276705
+    second: Bronze Pickaxe_7
+  - first:
+      213: -5588639155905648734
+    second: Bronze Pickaxe_8
+  - first:
+      213: -5357734702457786788
+    second: Bronze Pickaxe_9
+  - first:
+      213: -7384941682421826225
+    second: Bronze Pickaxe_10
+  - first:
+      213: -188389621376257655
+    second: Bronze Pickaxe_11
+  - first:
+      213: -6048786827128106854
+    second: Bronze Pickaxe_12
+  - first:
+      213: 1640935651581408391
+    second: Bronze Pickaxe_13
+  - first:
+      213: 6496275060239802922
+    second: Bronze Pickaxe_14
+  - first:
+      213: -5180424708835090485
+    second: Bronze Pickaxe_15
+  - first:
+      213: -4986126650367877380
+    second: Bronze Pickaxe_16
+  - first:
+      213: 5577224590002276607
+    second: Bronze Pickaxe_17
+  - first:
+      213: 1878658321125675391
+    second: Bronze Pickaxe_18
+  - first:
+      213: -8167033349791968009
+    second: Bronze Pickaxe_19
+  - first:
+      213: -8010938729912298310
+    second: Bronze Pickaxe_20
+  - first:
+      213: 2618287029902973455
+    second: Bronze Pickaxe_21
+  - first:
+      213: 6532061992986123142
+    second: Bronze Pickaxe_22
+  - first:
+      213: 6496876706625350717
+    second: Bronze Pickaxe_23
+  - first:
+      213: 6333810489977447052
+    second: Bronze Pickaxe_24
+  - first:
+      213: -1564205084487518634
+    second: Bronze Pickaxe_25
+  - first:
+      213: -8603749592003895330
+    second: Bronze Pickaxe_26
+  - first:
+      213: -6150065006949326568
+    second: Bronze Pickaxe_27
+  - first:
+      213: 9081469772331144090
+    second: Bronze Pickaxe_28
+  - first:
+      213: -5661779248001429397
+    second: Bronze Pickaxe_29
+  - first:
+      213: 6574128652063617110
+    second: Bronze Pickaxe_30
+  - first:
+      213: -7577518079781480114
+    second: Bronze Pickaxe_31
+  - first:
+      213: 370305913039712023
+    second: Bronze Pickaxe_32
+  - first:
+      213: -8896215417150214016
+    second: Bronze Pickaxe_33
+  - first:
+      213: -5609701614472877118
+    second: Bronze Pickaxe_34
+  - first:
+      213: 7380739158204972386
+    second: Bronze Pickaxe_35
+  - first:
+      213: 1586013242989266169
+    second: Bronze Pickaxe_36
+  - first:
+      213: -8284496609871204783
+    second: Bronze Pickaxe_37
+  - first:
+      213: -1061439572233635367
+    second: Bronze Pickaxe_38
+  - first:
+      213: -3827884618532775850
+    second: Bronze Pickaxe_39
+  - first:
+      213: -8296542416449242882
+    second: Bronze Pickaxe_40
+  - first:
+      213: -8211819771618605696
+    second: Bronze Pickaxe_41
+  - first:
+      213: 3832162314110341050
+    second: Bronze Pickaxe_42
+  - first:
+      213: -2595859371268658893
+    second: Bronze Pickaxe_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bronze Pickaxe_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 383
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbec22d8ab3101b20800000000000000
+      internalID: 3103001835210985151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3e184c042ac8c60800000000000000
+      internalID: 7821805051894162404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 385
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abe86c5282734680800000000000000
+      internalID: -8772041744965899358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a914504d5418be30800000000000000
+      internalID: 4519384616810060199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf1401a25d735570800000000000000
+      internalID: 8454238719346745272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_5
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 332
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cbde5b2c72af980800000000000000
+      internalID: -8504441229106365307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 330
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72c1deadd78ed950800000000000000
+      internalID: 6475762700395856508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_7
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 330
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12493275e2fcfd420800000000000000
+      internalID: 2657070103109276705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_8
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 331
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7a76e2c4a2172b0800000000000000
+      internalID: -5588639155905648734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_9
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 332
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e6833bca085a5b0800000000000000
+      internalID: -5357734702457786788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_10
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 332
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d754cbaaa638990800000000000000
+      internalID: -7384941682421826225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_11
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 335
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9817f7233a4b26df0800000000000000
+      internalID: -188389621376257655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_12
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 334
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9097f6bd646e0ca0800000000000000
+      internalID: -6048786827128106854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_13
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 271
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784b8c3f746c5c610800000000000000
+      internalID: 1640935651581408391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_14
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 267
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22a2d0afb7672a50800000000000000
+      internalID: 6496275060239802922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_15
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 266
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf5a34ac2f6b18b0800000000000000
+      internalID: -5180424708835090485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 267
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfed6b7aa38bdcab0800000000000000
+      internalID: -4986126650367877380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 270
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8c8a71738466d40800000000000000
+      internalID: 5577224590002276607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_18
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 269
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71170d1ac5521a10800000000000000
+      internalID: 1878658321125675391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_19
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 271
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f491ec607ed8ae80800000000000000
+      internalID: -8167033349791968009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_20
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 270
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4982e3bad63d090800000000000000
+      internalID: -8010938729912298310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_21
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 198
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a11617e26065420800000000000000
+      internalID: 2618287029902973455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 198
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b94c636cb86aa50800000000000000
+      internalID: 6532061992986123142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 198
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ce9e751fa892a50800000000000000
+      internalID: 6496876706625350717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 198
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82afb9251736e750800000000000000
+      internalID: 6333810489977447052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_25
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 171
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656f24f53c3da4ae0800000000000000
+      internalID: -1564205084487518634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_26
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 171
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf1238a457599880800000000000000
+      internalID: -8603749592003895330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_27
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 171
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811a93be57496aaa0800000000000000
+      internalID: -6150065006949326568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_28
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 171
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93de3a64acd70e70800000000000000
+      internalID: 9081469772331144090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_29
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 105
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60523675c15d61b0800000000000000
+      internalID: -5661779248001429397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 104
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65038f58d2ffb3b50800000000000000
+      internalID: 6574128652063617110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 102
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49568f247f37d690800000000000000
+      internalID: -7577518079781480114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 76
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f65f41447932500800000000000000
+      internalID: 370305913039712023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0807867563b4a8480800000000000000
+      internalID: -8896215417150214016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 63
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cba8656a165622b0800000000000000
+      internalID: -5609701614472877118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 68
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d7f98d827ad6660800000000000000
+      internalID: 7380739158204972386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_36
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 0
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4c07534a6a20610800000000000000
+      internalID: 1586013242989266169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_37
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 6
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ee2b9f93e870d80800000000000000
+      internalID: -8284496609871204783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_38
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9b87235520541f0800000000000000
+      internalID: -1061439572233635367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_39
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6581c2f683f90eac0800000000000000
+      internalID: -3827884618532775850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_40
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8f49311a2ccdc80800000000000000
+      internalID: -8296542416449242882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085c4210d61c90e80800000000000000
+      internalID: -8211819771618605696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_42
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf8f2e22539e2530800000000000000
+      internalID: 3832162314110341050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bronze Pickaxe_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339a9a0c7a7a9fbd0800000000000000
+      internalID: -2595859371268658893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bronze Pickaxe_0: 3103001835210985151
+      Bronze Pickaxe_1: 7821805051894162404
+      Bronze Pickaxe_10: -7384941682421826225
+      Bronze Pickaxe_11: -188389621376257655
+      Bronze Pickaxe_12: -6048786827128106854
+      Bronze Pickaxe_13: 1640935651581408391
+      Bronze Pickaxe_14: 6496275060239802922
+      Bronze Pickaxe_15: -5180424708835090485
+      Bronze Pickaxe_16: -4986126650367877380
+      Bronze Pickaxe_17: 5577224590002276607
+      Bronze Pickaxe_18: 1878658321125675391
+      Bronze Pickaxe_19: -8167033349791968009
+      Bronze Pickaxe_2: -8772041744965899358
+      Bronze Pickaxe_20: -8010938729912298310
+      Bronze Pickaxe_21: 2618287029902973455
+      Bronze Pickaxe_22: 6532061992986123142
+      Bronze Pickaxe_23: 6496876706625350717
+      Bronze Pickaxe_24: 6333810489977447052
+      Bronze Pickaxe_25: -1564205084487518634
+      Bronze Pickaxe_26: -8603749592003895330
+      Bronze Pickaxe_27: -6150065006949326568
+      Bronze Pickaxe_28: 9081469772331144090
+      Bronze Pickaxe_29: -5661779248001429397
+      Bronze Pickaxe_3: 4519384616810060199
+      Bronze Pickaxe_30: 6574128652063617110
+      Bronze Pickaxe_31: -7577518079781480114
+      Bronze Pickaxe_32: 370305913039712023
+      Bronze Pickaxe_33: -8896215417150214016
+      Bronze Pickaxe_34: -5609701614472877118
+      Bronze Pickaxe_35: 7380739158204972386
+      Bronze Pickaxe_36: 1586013242989266169
+      Bronze Pickaxe_37: -8284496609871204783
+      Bronze Pickaxe_38: -1061439572233635367
+      Bronze Pickaxe_39: -3827884618532775850
+      Bronze Pickaxe_4: 8454238719346745272
+      Bronze Pickaxe_40: -8296542416449242882
+      Bronze Pickaxe_41: -8211819771618605696
+      Bronze Pickaxe_42: 3832162314110341050
+      Bronze Pickaxe_43: -2595859371268658893
+      Bronze Pickaxe_5: -8504441229106365307
+      Bronze Pickaxe_6: 6475762700395856508
+      Bronze Pickaxe_7: 2657070103109276705
+      Bronze Pickaxe_8: -5588639155905648734
+      Bronze Pickaxe_9: -5357734702457786788
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

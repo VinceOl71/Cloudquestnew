@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: cfeede11a37c368429b3a9f6c68ffb74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8433941162164063130
+    second: Female Hat4_0
+  - first:
+      213: 7882178852372347651
+    second: Female Hat4_1
+  - first:
+      213: -869658464731837529
+    second: Female Hat4_2
+  - first:
+      213: -3706740872488776336
+    second: Female Hat4_3
+  - first:
+      213: 3221124717486239840
+    second: Female Hat4_4
+  - first:
+      213: -8354085745277328791
+    second: Female Hat4_5
+  - first:
+      213: 2439708253415970871
+    second: Female Hat4_6
+  - first:
+      213: 8485055398696912742
+    second: Female Hat4_7
+  - first:
+      213: -7068269413769431966
+    second: Female Hat4_8
+  - first:
+      213: 1352593935871671893
+    second: Female Hat4_9
+  - first:
+      213: 4023851928809409275
+    second: Female Hat4_10
+  - first:
+      213: 6342465689574813469
+    second: Female Hat4_11
+  - first:
+      213: -7569099173703258639
+    second: Female Hat4_12
+  - first:
+      213: 3798564773459330255
+    second: Female Hat4_13
+  - first:
+      213: -1019181942178186265
+    second: Female Hat4_14
+  - first:
+      213: -4424122654467375732
+    second: Female Hat4_15
+  - first:
+      213: -2805827894168733184
+    second: Female Hat4_16
+  - first:
+      213: 815174362453912626
+    second: Female Hat4_17
+  - first:
+      213: -8534047057392528351
+    second: Female Hat4_18
+  - first:
+      213: 2151773401062538861
+    second: Female Hat4_19
+  - first:
+      213: 1518382543877703157
+    second: Female Hat4_20
+  - first:
+      213: 1322942165974259815
+    second: Female Hat4_21
+  - first:
+      213: 5897513102684994790
+    second: Female Hat4_22
+  - first:
+      213: -2911648012482062708
+    second: Female Hat4_23
+  - first:
+      213: 1365680612876260721
+    second: Female Hat4_24
+  - first:
+      213: -6268334216973379296
+    second: Female Hat4_25
+  - first:
+      213: 420754995547517607
+    second: Female Hat4_26
+  - first:
+      213: 2603824826587669626
+    second: Female Hat4_27
+  - first:
+      213: -6632443562361397864
+    second: Female Hat4_28
+  - first:
+      213: -1172539542460036691
+    second: Female Hat4_29
+  - first:
+      213: -6829145409959631748
+    second: Female Hat4_30
+  - first:
+      213: 8948178205877925543
+    second: Female Hat4_31
+  - first:
+      213: 6894911612852753712
+    second: Female Hat4_32
+  - first:
+      213: 5506524520333927571
+    second: Female Hat4_33
+  - first:
+      213: 2131643577135591029
+    second: Female Hat4_34
+  - first:
+      213: -7400113106661970080
+    second: Female Hat4_35
+  - first:
+      213: -1961921466023776024
+    second: Female Hat4_36
+  - first:
+      213: 5677019199906216888
+    second: Female Hat4_37
+  - first:
+      213: 6987191383391748354
+    second: Female Hat4_38
+  - first:
+      213: -6935253464999004795
+    second: Female Hat4_39
+  - first:
+      213: -608269049992539712
+    second: Female Hat4_40
+  - first:
+      213: 1119422437340035695
+    second: Female Hat4_41
+  - first:
+      213: 3539929520930965014
+    second: Female Hat4_42
+  - first:
+      213: 2280262088269260959
+    second: Female Hat4_43
+  - first:
+      213: -8786902052552139815
+    second: Female Hat4_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Hat4_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 417
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b85535dc06b0570800000000000000
+      internalID: 8433941162164063130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 417
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bffb797ef136d60800000000000000
+      internalID: 7882178852372347651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 418
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab4fb5eb3a5ee3f0800000000000000
+      internalID: -869658464731837529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 418
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d82ecc0d20f8cc0800000000000000
+      internalID: -3706740872488776336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 418
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0607ff24ddbb3bc20800000000000000
+      internalID: 3221124717486239840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 353
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9622799c643501c80800000000000000
+      internalID: -8354085745277328791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 353
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7389278fab59bd120800000000000000
+      internalID: 2439708253415970871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 354
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66707daede8f0c570800000000000000
+      internalID: 8485055398696912742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 354
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264b38fda6678ed90800000000000000
+      internalID: -7068269413769431966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 353
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e7af0b40165c210800000000000000
+      internalID: 1352593935871671893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 353
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa847d820897d730800000000000000
+      internalID: 4023851928809409275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 354
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fa53bd0f6f40850800000000000000
+      internalID: 6342465689574813469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 354
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fde6b1876825f690800000000000000
+      internalID: -7569099173703258639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 290
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc40b5a298637b430800000000000000
+      internalID: 3798564773459330255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 289
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebf9f66c632bd1f0800000000000000
+      internalID: -1019181942178186265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 290
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8db6b1c2eb5a92c0800000000000000
+      internalID: -4424122654467375732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 290
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ab03b6562bf09d0800000000000000
+      internalID: -2805827894168733184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 290
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c221083c4105b00800000000000000
+      internalID: 815174362453912626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 289
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12496a7aa69f09980800000000000000
+      internalID: -8534047057392528351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 290
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e7777f182acdd10800000000000000
+      internalID: 2151773401062538861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 290
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f50cf001e0621510800000000000000
+      internalID: 1518382543877703157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_21
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 229
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768184504e80c5210800000000000000
+      internalID: 1322942165974259815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_22
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 229
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec30c7abec28d150800000000000000
+      internalID: 5897513102684994790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 229
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86d8092f8fb797d0800000000000000
+      internalID: -2911648012482062708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_24
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 229
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175902f184fd3f210800000000000000
+      internalID: 1365680612876260721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 162
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02910ef9d376209a0800000000000000
+      internalID: -6268334216973379296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 162
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2b41f6072d6d500800000000000000
+      internalID: 420754995547517607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 162
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74e91652e4a22420800000000000000
+      internalID: 2603824826587669626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 162
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d5f9068b3d4f3a0800000000000000
+      internalID: -6632443562361397864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 97
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9029e9f7d4abfe0800000000000000
+      internalID: -1172539542460036691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_30
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 97
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74edd79e600a31a0800000000000000
+      internalID: -6829145409959631748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 98
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6fe343ba05e2c70800000000000000
+      internalID: 8948178205877925543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 98
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035ddc1c495afaf50800000000000000
+      internalID: 6894911612852753712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 96
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3946b7d50ea1b6c40800000000000000
+      internalID: 5506524520333927571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 97
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ee8ea1a8e159d10800000000000000
+      internalID: 2131643577135591029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 33
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f63b346548d4990800000000000000
+      internalID: -7400113106661970080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 31
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0707442dad5c4e0800000000000000
+      internalID: -1961921466023776024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 25
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb7b7952e2d8ce40800000000000000
+      internalID: 5677019199906216888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_38
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 23
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2014cb02b8d77f060800000000000000
+      internalID: 6987191383391748354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 24
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585ff67d7b701cf90800000000000000
+      internalID: -6935253464999004795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_40
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 23
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c19453958efe87f0800000000000000
+      internalID: -608269049992539712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 23
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a314b96ccf88f00800000000000000
+      internalID: 1119422437340035695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_42
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 0
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6164209d42b502130800000000000000
+      internalID: 3539929520930965014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_43
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 0
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f986416b94e15af10800000000000000
+      internalID: 2280262088269260959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hat4_44
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 0
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db9a716327ae0680800000000000000
+      internalID: -8786902052552139815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Hat4_0: 8433941162164063130
+      Female Hat4_1: 7882178852372347651
+      Female Hat4_10: 4023851928809409275
+      Female Hat4_11: 6342465689574813469
+      Female Hat4_12: -7569099173703258639
+      Female Hat4_13: 3798564773459330255
+      Female Hat4_14: -1019181942178186265
+      Female Hat4_15: -4424122654467375732
+      Female Hat4_16: -2805827894168733184
+      Female Hat4_17: 815174362453912626
+      Female Hat4_18: -8534047057392528351
+      Female Hat4_19: 2151773401062538861
+      Female Hat4_2: -869658464731837529
+      Female Hat4_20: 1518382543877703157
+      Female Hat4_21: 1322942165974259815
+      Female Hat4_22: 5897513102684994790
+      Female Hat4_23: -2911648012482062708
+      Female Hat4_24: 1365680612876260721
+      Female Hat4_25: -6268334216973379296
+      Female Hat4_26: 420754995547517607
+      Female Hat4_27: 2603824826587669626
+      Female Hat4_28: -6632443562361397864
+      Female Hat4_29: -1172539542460036691
+      Female Hat4_3: -3706740872488776336
+      Female Hat4_30: -6829145409959631748
+      Female Hat4_31: 8948178205877925543
+      Female Hat4_32: 6894911612852753712
+      Female Hat4_33: 5506524520333927571
+      Female Hat4_34: 2131643577135591029
+      Female Hat4_35: -7400113106661970080
+      Female Hat4_36: -1961921466023776024
+      Female Hat4_37: 5677019199906216888
+      Female Hat4_38: 6987191383391748354
+      Female Hat4_39: -6935253464999004795
+      Female Hat4_4: 3221124717486239840
+      Female Hat4_40: -608269049992539712
+      Female Hat4_41: 1119422437340035695
+      Female Hat4_42: 3539929520930965014
+      Female Hat4_43: 2280262088269260959
+      Female Hat4_44: -8786902052552139815
+      Female Hat4_5: -8354085745277328791
+      Female Hat4_6: 2439708253415970871
+      Female Hat4_7: 8485055398696912742
+      Female Hat4_8: -7068269413769431966
+      Female Hat4_9: 1352593935871671893
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 1c8682c22a80f86458f9cde786f06f2c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 921403005704229144
+    second: Queen hair_0
+  - first:
+      213: -5443361522341828615
+    second: Queen hair_1
+  - first:
+      213: 686953130781580157
+    second: Queen hair_2
+  - first:
+      213: 1113922385716399365
+    second: Queen hair_3
+  - first:
+      213: -9015776879448269812
+    second: Queen hair_4
+  - first:
+      213: 4997174211777025106
+    second: Queen hair_5
+  - first:
+      213: -2214921949382373319
+    second: Queen hair_6
+  - first:
+      213: 6946767199760520490
+    second: Queen hair_7
+  - first:
+      213: 7464433681993451521
+    second: Queen hair_8
+  - first:
+      213: 7363158196396025701
+    second: Queen hair_9
+  - first:
+      213: 6770871967760476218
+    second: Queen hair_10
+  - first:
+      213: -2182703016537509754
+    second: Queen hair_11
+  - first:
+      213: -1496789970637815070
+    second: Queen hair_12
+  - first:
+      213: -1995152644999533587
+    second: Queen hair_13
+  - first:
+      213: 4847057724538671553
+    second: Queen hair_14
+  - first:
+      213: -8768813253822851018
+    second: Queen hair_15
+  - first:
+      213: 7138341060180086818
+    second: Queen hair_16
+  - first:
+      213: 2918410221745418188
+    second: Queen hair_17
+  - first:
+      213: -7765084882873290376
+    second: Queen hair_18
+  - first:
+      213: -1388607217840459820
+    second: Queen hair_19
+  - first:
+      213: -2929739477703862839
+    second: Queen hair_20
+  - first:
+      213: -7874000535226166985
+    second: Queen hair_21
+  - first:
+      213: 3588830062306045000
+    second: Queen hair_22
+  - first:
+      213: 99674799366814309
+    second: Queen hair_23
+  - first:
+      213: 321649861896625258
+    second: Queen hair_24
+  - first:
+      213: 8585684538666996023
+    second: Queen hair_25
+  - first:
+      213: -6733248207413677027
+    second: Queen hair_26
+  - first:
+      213: -7251108138028302174
+    second: Queen hair_27
+  - first:
+      213: -6226584197476031001
+    second: Queen hair_28
+  - first:
+      213: 8978931226185527851
+    second: Queen hair_29
+  - first:
+      213: -3412303759098233166
+    second: Queen hair_30
+  - first:
+      213: -7894399441000347261
+    second: Queen hair_31
+  - first:
+      213: 9165917640452752843
+    second: Queen hair_32
+  - first:
+      213: -8230964880870154537
+    second: Queen hair_33
+  - first:
+      213: 32509206882050992
+    second: Queen hair_34
+  - first:
+      213: -8335102235187338701
+    second: Queen hair_35
+  - first:
+      213: -422004575219760245
+    second: Queen hair_36
+  - first:
+      213: 2822128739860620599
+    second: Queen hair_37
+  - first:
+      213: 5417376675133401666
+    second: Queen hair_38
+  - first:
+      213: -8979144566416392748
+    second: Queen hair_39
+  - first:
+      213: 6659573193029168248
+    second: Queen hair_40
+  - first:
+      213: -6345206725840647533
+    second: Queen hair_41
+  - first:
+      213: -2547396572044281961
+    second: Queen hair_42
+  - first:
+      213: 1660650625513651242
+    second: Queen hair_43
+  - first:
+      213: -2082177454963866296
+    second: Queen hair_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Queen hair_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 413
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8115af1e62b79cc00800000000000000
+      internalID: 921403005704229144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 413
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f729cc198b4574b0800000000000000
+      internalID: -5443361522341828615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 413
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b14999b3c888900800000000000000
+      internalID: 686953130781580157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 414
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d4bfb0282757f00800000000000000
+      internalID: 1113922385716399365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 414
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c5e4e12b681e280800000000000000
+      internalID: -9015776879448269812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 349
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25456bd2877895540800000000000000
+      internalID: 4997174211777025106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 349
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93019d1e8340341e0800000000000000
+      internalID: -2214921949382373319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 350
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a259f0f66ffd76060800000000000000
+      internalID: 6946767199760520490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 350
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1084ea0b2eef69760800000000000000
+      internalID: 7464433681993451521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 349
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567e0313e513f2660800000000000000
+      internalID: 7363158196396025701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 349
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38630a5e28f6fd50800000000000000
+      internalID: 6770871967760476218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 350
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680bb11cb2b75b1e0800000000000000
+      internalID: -2182703016537509754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 350
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e204c8b3755a3be0800000000000000
+      internalID: -1496789970637815070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 286
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb2f1a7d3bcf44e0800000000000000
+      internalID: -1995152644999533587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 285
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1d0f4d155344340800000000000000
+      internalID: 4847057724538671553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 286
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638d6280ecaee4680800000000000000
+      internalID: -8768813253822851018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 286
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2209e99af5b701360800000000000000
+      internalID: 7138341060180086818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 286
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf210062a6408820800000000000000
+      internalID: 2918410221745418188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 285
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871f491b070ec3490800000000000000
+      internalID: -7765084882873290376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 286
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df6310b71daabce0800000000000000
+      internalID: -1388607217840459820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 286
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5d50ba7797757d0800000000000000
+      internalID: -2929739477703862839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 225
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731db904b3ee9b290800000000000000
+      internalID: -7874000535226166985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 225
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84caefe5de51ec130800000000000000
+      internalID: 3588830062306045000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 225
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a3151b3bd126100800000000000000
+      internalID: 99674799366814309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 225
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cd66068dab67400800000000000000
+      internalID: 321649861896625258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 158
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7315fc8599a762770800000000000000
+      internalID: 8585684538666996023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 158
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14729cfd62be82a0800000000000000
+      internalID: -6733248207413677027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 158
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a001e40193ee5b90800000000000000
+      internalID: -7251108138028302174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 158
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5616989aab699a0800000000000000
+      internalID: -6226584197476031001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 93
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b227377b0629b9c70800000000000000
+      internalID: 8978931226185527851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 93
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be383d6fcf05a0d0800000000000000
+      internalID: -3412303759098233166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 94
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389c124e885717290800000000000000
+      internalID: -7894399441000347261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 94
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc54ca7e781e33f70800000000000000
+      internalID: 9165917640452752843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 92
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ded405ec0db5cd80800000000000000
+      internalID: -8230964880870154537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 93
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3622093fe737000800000000000000
+      internalID: 32509206882050992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 29
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3322819ada4c35c80800000000000000
+      internalID: -8335102235187338701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 27
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83cf60231db42af0800000000000000
+      internalID: -422004575219760245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 21
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73520d9f2273a2720800000000000000
+      internalID: 2822128739860620599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 20
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a20df22636e2b40800000000000000
+      internalID: 5417376675133401666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 21
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd3fd3279ba36380800000000000000
+      internalID: -8979144566416392748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 20
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ca73ef88e8b6c50800000000000000
+      internalID: 6659573193029168248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_41
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 20
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a49d7e91c41f7a0800000000000000
+      internalID: -6345206725840647533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797b04d7054d5acd0800000000000000
+      internalID: -2547396572044281961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c75c502f0db0710800000000000000
+      internalID: 1660650625513651242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen hair_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8454d85f2ae9a13e0800000000000000
+      internalID: -2082177454963866296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Queen hair_0: 921403005704229144
+      Queen hair_1: -5443361522341828615
+      Queen hair_10: 6770871967760476218
+      Queen hair_11: -2182703016537509754
+      Queen hair_12: -1496789970637815070
+      Queen hair_13: -1995152644999533587
+      Queen hair_14: 4847057724538671553
+      Queen hair_15: -8768813253822851018
+      Queen hair_16: 7138341060180086818
+      Queen hair_17: 2918410221745418188
+      Queen hair_18: -7765084882873290376
+      Queen hair_19: -1388607217840459820
+      Queen hair_2: 686953130781580157
+      Queen hair_20: -2929739477703862839
+      Queen hair_21: -7874000535226166985
+      Queen hair_22: 3588830062306045000
+      Queen hair_23: 99674799366814309
+      Queen hair_24: 321649861896625258
+      Queen hair_25: 8585684538666996023
+      Queen hair_26: -6733248207413677027
+      Queen hair_27: -7251108138028302174
+      Queen hair_28: -6226584197476031001
+      Queen hair_29: 8978931226185527851
+      Queen hair_3: 1113922385716399365
+      Queen hair_30: -3412303759098233166
+      Queen hair_31: -7894399441000347261
+      Queen hair_32: 9165917640452752843
+      Queen hair_33: -8230964880870154537
+      Queen hair_34: 32509206882050992
+      Queen hair_35: -8335102235187338701
+      Queen hair_36: -422004575219760245
+      Queen hair_37: 2822128739860620599
+      Queen hair_38: 5417376675133401666
+      Queen hair_39: -8979144566416392748
+      Queen hair_4: -9015776879448269812
+      Queen hair_40: 6659573193029168248
+      Queen hair_41: -6345206725840647533
+      Queen hair_42: -2547396572044281961
+      Queen hair_43: 1660650625513651242
+      Queen hair_44: -2082177454963866296
+      Queen hair_5: 4997174211777025106
+      Queen hair_6: -2214921949382373319
+      Queen hair_7: 6946767199760520490
+      Queen hair_8: 7464433681993451521
+      Queen hair_9: 7363158196396025701
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

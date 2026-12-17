@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 35f24ff8dda60f749b651ffd7c6a052d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3361291436617588105
+    second: Iron Axe_0
+  - first:
+      213: 7733755407495939047
+    second: Iron Axe_1
+  - first:
+      213: 8560281986869768311
+    second: Iron Axe_2
+  - first:
+      213: -5701381776104743862
+    second: Iron Axe_3
+  - first:
+      213: 7047310849901088398
+    second: Iron Axe_4
+  - first:
+      213: 353120729817418972
+    second: Iron Axe_5
+  - first:
+      213: -3374003050139426326
+    second: Iron Axe_6
+  - first:
+      213: -8845209975240001539
+    second: Iron Axe_7
+  - first:
+      213: -6736692701217222406
+    second: Iron Axe_8
+  - first:
+      213: -5730512627724057972
+    second: Iron Axe_9
+  - first:
+      213: -5940849488390215626
+    second: Iron Axe_10
+  - first:
+      213: 4356712685299844914
+    second: Iron Axe_11
+  - first:
+      213: -3944821583348131514
+    second: Iron Axe_12
+  - first:
+      213: 7615188372192688264
+    second: Iron Axe_13
+  - first:
+      213: 1049335546097331343
+    second: Iron Axe_14
+  - first:
+      213: 4978805290956186082
+    second: Iron Axe_15
+  - first:
+      213: 3851062731689149132
+    second: Iron Axe_16
+  - first:
+      213: 5372601178049115974
+    second: Iron Axe_17
+  - first:
+      213: 1236117511540510925
+    second: Iron Axe_18
+  - first:
+      213: -7280714186795625340
+    second: Iron Axe_19
+  - first:
+      213: 6702328323809850434
+    second: Iron Axe_20
+  - first:
+      213: 8881845505144064476
+    second: Iron Axe_21
+  - first:
+      213: 2450437445175457390
+    second: Iron Axe_22
+  - first:
+      213: 7029897772585894267
+    second: Iron Axe_23
+  - first:
+      213: -2484567054812380494
+    second: Iron Axe_24
+  - first:
+      213: -2708577084381536666
+    second: Iron Axe_25
+  - first:
+      213: -7556259560361385549
+    second: Iron Axe_26
+  - first:
+      213: -2842028567348883931
+    second: Iron Axe_27
+  - first:
+      213: -9168281786549172901
+    second: Iron Axe_28
+  - first:
+      213: -8880097746307827598
+    second: Iron Axe_29
+  - first:
+      213: 1149612625144891151
+    second: Iron Axe_30
+  - first:
+      213: -2238581736654234492
+    second: Iron Axe_31
+  - first:
+      213: -729851762074128415
+    second: Iron Axe_32
+  - first:
+      213: -3274595845547272629
+    second: Iron Axe_33
+  - first:
+      213: -6411963690903581556
+    second: Iron Axe_34
+  - first:
+      213: 431429596624118226
+    second: Iron Axe_35
+  - first:
+      213: -6175293514862386491
+    second: Iron Axe_36
+  - first:
+      213: 7196608980938835809
+    second: Iron Axe_37
+  - first:
+      213: -1894355361138741380
+    second: Iron Axe_38
+  - first:
+      213: -6031346570515757368
+    second: Iron Axe_39
+  - first:
+      213: -8405397922586567953
+    second: Iron Axe_40
+  - first:
+      213: 3920633850026041455
+    second: Iron Axe_41
+  - first:
+      213: -7888677084979585821
+    second: Iron Axe_42
+  - first:
+      213: 1971848581627664678
+    second: Iron Axe_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron Axe_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 384
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d5722b0c4b5ae20800000000000000
+      internalID: 3361291436617588105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e34d836191d35b60800000000000000
+      internalID: 7733755407495939047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_2
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 386
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7703c8cdc1b3cc670800000000000000
+      internalID: 8560281986869768311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_3
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c146a5b7f90e0b0800000000000000
+      internalID: -5701381776104743862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_4
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 385
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e4c1631e31dc160800000000000000
+      internalID: 7047310849901088398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 333
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc089fce6986e400800000000000000
+      internalID: 353120729817418972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_6
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 333
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1ea552a122d21d0800000000000000
+      internalID: -3374003050139426326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_7
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 333
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7f31634608f3580800000000000000
+      internalID: -8845209975240001539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_8
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 334
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af01bf64ea57282a0800000000000000
+      internalID: -6736692701217222406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_9
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 334
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c820e9b60212970b0800000000000000
+      internalID: -5730512627724057972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_10
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 334
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638a074cddcdd8da0800000000000000
+      internalID: -5940849488390215626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_11
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 337
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2374cbbba17267c30800000000000000
+      internalID: 4356712685299844914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_12
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 336
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6499d36abad2149c0800000000000000
+      internalID: -3944821583348131514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 273
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888fa3e3a759ea960800000000000000
+      internalID: 7615188372192688264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_14
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 270
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c625b9e1dff8e00800000000000000
+      internalID: 1049335546097331343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_15
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 269
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e167458805481540800000000000000
+      internalID: 4978805290956186082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_16
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 270
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2c3129629b17530800000000000000
+      internalID: 3851062731689149132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_17
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 272
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64776716e405f8a40800000000000000
+      internalID: 5372601178049115974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_18
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 271
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc01308d352972110800000000000000
+      internalID: 1236117511540510925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_19
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 272
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48456e0a505b5fa90800000000000000
+      internalID: -7280714186795625340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_20
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 272
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244b9bc9914730d50800000000000000
+      internalID: 6702328323809850434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_21
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 200
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9030ccd67a24b70800000000000000
+      internalID: 8881845505144064476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 200
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66bff79fd3b10220800000000000000
+      internalID: 2450437445175457390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_23
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 200
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71ca4637c63f8160800000000000000
+      internalID: 7029897772585894267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_24
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 200
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2054d6d6b058dd0800000000000000
+      internalID: -2484567054812380494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_25
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66edcae0e73396ad0800000000000000
+      internalID: -2708577084381536666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_26
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1a202f6f5c22790800000000000000
+      internalID: -7556259560361385549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_27
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e48a163161f88d0800000000000000
+      internalID: -2842028567348883931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_28
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 171
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b558d007a48b3c080800000000000000
+      internalID: -9168281786549172901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_29
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 105
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2783394062e83c480800000000000000
+      internalID: -8880097746307827598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 104
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07c017779e34ff00800000000000000
+      internalID: 1149612625144891151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 104
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c1c0265c5fee0e0800000000000000
+      internalID: -2238581736654234492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 82
+        width: 53
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efe0e670bb0fd5f0800000000000000
+      internalID: -729851762074128415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b465f239d6c4e82d0800000000000000
+      internalID: -3274595845547272629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_34
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 64
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c4df2cef02407a0800000000000000
+      internalID: -6411963690903581556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 72
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1ee5caeeebcf500800000000000000
+      internalID: 431429596624118226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_36
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 0
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2aade2443fc4aa0800000000000000
+      internalID: -6175293514862386491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_37
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 6
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167ce382dbd7fd360800000000000000
+      internalID: 7196608980938835809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_38
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fe7f4f5d5e5b5e0800000000000000
+      internalID: -1894355361138741380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_39
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 0
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c64323ef3a5c4ca0800000000000000
+      internalID: -6031346570515757368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_40
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feadb648f170a5b80800000000000000
+      internalID: -8405397922586567953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60ac25d6b3e86630800000000000000
+      internalID: 3920633850026041455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_42
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec170abcf9c58290800000000000000
+      internalID: -7888677084979585821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Axe_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62956c276d96d5b10800000000000000
+      internalID: 1971848581627664678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron Axe_0: 3361291436617588105
+      Iron Axe_1: 7733755407495939047
+      Iron Axe_10: -5940849488390215626
+      Iron Axe_11: 4356712685299844914
+      Iron Axe_12: -3944821583348131514
+      Iron Axe_13: 7615188372192688264
+      Iron Axe_14: 1049335546097331343
+      Iron Axe_15: 4978805290956186082
+      Iron Axe_16: 3851062731689149132
+      Iron Axe_17: 5372601178049115974
+      Iron Axe_18: 1236117511540510925
+      Iron Axe_19: -7280714186795625340
+      Iron Axe_2: 8560281986869768311
+      Iron Axe_20: 6702328323809850434
+      Iron Axe_21: 8881845505144064476
+      Iron Axe_22: 2450437445175457390
+      Iron Axe_23: 7029897772585894267
+      Iron Axe_24: -2484567054812380494
+      Iron Axe_25: -2708577084381536666
+      Iron Axe_26: -7556259560361385549
+      Iron Axe_27: -2842028567348883931
+      Iron Axe_28: -9168281786549172901
+      Iron Axe_29: -8880097746307827598
+      Iron Axe_3: -5701381776104743862
+      Iron Axe_30: 1149612625144891151
+      Iron Axe_31: -2238581736654234492
+      Iron Axe_32: -729851762074128415
+      Iron Axe_33: -3274595845547272629
+      Iron Axe_34: -6411963690903581556
+      Iron Axe_35: 431429596624118226
+      Iron Axe_36: -6175293514862386491
+      Iron Axe_37: 7196608980938835809
+      Iron Axe_38: -1894355361138741380
+      Iron Axe_39: -6031346570515757368
+      Iron Axe_4: 7047310849901088398
+      Iron Axe_40: -8405397922586567953
+      Iron Axe_41: 3920633850026041455
+      Iron Axe_42: -7888677084979585821
+      Iron Axe_43: 1971848581627664678
+      Iron Axe_5: 353120729817418972
+      Iron Axe_6: -3374003050139426326
+      Iron Axe_7: -8845209975240001539
+      Iron Axe_8: -6736692701217222406
+      Iron Axe_9: -5730512627724057972
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

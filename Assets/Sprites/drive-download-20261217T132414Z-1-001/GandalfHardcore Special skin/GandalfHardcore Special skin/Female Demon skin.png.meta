@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 8db5cf9afcf0c7d43913136261045c3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6587162045678735605
+    second: Female Demon skin_0
+  - first:
+      213: -409628785300599217
+    second: Female Demon skin_1
+  - first:
+      213: -4197010265820266199
+    second: Female Demon skin_2
+  - first:
+      213: 266428873763079678
+    second: Female Demon skin_3
+  - first:
+      213: -2668000285634599023
+    second: Female Demon skin_4
+  - first:
+      213: 3886059722338133449
+    second: Female Demon skin_5
+  - first:
+      213: 7877225428292868691
+    second: Female Demon skin_6
+  - first:
+      213: 695269453988951222
+    second: Female Demon skin_7
+  - first:
+      213: 2519112158388323885
+    second: Female Demon skin_8
+  - first:
+      213: 7156959518926628206
+    second: Female Demon skin_9
+  - first:
+      213: 7317957281383194885
+    second: Female Demon skin_10
+  - first:
+      213: 3750478577581823374
+    second: Female Demon skin_11
+  - first:
+      213: 7971400003906004537
+    second: Female Demon skin_12
+  - first:
+      213: -3987676078004499855
+    second: Female Demon skin_13
+  - first:
+      213: -5370027777222791646
+    second: Female Demon skin_14
+  - first:
+      213: -1039049079125974689
+    second: Female Demon skin_15
+  - first:
+      213: -375721007406479409
+    second: Female Demon skin_16
+  - first:
+      213: -1204193875186382044
+    second: Female Demon skin_17
+  - first:
+      213: -332671132141615176
+    second: Female Demon skin_18
+  - first:
+      213: 9125322918971039728
+    second: Female Demon skin_19
+  - first:
+      213: -8158074888712471680
+    second: Female Demon skin_20
+  - first:
+      213: 99026726122714584
+    second: Female Demon skin_21
+  - first:
+      213: -6769421747051786517
+    second: Female Demon skin_22
+  - first:
+      213: 8346269458951475314
+    second: Female Demon skin_23
+  - first:
+      213: 9198006000926595599
+    second: Female Demon skin_24
+  - first:
+      213: 8599302214002209002
+    second: Female Demon skin_25
+  - first:
+      213: -6474844999047874342
+    second: Female Demon skin_26
+  - first:
+      213: -3461806794696223229
+    second: Female Demon skin_27
+  - first:
+      213: 7455912159117581574
+    second: Female Demon skin_28
+  - first:
+      213: 6734258127103422317
+    second: Female Demon skin_29
+  - first:
+      213: -922224458027736541
+    second: Female Demon skin_30
+  - first:
+      213: -413501520911083101
+    second: Female Demon skin_31
+  - first:
+      213: -2912580280596789821
+    second: Female Demon skin_32
+  - first:
+      213: -8576375288328977375
+    second: Female Demon skin_33
+  - first:
+      213: 6883985486158859440
+    second: Female Demon skin_34
+  - first:
+      213: 1346330041158837128
+    second: Female Demon skin_35
+  - first:
+      213: -1995830314720981548
+    second: Female Demon skin_36
+  - first:
+      213: 5292912371296408218
+    second: Female Demon skin_37
+  - first:
+      213: 8744501297688687687
+    second: Female Demon skin_38
+  - first:
+      213: 7057291705956619184
+    second: Female Demon skin_39
+  - first:
+      213: 2411935096516692089
+    second: Female Demon skin_40
+  - first:
+      213: -1801364766969569928
+    second: Female Demon skin_41
+  - first:
+      213: -4665743293796236173
+    second: Female Demon skin_42
+  - first:
+      213: 7733637615912918194
+    second: Female Demon skin_43
+  - first:
+      213: 7923657519371040877
+    second: Female Demon skin_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Demon skin_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 383
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f226d0503b594a0800000000000000
+      internalID: -6587162045678735605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 383
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e02624ac4b05af0800000000000000
+      internalID: -409628785300599217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 383
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9218d13666931c5c0800000000000000
+      internalID: -4197010265820266199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 383
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef54e8a26ab82b300800000000000000
+      internalID: 266428873763079678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 383
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197eb1a30eb59fad0800000000000000
+      internalID: -2668000285634599023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 319
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5eaed6abe0ee530800000000000000
+      internalID: 3886059722338133449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 319
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a121daac6815d60800000000000000
+      internalID: 7877225428292868691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4f03c72e716a900800000000000000
+      internalID: 695269453988951222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 319
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d268a16492fa5f220800000000000000
+      internalID: 2519112158388323885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 319
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65e87563c0a25360800000000000000
+      internalID: 7156959518926628206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 319
+        width: 20
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501245e006b9e8560800000000000000
+      internalID: 7317957281383194885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 319
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e851a7a35606c0430800000000000000
+      internalID: 3750478577581823374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 319
+        width: 16
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9366d5bb11a10ae60800000000000000
+      internalID: 7971400003906004537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 255
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a08331cbde8a8c0800000000000000
+      internalID: -3987676078004499855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_14
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 255
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ea7a03034d975b0800000000000000
+      internalID: -5370027777222791646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 255
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51ef7e1e5e8491f0800000000000000
+      internalID: -1039049079125974689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 255
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc782e20cbb29caf0800000000000000
+      internalID: -375721007406479409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_17
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 255
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b80d4fc08d94fe0800000000000000
+      internalID: -1204193875186382044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 255
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b70cad2e5d126bf0800000000000000
+      internalID: -332671132141615176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 255
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffdff5c8d8a3ae70800000000000000
+      internalID: 9125322918971039728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 255
+        width: 16
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b324fac12b8ce80800000000000000
+      internalID: -8158074888712471680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_21
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d570d16840df5100800000000000000
+      internalID: 99026726122714584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_22
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee8c2879ce2e02a0800000000000000
+      internalID: -6769421747051786517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_23
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2709e7c3ad7e3d370800000000000000
+      internalID: 8346269458951475314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_24
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 195
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a142789b1e5af70800000000000000
+      internalID: 9198006000926595599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_25
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0f4d57dcbd65770800000000000000
+      internalID: 8599302214002209002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_26
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8790057cab426a0800000000000000
+      internalID: -6474844999047874342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_27
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3061919cf0135ffc0800000000000000
+      internalID: -3461806794696223229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_28
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 128
+        width: 23
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d18b80b98b87760800000000000000
+      internalID: 7455912159117581574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 63
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f69c34614e47d50800000000000000
+      internalID: 6734258127103422317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_30
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 63
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3226418ddb99333f0800000000000000
+      internalID: -922224458027736541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_31
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 63
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9d20cbe82f24af0800000000000000
+      internalID: -413501520911083101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_32
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 63
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c588339aaf6497d0800000000000000
+      internalID: -2912580280596789821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 63
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12486b66d189af880800000000000000
+      internalID: -8576375288328977375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 63
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc8175a354d88f50800000000000000
+      internalID: 6883985486158859440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 17
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883a5bd0a002fa210800000000000000
+      internalID: 1346330041158837128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd891337e26d44e0800000000000000
+      internalID: -1995830314720981548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92946632c3347940800000000000000
+      internalID: 5292912371296408218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_38
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7443da29995ba5970800000000000000
+      internalID: 8744501297688687687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3dad95a6980f160800000000000000
+      internalID: 7057291705956619184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978cc29f03ae87120800000000000000
+      internalID: 2411935096516692089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ddfd9d9444007e0800000000000000
+      internalID: -1801364766969569928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_42
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 0
+        width: 46
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3744d18c133ff3fb0800000000000000
+      internalID: -4665743293796236173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_43
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 0
+        width: 46
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc9616ef66635b60800000000000000
+      internalID: 7733637615912918194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Demon skin_44
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 0
+        width: 46
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68b6f3588c76fd60800000000000000
+      internalID: 7923657519371040877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Demon skin_0: -6587162045678735605
+      Female Demon skin_1: -409628785300599217
+      Female Demon skin_10: 7317957281383194885
+      Female Demon skin_11: 3750478577581823374
+      Female Demon skin_12: 7971400003906004537
+      Female Demon skin_13: -3987676078004499855
+      Female Demon skin_14: -5370027777222791646
+      Female Demon skin_15: -1039049079125974689
+      Female Demon skin_16: -375721007406479409
+      Female Demon skin_17: -1204193875186382044
+      Female Demon skin_18: -332671132141615176
+      Female Demon skin_19: 9125322918971039728
+      Female Demon skin_2: -4197010265820266199
+      Female Demon skin_20: -8158074888712471680
+      Female Demon skin_21: 99026726122714584
+      Female Demon skin_22: -6769421747051786517
+      Female Demon skin_23: 8346269458951475314
+      Female Demon skin_24: 9198006000926595599
+      Female Demon skin_25: 8599302214002209002
+      Female Demon skin_26: -6474844999047874342
+      Female Demon skin_27: -3461806794696223229
+      Female Demon skin_28: 7455912159117581574
+      Female Demon skin_29: 6734258127103422317
+      Female Demon skin_3: 266428873763079678
+      Female Demon skin_30: -922224458027736541
+      Female Demon skin_31: -413501520911083101
+      Female Demon skin_32: -2912580280596789821
+      Female Demon skin_33: -8576375288328977375
+      Female Demon skin_34: 6883985486158859440
+      Female Demon skin_35: 1346330041158837128
+      Female Demon skin_36: -1995830314720981548
+      Female Demon skin_37: 5292912371296408218
+      Female Demon skin_38: 8744501297688687687
+      Female Demon skin_39: 7057291705956619184
+      Female Demon skin_4: -2668000285634599023
+      Female Demon skin_40: 2411935096516692089
+      Female Demon skin_41: -1801364766969569928
+      Female Demon skin_42: -4665743293796236173
+      Female Demon skin_43: 7733637615912918194
+      Female Demon skin_44: 7923657519371040877
+      Female Demon skin_5: 3886059722338133449
+      Female Demon skin_6: 7877225428292868691
+      Female Demon skin_7: 695269453988951222
+      Female Demon skin_8: 2519112158388323885
+      Female Demon skin_9: 7156959518926628206
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

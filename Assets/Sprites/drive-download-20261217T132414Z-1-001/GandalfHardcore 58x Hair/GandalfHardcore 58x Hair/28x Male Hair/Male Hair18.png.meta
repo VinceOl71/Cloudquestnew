@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 6b5ec6d82ed68eb48914a5f0a9630b12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6545155619910569993
+    second: Male Hair18_0
+  - first:
+      213: 7113649006375243977
+    second: Male Hair18_1
+  - first:
+      213: 4665683613753844660
+    second: Male Hair18_2
+  - first:
+      213: 7803870752401770242
+    second: Male Hair18_3
+  - first:
+      213: 2785917945572317003
+    second: Male Hair18_4
+  - first:
+      213: 7602438760248609993
+    second: Male Hair18_5
+  - first:
+      213: 977571282210430181
+    second: Male Hair18_6
+  - first:
+      213: -546441883935852183
+    second: Male Hair18_7
+  - first:
+      213: -2159826206024200679
+    second: Male Hair18_8
+  - first:
+      213: 8719532209645278952
+    second: Male Hair18_9
+  - first:
+      213: -6171406771245583472
+    second: Male Hair18_10
+  - first:
+      213: -7137503157982818055
+    second: Male Hair18_11
+  - first:
+      213: 2899444737747409653
+    second: Male Hair18_12
+  - first:
+      213: -3200837056563510577
+    second: Male Hair18_13
+  - first:
+      213: 4462298457284418530
+    second: Male Hair18_14
+  - first:
+      213: 413747874562242720
+    second: Male Hair18_15
+  - first:
+      213: 1404348738637754357
+    second: Male Hair18_16
+  - first:
+      213: -4864835544178474852
+    second: Male Hair18_17
+  - first:
+      213: -2424561046913714381
+    second: Male Hair18_18
+  - first:
+      213: -2561983551441028284
+    second: Male Hair18_19
+  - first:
+      213: 3573777009182275409
+    second: Male Hair18_20
+  - first:
+      213: 8105488462447950832
+    second: Male Hair18_21
+  - first:
+      213: -3877457539453869375
+    second: Male Hair18_22
+  - first:
+      213: -9180823407027671207
+    second: Male Hair18_23
+  - first:
+      213: -7711534268869863256
+    second: Male Hair18_24
+  - first:
+      213: 7254976442334429158
+    second: Male Hair18_25
+  - first:
+      213: 3440661728962520469
+    second: Male Hair18_26
+  - first:
+      213: -1781318893160193915
+    second: Male Hair18_27
+  - first:
+      213: 5555973215381455215
+    second: Male Hair18_28
+  - first:
+      213: -5060029679364342985
+    second: Male Hair18_29
+  - first:
+      213: 3808973054311635006
+    second: Male Hair18_30
+  - first:
+      213: 4807102462123698733
+    second: Male Hair18_31
+  - first:
+      213: -461582094543564728
+    second: Male Hair18_32
+  - first:
+      213: -6153409846469460983
+    second: Male Hair18_33
+  - first:
+      213: -1821939667256073159
+    second: Male Hair18_34
+  - first:
+      213: 4835354919638882701
+    second: Male Hair18_35
+  - first:
+      213: -7502136262031148971
+    second: Male Hair18_36
+  - first:
+      213: -3231662183877885424
+    second: Male Hair18_37
+  - first:
+      213: 445293872777255181
+    second: Male Hair18_38
+  - first:
+      213: 6580827007009324313
+    second: Male Hair18_39
+  - first:
+      213: -8144569424603865835
+    second: Male Hair18_40
+  - first:
+      213: -2740498414971997025
+    second: Male Hair18_41
+  - first:
+      213: 9055623241168851676
+    second: Male Hair18_42
+  - first:
+      213: 5000123564492873551
+    second: Male Hair18_43
+  - first:
+      213: -8840077051518660356
+    second: Male Hair18_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Hair18_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 411
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff249334afea25a0800000000000000
+      internalID: -6545155619910569993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 411
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c09ec1e412c8b260800000000000000
+      internalID: 7113649006375243977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 412
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3a820e686dfb040800000000000000
+      internalID: 4665683613753844660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 412
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207c7f54a1bec4c60800000000000000
+      internalID: 7803870752401770242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 412
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47593f6c9199a620800000000000000
+      internalID: 2785917945572317003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 347
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc8743e5c9418960800000000000000
+      internalID: 7602438760248609993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 347
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec96cad6e7019d00800000000000000
+      internalID: 977571282210430181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 348
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969bb917006aa68f0800000000000000
+      internalID: -546441883935852183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 348
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e09554281c602e0800000000000000
+      internalID: -2159826206024200679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 347
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6db7bb850020970800000000000000
+      internalID: 8719532209645278952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 347
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09377733d32ca5aa0800000000000000
+      internalID: -6171406771245583472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_11
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 348
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f09435a1be72fc90800000000000000
+      internalID: -7137503157982818055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_12
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 348
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa5f4780a5ec3820800000000000000
+      internalID: 2899444737747409653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 284
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc200a3e7a75493d0800000000000000
+      internalID: -3200837056563510577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 283
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb163cfdc44ded30800000000000000
+      internalID: 4462298457284418530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 284
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8fad1ff7dedb500800000000000000
+      internalID: 413747874562242720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 284
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff654bbcbf3d7310800000000000000
+      internalID: 1404348738637754357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 284
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c904c8af8d1ac7cb0800000000000000
+      internalID: -4864835544178474852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 283
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337757ed29a3a5ed0800000000000000
+      internalID: -2424561046913714381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 284
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bb6ffa881027cd0800000000000000
+      internalID: -2561983551441028284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 284
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15774c2514b989130800000000000000
+      internalID: 3573777009182275409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 223
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbbc37dfca7c7070800000000000000
+      internalID: 8105488462447950832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 223
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2213959e0803ac0800000000000000
+      internalID: -3877457539453869375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 223
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f268ed0c9279080800000000000000
+      internalID: -9180823407027671207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_24
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 223
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a892ce90702bf490800000000000000
+      internalID: -7711534268869863256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_25
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 157
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efbb23c2aadea460800000000000000
+      internalID: 7254976442334429158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_26
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 157
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595a713fc9fafbf20800000000000000
+      internalID: 3440661728962520469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 157
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580ae7d87eb7747e0800000000000000
+      internalID: -1781318893160193915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 157
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61856cd338ca1d40800000000000000
+      internalID: 5555973215381455215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 91
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bfd88d0d927c9b0800000000000000
+      internalID: -5060029679364342985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_30
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 91
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e389745efc03cd430800000000000000
+      internalID: 3808973054311635006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 92
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ae9cd583246b240800000000000000
+      internalID: 4807102462123698733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 92
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840dc04d7812899f0800000000000000
+      internalID: -461582094543564728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 89
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cfbc7c852ba9aa0800000000000000
+      internalID: -6153409846469460983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 91
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9342203968b27b6e0800000000000000
+      internalID: -1821939667256073159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 27
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89530c3ea1aa1340800000000000000
+      internalID: 4835354919638882701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 25
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5587e0551de03e790800000000000000
+      internalID: -7502136262031148971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 20
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01245e7ad54d623d0800000000000000
+      internalID: -3231662183877885424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 19
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09db830b600e2600800000000000000
+      internalID: 445293872777255181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 20
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d7611db4bc35b50800000000000000
+      internalID: 6580827007009324313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 19
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d9af5924da8fe80800000000000000
+      internalID: -8144569424603865835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_41
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 19
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94b21c163bc7f9d0800000000000000
+      internalID: -2740498414971997025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_42
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 0
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd214adeb590cad70800000000000000
+      internalID: 9055623241168851676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_43
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 0
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f58aed3e1046540800000000000000
+      internalID: 5000123564492873551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hair18_44
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 0
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0d52522ccb15580800000000000000
+      internalID: -8840077051518660356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Hair18_0: -6545155619910569993
+      Male Hair18_1: 7113649006375243977
+      Male Hair18_10: -6171406771245583472
+      Male Hair18_11: -7137503157982818055
+      Male Hair18_12: 2899444737747409653
+      Male Hair18_13: -3200837056563510577
+      Male Hair18_14: 4462298457284418530
+      Male Hair18_15: 413747874562242720
+      Male Hair18_16: 1404348738637754357
+      Male Hair18_17: -4864835544178474852
+      Male Hair18_18: -2424561046913714381
+      Male Hair18_19: -2561983551441028284
+      Male Hair18_2: 4665683613753844660
+      Male Hair18_20: 3573777009182275409
+      Male Hair18_21: 8105488462447950832
+      Male Hair18_22: -3877457539453869375
+      Male Hair18_23: -9180823407027671207
+      Male Hair18_24: -7711534268869863256
+      Male Hair18_25: 7254976442334429158
+      Male Hair18_26: 3440661728962520469
+      Male Hair18_27: -1781318893160193915
+      Male Hair18_28: 5555973215381455215
+      Male Hair18_29: -5060029679364342985
+      Male Hair18_3: 7803870752401770242
+      Male Hair18_30: 3808973054311635006
+      Male Hair18_31: 4807102462123698733
+      Male Hair18_32: -461582094543564728
+      Male Hair18_33: -6153409846469460983
+      Male Hair18_34: -1821939667256073159
+      Male Hair18_35: 4835354919638882701
+      Male Hair18_36: -7502136262031148971
+      Male Hair18_37: -3231662183877885424
+      Male Hair18_38: 445293872777255181
+      Male Hair18_39: 6580827007009324313
+      Male Hair18_4: 2785917945572317003
+      Male Hair18_40: -8144569424603865835
+      Male Hair18_41: -2740498414971997025
+      Male Hair18_42: 9055623241168851676
+      Male Hair18_43: 5000123564492873551
+      Male Hair18_44: -8840077051518660356
+      Male Hair18_5: 7602438760248609993
+      Male Hair18_6: 977571282210430181
+      Male Hair18_7: -546441883935852183
+      Male Hair18_8: -2159826206024200679
+      Male Hair18_9: 8719532209645278952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
