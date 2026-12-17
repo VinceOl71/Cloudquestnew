@@ -22,15 +22,55 @@ namespace CloudQuest
         [Tooltip("Seconds to hold on the finished level before moving on.")]
         [SerializeField] private float pauseBeforeAdvancing = 1.2f;
 
+        [Tooltip("Optional water cycle checklist that has to be finished before the exit opens (World 3).")]
+        [SerializeField] private WaterCycleTracker requires;
+
+        [Tooltip("Colour of the flag. The plan's exits are yellow.")]
+        [SerializeField] private Color flagColour = new Color(1f, 0.85f, 0.2f, 1f);
+
+        [Tooltip("How see-through the flag is while the exit is still locked.")]
+        [SerializeField] private float lockedAlpha = 0.4f;
+
         private float advanceAt;
+        private SpriteRenderer flag;
 
         public bool Reached { get; private set; }
+
+        /// <summary>False while a checklist this exit needs is unfinished.</summary>
+        public bool IsOpen
+        {
+            get { return requires == null || requires.LevelDone; }
+        }
+
+        private void Awake()
+        {
+            flag = GetComponentInChildren<SpriteRenderer>();
+            ShowFlag();
+        }
+
+        private void Update()
+        {
+            ShowFlag();
+        }
+
+        private void ShowFlag()
+        {
+            if (flag != null)
+            {
+                Color colour = flagColour;
+                colour.a = IsOpen ? flagColour.a : lockedAlpha;
+                flag.color = colour;
+            }
+        }
 
         private void FixedUpdate()
         {
             if (!Reached)
             {
-                Look();
+                if (IsOpen)
+                {
+                    Look();
+                }
                 return;
             }
 

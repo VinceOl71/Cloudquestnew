@@ -35,14 +35,11 @@ namespace CloudQuest
         /// <summary>The cloud the number keys have picked.</summary>
         public CloudType Selected { get; private set; }
 
-        /// <summary>The latest hint for the learner, or empty.</summary>
+        /// <summary>The latest hint for the learner, or empty. Shared with every level piece through LevelMessages.</summary>
         public string Message
         {
-            get { return Time.time - messageAt <= messageSeconds ? message : string.Empty; }
+            get { return LevelMessages.Current(Time.time); }
         }
-
-        private string message = string.Empty;
-        private float messageAt = -100f;
 
         private void Start()
         {
@@ -284,8 +281,7 @@ namespace CloudQuest
 
         private void Say(string text)
         {
-            message = text;
-            messageAt = Time.time;
+            LevelMessages.Say(text, Time.time, messageSeconds);
         }
 
         private void Changed()

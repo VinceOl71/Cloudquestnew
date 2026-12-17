@@ -39,6 +39,13 @@ namespace CloudQuest
         private CloudType lastSelected;
         private float pickedAt = -10f;
 
+        private void Awake()
+        {
+            // Messages are static, so a hint from the previous level would
+            // otherwise still be showing when this one loads.
+            LevelMessages.Clear();
+        }
+
         private void OnGUI()
         {
             MakeStyles();
@@ -156,7 +163,7 @@ namespace CloudQuest
 
         private void DrawHint(float barTop)
         {
-            string text = clouds != null ? clouds.Message : string.Empty;
+            string text = LevelMessages.Current(Time.time);
             if (string.IsNullOrEmpty(text))
             {
                 return;

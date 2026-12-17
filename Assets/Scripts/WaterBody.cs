@@ -37,6 +37,16 @@ namespace CloudQuest
 
         public bool IsFull { get { return rise >= fullThreshold; } }
 
+        /// <summary>World height of the top of the water, for things that float on it.</summary>
+        public float SurfaceY
+        {
+            get
+            {
+                SpriteRenderer art = spriteRenderer != null ? spriteRenderer : GetComponent<SpriteRenderer>();
+                return art != null ? art.bounds.max.y : transform.position.y;
+            }
+        }
+
         /// <summary>Deep enough that the route through it is closed.</summary>
         public bool IsFlooded { get { return rise >= floodDepth; } }
 

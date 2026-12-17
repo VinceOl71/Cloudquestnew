@@ -22,6 +22,17 @@ namespace CloudQuest
         [Tooltip("Colour of the grit that breaks off.")]
         [SerializeField] private Color gritColour = new Color(0.55f, 0.52f, 0.5f, 1f);
 
+        [Tooltip("Said once, when heavy rain first starts to wear the rock. Leave empty to say nothing.")]
+        [TextArea]
+        [SerializeField] private string weatheringMessage = "";
+
+        [Tooltip("Said when light rain lands on the rock and does nothing, at most every few seconds.")]
+        [TextArea]
+        [SerializeField] private string drizzleMessage = "Too light to wear down the rock. Try heavier rain.";
+
+        private const float DrizzleMessageGap = 3f;
+        private float drizzleSaidAt = -100f;
+
         private SpriteRenderer spriteRenderer;
         private Collider2D solid;
         private BoxCollider2D box;
@@ -47,6 +58,9 @@ namespace CloudQuest
 
         public bool HasEroded { get; private set; }
 
+        /// <summary>True once heavy rain has started to wear the rock.</summary>
+        public bool StartedWearing { get; private set; }
+
         private bool Tiled { get { return spriteRenderer.drawMode != SpriteDrawMode.Simple; } }
 
         private void Awake()
@@ -69,10 +83,29 @@ namespace CloudQuest
         {
             lastRainAt = Time.time;
 
-            // Light rain wets the rock but carries nothing away
-            if (!erosive || HasEroded)
+            if (HasEroded)
             {
                 return;
+            }
+
+            // Light rain wets the rock but carries nothing away
+            if (!erosive)
+            {
+                if (!string.IsNullOrEmpty(drizzleMessage) && Time.time - drizzleSaidAt >= DrizzleMessageGap)
+                {
+                    drizzleSaidAt = Time.time;
+                    LevelMessages.Say(drizzleMessage, Time.time);
+                }
+                return;
+            }
+
+            if (!StartedWearing)
+            {
+                StartedWearing = true;
+                if (!string.IsNullOrEmpty(weatheringMessage))
+                {
+                    LevelMessages.Say(weatheringMessage, Time.time, 6f);
+                }
             }
 
             absorbed += amount;

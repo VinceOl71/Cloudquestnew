@@ -38,6 +38,13 @@ public class PlayerMovement : MonoBehaviour
     private bool jumpHeld;
     private bool grounded;
 
+    /// <summary>
+    /// Sideways push from the weather, in units per second (positive is to the
+    /// right). Added on top of walking, so a headwind stronger than the walking
+    /// speed stops the player.
+    /// </summary>
+    public float Wind { get; set; }
+
     private float coyoteCounter;
     private float jumpBufferCounter;
 
@@ -122,7 +129,7 @@ public class PlayerMovement : MonoBehaviour
         }
 
         // Move player
-        body.linearVelocity = new Vector2(move * speed, body.linearVelocity.y);
+        body.linearVelocity = new Vector2(move * speed + Wind, body.linearVelocity.y);
 
         // Jump
         if (jumpBufferCounter > 0f && coyoteCounter > 0f)

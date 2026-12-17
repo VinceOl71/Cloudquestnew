@@ -18,4 +18,4 @@ echo "== Compile check (Assets/Scripts)"
 dotnet build "$here/Compile/Compile.csproj" -nologo -v quiet -clp:ErrorsOnly
 
 echo "== Unit tests"
-dotnet test "$here/Tests/Tests.csproj" -nologo -v quiet
+dotnet test "$here/Tests/Tests.csproj" -nologo -v quiet 2>&1 | grep -v VSTEST_ARTIFACTS_DIRECTORY; test "${PIPESTATUS[0]}" -eq 0

@@ -22,6 +22,9 @@ namespace CloudQuest
         /// <summary>How many times this level has caught the learner out.</summary>
         public int Respawns { get; private set; }
 
+        /// <summary>Raised after the player is put back, so level pieces can reset (for example soil that washed away).</summary>
+        public static event System.Action Respawned;
+
         private void Awake()
         {
             body = GetComponent<Rigidbody2D>();
@@ -45,6 +48,10 @@ namespace CloudQuest
 
             safeUntil = Time.time + safeSeconds;
             Respawns++;
+            if (Respawned != null)
+            {
+                Respawned();
+            }
             return true;
         }
     }
