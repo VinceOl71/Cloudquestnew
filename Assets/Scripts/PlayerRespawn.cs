@@ -31,6 +31,12 @@ namespace CloudQuest
             startedAt = transform.position;
         }
 
+        /// <summary>Moves where the player reappears, for checkpoints part-way through a level.</summary>
+        public void SetSpawn(Transform point)
+        {
+            spawnPoint = point;
+        }
+
         /// <summary>Returns false when the player was still in their safe window.</summary>
         public bool Respawn()
         {

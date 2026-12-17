@@ -45,6 +45,9 @@ public class PlayerMovement : MonoBehaviour
     /// </summary>
     public float Wind { get; set; }
 
+    /// <summary>True while the player is standing on something.</summary>
+    public bool Grounded { get { return grounded; } }
+
     private float coyoteCounter;
     private float jumpBufferCounter;
 
