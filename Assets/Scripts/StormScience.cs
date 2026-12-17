@@ -1,6 +1,6 @@
 namespace CloudQuest
 {
-    /// <summary>The stages a typhoon passes through in Level 4-2, in order.</summary>
+    /// <summary>The stages of a tropical cyclone in World 4, in order: 4-1 walks through the first four, 4-2 is after the storm.</summary>
     public enum StormStage
     {
         LowPressureArea,

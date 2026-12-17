@@ -23,6 +23,24 @@ namespace CloudQuest
         [Tooltip("Colour of the mud that runs off.")]
         [SerializeField] private Color mudColour = new Color(0.42f, 0.3f, 0.2f, 1f);
 
+        [Tooltip("Planting spots on this soil. Once every one has a tree, the roots hold the soil and rain cannot wash it away.")]
+        [SerializeField] private PlantingSpot[] roots = new PlantingSpot[0];
+
+        [Tooltip("Said when heavy rain lands on soil the roots are holding, at most every few seconds.")]
+        [TextArea]
+        [SerializeField] private string heldMessage = "The roots hold the soil.";
+
+        [Tooltip("Said once when the soil washes away. Leave empty to say nothing.")]
+        [TextArea]
+        [SerializeField] private string washedMessage = "";
+
+        [Tooltip("Put the soil back whenever the player respawns, so the learner can try again.")]
+        [SerializeField] private bool resetWhenPlayerRespawns;
+
+        private const float HeldMessageGap = 3f;
+        private float heldSaidAt = -100f;
+        private bool mudReleased;
+
         private SpriteRenderer spriteRenderer;
         private Collider2D solid;
         private SpriteParticles mud;
@@ -41,6 +59,26 @@ namespace CloudQuest
 
         public bool HasWashedAway { get; private set; }
 
+        /// <summary>True when the soil has planting spots and every one has a tree.</summary>
+        public bool HeldByRoots
+        {
+            get
+            {
+                if (roots == null || roots.Length == 0)
+                {
+                    return false;
+                }
+                for (int i = 0; i < roots.Length; i++)
+                {
+                    if (roots[i] == null || !roots[i].Planted)
+                    {
+                        return false;
+                    }
+                }
+                return true;
+            }
+        }
+
         private void Awake()
         {
             spriteRenderer = GetComponent<SpriteRenderer>();
@@ -50,10 +88,33 @@ namespace CloudQuest
             mud = SpriteParticles.Create("Mud", transform, spriteRenderer, 1);
         }
 
+        private void OnEnable()
+        {
+            if (resetWhenPlayerRespawns)
+            {
+                PlayerRespawn.Respawned += ResetSoil;
+            }
+        }
+
+        private void OnDisable()
+        {
+            PlayerRespawn.Respawned -= ResetSoil;
+        }
+
         public void ReceiveRain(CloudType cloud, float amount, bool erosive)
         {
             if (!erosive || HasWashedAway)
             {
+                return;
+            }
+
+            if (HeldByRoots)
+            {
+                if (!string.IsNullOrEmpty(heldMessage) && Time.time - heldSaidAt >= HeldMessageGap)
+                {
+                    heldSaidAt = Time.time;
+                    LevelMessages.Say(heldMessage, Time.time);
+                }
                 return;
             }
 
@@ -64,6 +125,10 @@ namespace CloudQuest
             {
                 HasWashedAway = true;
                 washStart = Time.time;
+                if (!string.IsNullOrEmpty(washedMessage))
+                {
+                    LevelMessages.Say(washedMessage, Time.time, 6f);
+                }
 
                 // gone from under the player's feet straight away; the art follows
                 if (solid != null)
@@ -96,7 +161,12 @@ namespace CloudQuest
                 if (t >= 1f)
                 {
                     spriteRenderer.enabled = false;
-                    mud.ReleaseWhenDone();
+                    if (!resetWhenPlayerRespawns)
+                    {
+                        // nothing will bring it back, so the mud can outlive it
+                        mud.ReleaseWhenDone();
+                        mudReleased = true;
+                    }
                 }
 
                 return;
@@ -109,6 +179,28 @@ namespace CloudQuest
             if (Time.time - lastRainAt < 0.2f)
             {
                 EmitMud(b, 14f);
+            }
+        }
+
+        /// <summary>Puts the soil back as it was at the start of the level.</summary>
+        public void ResetSoil()
+        {
+            HasWashedAway = false;
+            absorbed = 0f;
+            lastRainAt = -10f;
+            washStart = -1f;
+            mudBudget = 0f;
+            transform.position = startPosition;
+            spriteRenderer.color = startColour;
+            spriteRenderer.enabled = true;
+            if (solid != null)
+            {
+                solid.enabled = true;
+            }
+            if (mudReleased || mud == null)
+            {
+                mud = SpriteParticles.Create("Mud", transform, spriteRenderer, 1);
+                mudReleased = false;
             }
         }
 
