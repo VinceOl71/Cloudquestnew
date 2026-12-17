@@ -102,7 +102,9 @@ namespace CloudQuest
                 captionStyle.fontSize = 18;
             }
 
-            Rect box = new Rect(screen.x - 120f, Screen.height - screen.y - 14f, 240f, 28f);
+            // As wide as the text, so a long label is not cut off
+            float width = Mathf.Max(240f, captionStyle.CalcSize(new GUIContent(label)).x + 24f);
+            Rect box = new Rect(screen.x - width * 0.5f, Screen.height - screen.y - 14f, width, 28f);
             Color old = GUI.color;
             GUI.color = new Color(0f, 0f, 0f, 0.6f);
             GUI.Label(new Rect(box.x + 1.5f, box.y + 1.5f, box.width, box.height), label, captionStyle);

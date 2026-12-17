@@ -14,6 +14,9 @@ except AttributeError:  # pragma: no cover
 
 ROOT = Path(__file__).resolve().parents[2]
 LAYER_GROUND = 3
+LAYER_WALL = 6
+SOLID_LAYERS = (LAYER_GROUND, LAYER_WALL)
+ALIGN = {0: (.5, .5), 1: (0, 1), 2: (.5, 1), 3: (1, 1), 4: (0, .5), 5: (1, .5), 6: (0, 0), 7: (.5, 0), 8: (1, 0)}
 
 _DOC = re.compile(r"^--- !u!(\d+) &(-?\d+)( stripped)?\n+(\w+):\n(.*?)(?=^--- |\Z)", re.S | re.M)
 _REF = re.compile(r"\{fileID: (-?\d+)(?:, guid: (\w+), type: \d+)?\}")
@@ -49,6 +52,41 @@ def asset_has_file_id(path, file_id):
         return False
     text = path.read_text(errors="replace")
     return re.search(r"(?m)^--- !u!\d+ &%d( stripped)?$" % file_id, text) is not None
+
+
+_SPRITE_CACHE = {}
+
+
+def sprite_info(file_id, guid, index):
+    """(texture path, rect (x, y-from-bottom, w, h) in pixels, pivot (0..1), pixels per unit,
+    border (left, bottom, right, top) in pixels) or None."""
+    key = (file_id, guid)
+    if key in _SPRITE_CACHE:
+        return _SPRITE_CACHE[key]
+    result = None
+    path = index.get(guid)
+    if path is not None and path.suffix.lower() == ".png":
+        meta = yaml.load(Path(str(path) + ".meta").read_text(), Loader=Loader)["TextureImporter"]
+        ppu = meta.get("spritePixelsToUnits", 100)
+        if file_id == 21300000:
+            from PIL import Image
+            w, h = Image.open(path).size
+            align = meta.get("alignment", 0)
+            pivot = (meta["spritePivot"]["x"], meta["spritePivot"]["y"]) if align == 9 else ALIGN[align]
+            b = meta.get("spriteBorder") or {"x": 0, "y": 0, "z": 0, "w": 0}
+            result = (path, (0, 0, w, h), pivot, ppu, (b["x"], b["y"], b["z"], b["w"]))
+        else:
+            for s in (meta.get("spriteSheet") or {}).get("sprites") or []:
+                if s.get("internalID") == file_id:
+                    r = s["rect"]
+                    align = s.get("alignment", 0)
+                    pivot = (s["pivot"]["x"], s["pivot"]["y"]) if align == 9 else ALIGN[align]
+                    b = s.get("border") or {"x": 0, "y": 0, "z": 0, "w": 0}
+                    result = (path, (r["x"], r["y"], r["width"], r["height"]), pivot, ppu,
+                              (b["x"], b["y"], b["z"], b["w"]))
+                    break
+    _SPRITE_CACHE[key] = result
+    return result
 
 
 class Doc:
@@ -182,6 +220,45 @@ class SceneFile:
                 return Behaviour(self, c)
         return None
 
+    def doc(self, ref):
+        """The document a {fileID: N} reference points to."""
+        return self.docs[ref["fileID"]]
+
+    def box_bounds(self, doc):
+        """(left, bottom, right, top) of a BoxCollider2D in world units."""
+        go = doc.data["m_GameObject"]["fileID"]
+        x, y = self.world_position(go)
+        sx, sy = self.world_scale(go)
+        w, h = doc.data["m_Size"]["x"] * abs(sx), doc.data["m_Size"]["y"] * abs(sy)
+        cx, cy = x + doc.data["m_Offset"]["x"] * sx, y + doc.data["m_Offset"]["y"] * sy
+        return cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2
+
+    def collider_bounds(self, go_id):
+        box = next(c for c in self.components(self.docs[go_id]) if c.class_id == 61)
+        return self.box_bounds(box)
+
+    def sprite_bounds(self, go_id, index=None):
+        """(left, bottom, right, top) of the object's SpriteRenderer in world units."""
+        index = index if index is not None else _index()
+        r = next(c for c in self.components(self.docs[go_id]) if c.class_id == 212).data
+        info = sprite_info(r["m_Sprite"]["fileID"], r["m_Sprite"]["guid"], index)
+        _, rect, pivot, ppu, _ = info
+        x, y = self.world_position(go_id)
+        sx, sy = self.world_scale(go_id)
+        if r.get("m_DrawMode", 0):
+            w, h = r["m_Size"]["x"], r["m_Size"]["y"]
+        else:
+            w, h = rect[2] / ppu, rect[3] / ppu
+        w, h = w * abs(sx), h * abs(sy)
+        left, bottom = x - pivot[0] * w, y - pivot[1] * h
+        return left, bottom, left + w, bottom + h
+
+    def spots_between(self, left, right):
+        return [b for b in self.behaviours("CloudSpot") if left <= b.owner_position()[0] <= right]
+
+    def walls(self):
+        return self._boxes((LAYER_WALL,), ())
+
     def spot(self, name):
         go = self.object_named(name)
         b = self.behaviour_on(go.file_id, "CloudSpot")
@@ -219,13 +296,14 @@ class SceneFile:
             out.append((go, cell, ox, oy, cells))
         return out
 
-    def ground(self, index=None):
-        index = index if index is not None else guid_index()
+    def ground(self, index=None, exclude=()):
+        """What the player can stand on or bump into: Ground tiles and Ground and Wall box colliders."""
+        index = index if index is not None else _index()
         boxes = []
         solid_tiles = {}
         for go, cell, ox, oy, cells in self.tilemaps():
             go_doc = self.docs[go]
-            if go_doc.data["m_Layer"] != LAYER_GROUND:
+            if go_doc.data["m_Layer"] != LAYER_GROUND or go in exclude:
                 continue
             if not any(c.class_id == 19719996 and c.data["m_Enabled"] for c in self.components(go_doc)):
                 continue
@@ -235,15 +313,25 @@ class SceneFile:
                     solid_tiles[guid] = int(re.search(r"m_ColliderType: (\d+)", text).group(1)) != 0
                 if solid_tiles[guid]:
                     boxes.append((ox + cx * cell, oy + cy * cell, ox + (cx + 1) * cell, oy + (cy + 1) * cell))
+        boxes += self._boxes(SOLID_LAYERS, exclude)
+        return Ground(boxes)
+
+    def _boxes(self, layers, exclude):
+        boxes = []
         for go_doc in self.objects():
-            if go_doc.data["m_Layer"] != LAYER_GROUND or not go_doc.data["m_IsActive"]:
+            if go_doc.data["m_Layer"] not in layers or not go_doc.data["m_IsActive"] or go_doc.file_id in exclude:
                 continue
             for c in self.components(go_doc):
                 if c.class_id != 61 or not c.data["m_Enabled"] or c.data["m_IsTrigger"]:
                     continue
-                x, y = self.world_position(go_doc.file_id)
-                sx, sy = self.world_scale(go_doc.file_id)
-                w, h = c.data["m_Size"]["x"] * abs(sx), c.data["m_Size"]["y"] * abs(sy)
-                cx, cy = x + c.data["m_Offset"]["x"] * sx, y + c.data["m_Offset"]["y"] * sy
-                boxes.append((cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2))
-        return Ground(boxes)
+                boxes.append(self.box_bounds(c))
+        return boxes
+
+
+_INDEX = []
+
+
+def _index():
+    if not _INDEX:
+        _INDEX.append(guid_index())
+    return _INDEX[0]

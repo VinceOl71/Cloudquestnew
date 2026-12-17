@@ -8,6 +8,7 @@ flag), the cloud spots as white or blue boxes, each sign's label, and, faded,
 the cloud that solves each obstacle on its spot. Dashed lines mark the
 camera's screens and the fall zone.
 """
+import math
 import sys
 from pathlib import Path
 
@@ -19,58 +20,60 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
 import cloud_geometry  # noqa: E402
 import unity_scene  # noqa: E402
+from levels import kit  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent / "previews"
 PX = 40                         # preview pixels per world unit
 TOP, BOTTOM = 5.0, -6.0         # world y shown (the camera rests at y 0 and shows -4..4)
 SCREEN = 14.2
-ALIGN = {0: (.5, .5), 1: (0, 1), 2: (.5, 1), 3: (1, 1), 4: (0, .5), 5: (1, .5), 6: (0, 0), 7: (.5, 0), 8: (1, 0)}
 CLOUD_ART = {t: ROOT / "Assets/Sprites/Clouds" / ("cloud_%s.png" % t.lower())
              for t in ("Cirrus", "Cumulus", "Stratus", "Cumulonimbus")}
+CLOUD_ART["Nimbus"] = ROOT / "Assets/Sprites/Clouds/cloud_nimbostratus.png"
 
 
 class Sprites:
-    """Finds sprite pixels and pivots from texture metas."""
+    """Sprite pixels, pivots and 9-slice borders, read from texture metas."""
 
     def __init__(self, index):
         self.index = index
-        self.textures = {}
+        self.images = {}
         self.cache = {}
 
-    def _meta(self, guid):
-        path = self.index[guid]
-        if guid not in self.textures:
-            meta = yaml.load(Path(str(path) + ".meta").read_text(), Loader=unity_scene.Loader)["TextureImporter"]
-            self.textures[guid] = (Image.open(path).convert("RGBA"), meta)
-        return self.textures[guid]
-
     def get(self, file_id, guid):
-        """(image, pivot (0..1 from bottom-left), pixels per unit), or None."""
+        """(image, pivot (0..1 from bottom-left), pixels per unit, border px (l, b, r, t)), or None."""
         key = (file_id, guid)
-        if key in self.cache:
-            return self.cache[key]
-        result = None
-        if guid in self.index and self.index[guid].suffix.lower() == ".png":
-            image, meta = self._meta(guid)
-            ppu = meta.get("spritePixelsToUnits", 100)
-            if file_id == 21300000:
-                align = meta.get("alignment", 0)
-                pivot = (meta["spritePivot"]["x"], meta["spritePivot"]["y"]) if align == 9 else ALIGN[align]
-                result = (image, pivot, ppu)
-            else:
-                for s in (meta.get("spriteSheet") or {}).get("sprites") or []:
-                    if s.get("internalID") == file_id:
-                        r = s["rect"]
-                        h = image.height
-                        crop = image.crop((int(r["x"]), int(h - r["y"] - r["height"]),
-                                           int(r["x"] + r["width"]), int(h - r["y"])))
-                        pivot = (s["pivot"]["x"], s["pivot"]["y"]) if s.get("alignment", 0) == 9 \
-                            else ALIGN[s.get("alignment", 0)]
-                        result = (crop, pivot, ppu)
-                        break
-        self.cache[key] = result
-        return result
+        if key not in self.cache:
+            info = unity_scene.sprite_info(file_id, guid, self.index)
+            result = None
+            if info is not None:
+                path, (x, y, w, h), pivot, ppu, border = info
+                if path not in self.images:
+                    self.images[path] = Image.open(path).convert("RGBA")
+                image = self.images[path]
+                crop = image.crop((int(x), int(image.height - y - h), int(x + w), int(image.height - y)))
+                result = (crop, pivot, ppu, border)
+            self.cache[key] = result
+        return self.cache[key]
+
+
+def nine_slice(image, border, w, h):
+    """The sprite drawn tiled to w x h pixels, as Unity's tiled draw mode does: corners kept, edges and middle repeated."""
+    l, b, r, t = (int(v) for v in border)
+    out = Image.new("RGBA", (max(1, w), max(1, h)))
+    iw, ih = image.size
+    cols = [(0, l, 0, l), (l, iw - r, l, w - r), (iw - r, iw, w - r, w)]     # source x0, x1, dest x0, x1
+    rows = [(0, t, 0, t), (t, ih - b, t, h - b), (ih - b, ih, h - b, h)]     # from the top
+    for sx0, sx1, dx0, dx1 in cols:
+        for sy0, sy1, dy0, dy1 in rows:
+            if sx1 <= sx0 or sy1 <= sy0 or dx1 <= dx0 or dy1 <= dy0:
+                continue
+            piece = image.crop((sx0, sy0, sx1, sy1))
+            for yy in range(dy0, dy1, piece.height):
+                for xx in range(dx0, dx1, piece.width):
+                    part = piece.crop((0, 0, min(piece.width, dx1 - xx), min(piece.height, dy1 - yy)))
+                    out.paste(part, (xx, yy))
+    return out
 
 
 def _scaled(image, w, h):
@@ -88,7 +91,8 @@ class Canvas:
     def xy(self, x, y):
         return (x - self.left) * PX, (TOP - y) * PX
 
-    def paste(self, image, x, y, pivot, ppu, sx=1.0, sy=1.0, size=None, alpha=1.0):
+    def paste(self, image, x, y, pivot, ppu, sx=1.0, sy=1.0, size=None, alpha=1.0, angle=0.0, clip=None):
+        """Draw a sprite with its pivot at world (x, y); clip = (x0, x1) keeps only that world span."""
         w, h = (size[0] * PX, size[1] * PX) if size else (image.width / ppu * PX * abs(sx), image.height / ppu * PX * abs(sy))
         img = _scaled(image, w, h)
         if sx < 0:
@@ -96,9 +100,24 @@ class Canvas:
         if alpha < 1:
             a = img.getchannel("A").point(lambda v: int(v * alpha))
             img.putalpha(a)
+        ox, oy = pivot[0] * img.width, (1 - pivot[1]) * img.height
+        if angle:
+            # pad so the pivot is the middle, then turn about it
+            half_w = int(max(ox, img.width - ox)) + 1
+            half_h = int(max(oy, img.height - oy)) + 1
+            padded = Image.new("RGBA", (half_w * 2, half_h * 2))
+            padded.paste(img, (int(half_w - ox), int(half_h - oy)))
+            img = padded.rotate(angle, resample=Image.NEAREST, expand=True)
+            ox, oy = img.width / 2, img.height / 2
         px, py = self.xy(x, y)
-        self.image.alpha_composite(img, (int(round(px - pivot[0] * img.width)),
-                                         int(round(py - (1 - pivot[1]) * img.height))))
+        at_x, at_y = int(round(px - ox)), int(round(py - oy))
+        if clip:
+            c0 = max(0, int(round(self.xy(clip[0], 0)[0])) - at_x)
+            c1 = min(img.width, int(round(self.xy(clip[1], 0)[0])) - at_x)
+            if c1 <= c0:
+                return
+            img, at_x = img.crop((c0, 0, c1, img.height)), at_x + c0
+        self.image.alpha_composite(img, (at_x, at_y))
 
     def dashed(self, x0, y0, x1, y1, colour, dash=8):
         (a, b), (c, d) = self.xy(x0, y0), self.xy(x1, y1)
@@ -138,6 +157,12 @@ def render(name):
         centres.append(c)
         k += 1
 
+    # pieces that start hidden (soil not yet formed, trees not yet planted)
+    hidden = set()
+    for script, fields in kit.STARTS_HIDDEN.items():
+        for b in scene.behaviours(script):
+            hidden.update(b.field(f)["fileID"] for f in fields)
+
     for doc in scene.docs.values():
         if doc.class_id == 212:
             d = doc.data
@@ -146,11 +171,15 @@ def render(name):
             go = d["m_GameObject"]["fileID"]
             if not scene.docs[go].data["m_IsActive"]:
                 continue
+            if doc.file_id in hidden:
+                continue
             ref = d["m_Sprite"]
             got = sprites.get(ref.get("fileID"), ref.get("guid"))
             if got is None:
                 continue
-            image, pivot, ppu = got
+            image, pivot, ppu, border = got
+            t = scene.transform_of(go).data["m_LocalRotation"]
+            angle = math.degrees(2 * math.atan2(t["z"], t["w"]))
             x, y = scene.world_position(go)
             sx, sy = scene.world_scale(go)
             if d.get("m_FlipX"):
@@ -162,15 +191,18 @@ def render(name):
             size = None
             if d.get("m_DrawMode", 0):
                 size = (d["m_Size"]["x"] * abs(sx), d["m_Size"]["y"] * abs(sy))
+                image = nine_slice(image, border, int(round(d["m_Size"]["x"] * ppu)), int(round(d["m_Size"]["y"] * ppu)))
             parent = scene.transform_of(go).data["m_Father"]["fileID"]
             is_background = parent and scene.docs[parent].data["m_GameObject"]["fileID"] == cam.owner
             if is_background:
-                for c in centres:
-                    layers.append((d["m_SortingOrder"], lambda c=c, image=image, pivot=pivot, ppu=ppu, sx=sx, sy=sy:
-                                   canvas.paste(image, c, cam_y, pivot, ppu, sx, sy)))
+                # it follows the camera, so each screen shows its own copy, up to where the next screen starts
+                for i, c in enumerate(centres):
+                    span = (c - SCREEN / 2, centres[i + 1] - SCREEN / 2 if i + 1 < len(centres) else c + SCREEN / 2)
+                    layers.append((d["m_SortingOrder"], lambda c=c, span=span, image=image, pivot=pivot, ppu=ppu,
+                                   sx=sx, sy=sy: canvas.paste(image, c, cam_y, pivot, ppu, sx, sy, clip=span)))
                 continue
             layers.append((d["m_SortingOrder"], lambda image=image, x=x, y=y, pivot=pivot, ppu=ppu, sx=sx, sy=sy,
-                           size=size: canvas.paste(image, x, y, pivot, ppu, sx, sy, size)))
+                           size=size, angle=angle: canvas.paste(image, x, y, pivot, ppu, sx, sy, size, angle=angle)))
 
     # tilemaps
     renderers = {d.data["m_GameObject"]["fileID"]: d.data["m_SortingOrder"]
@@ -184,20 +216,32 @@ def render(name):
                     m = yaml.load(text.split("MonoBehaviour:", 1)[1], Loader=unity_scene.Loader)
                     ref = m["m_Sprite"]
                     tile_sprites[guid] = sprites.get(ref["fileID"], ref["guid"])
-                image, _, ppu = tile_sprites[guid]
+                image, _, ppu, _ = tile_sprites[guid]
                 canvas.paste(image, ox + cx * cell, oy + cy * cell, (0, 0), ppu, size=(cell, cell))
         layers.append((renderers.get(go, 0), paint))
 
     for _, fn in sorted(layers, key=lambda item: item[0]):
         fn()
 
-    # spots, and the cloud that solves each obstacle, faded
+    # clouds a level starts with, then the cloud that solves each obstacle, faded
+    cloud_names = {v: k for k, v in kit.CLOUD.items()}
+    for b in scene.behaviours("CloudSpot"):
+        if b.field("startsWithCloud"):
+            cloud = cloud_names[b.field("startingCloud")]
+            x, y = b.owner_position()
+            l, bottom, r, top = cloud_geometry.art_bounds(cloud, x, y, b.field("width"))
+            canvas.paste(Image.open(CLOUD_ART[cloud]).convert("RGBA"), l, bottom, (0, 0), 100, size=(r - l, top - bottom))
     _, facts = build.make(name)
     for ob in facts.obstacles:
         spot = scene.spot(ob.spot)
         art = Image.open(CLOUD_ART[ob.cloud]).convert("RGBA")
         l, b, r, t = cloud_geometry.art_bounds(ob.cloud, spot.x, spot.y, spot.width)
         canvas.paste(art, l, b, (0, 0), 100, size=(r - l, t - b), alpha=0.45)
+        if ob.kind == "rain":
+            rl, rr = cloud_geometry.rain_span(ob.cloud, spot.x, spot.width)
+            for i in range(int((rr - rl) * 4)):
+                x = rl + (i + 0.5) / 4
+                canvas.dashed(x, b - 0.1, x, b - 3.0 + (i % 3) * 0.3, (170, 200, 255, 150), dash=5)
     small = font(11)
     for b in scene.behaviours("CloudSpot"):
         x, y = b.owner_position()

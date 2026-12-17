@@ -27,6 +27,9 @@ NATURE = DRIVE / "Nature Landscapes Free Pixel Art"
 TILE_DIR = ROOT / "Assets/Tiles/Terrain"
 PIECES_DIR = ROOT / "Assets/Sprites/Level Pieces"
 SIGNPOST_PNG = PIECES_DIR / "signpost.png"
+STONE_PNG = PIECES_DIR / "stone_block.png"
+# the drive's rough dirt block (Other Tiles1, 192,96) has three colours; these turn it to grey stone
+STONE_COLOURS = {(34, 31, 25): (118, 112, 104), (49, 43, 38): (84, 78, 72), (78, 68, 61): (170, 162, 150)}
 
 TILE_PX = 16
 TILE_PPU = 32
@@ -129,6 +132,8 @@ def _floor_sprites():
         for piece, cells in THIN_PIECES.items():
             for i, (c, r) in enumerate(cells):
                 out.append(SpriteDef("%s_%s" % (style, tile_key(piece, i)), c * 16, (thin_row + r) * 16, 16, 16))
+        # the whole block as one 9-slice sprite, for pieces drawn at any size (soil that fills or washes away)
+        out.append(SpriteDef("%s_soil" % style, 0, block_row * 16, 96, 96, CENTRE, border=(16, 16, 16, 16)))
     return tuple(out)
 
 
@@ -167,6 +172,8 @@ TEXTURES = [
     )),
     Texture(GARDEN, TILE_PPU, (
         SpriteDef("tree_small", 160, 16, 64, 112, BOTTOM, trim=True),
+        # the same tree with its pivot in the middle, for a planting spot (it grows from its centre)
+        SpriteDef("sapling", 160, 16, 64, 112, CENTRE, trim=True),
         SpriteDef("cypress", 128, 16, 32, 112, BOTTOM, trim=True),
         SpriteDef("flower_pot", 0, 0, 32, 32, BOTTOM, trim=True),
         SpriteDef("plant_pot", 32, 0, 32, 32, BOTTOM, trim=True),
@@ -178,6 +185,7 @@ TEXTURES = [
     Texture(PLATFORMER / "Small Tent.png", TILE_PPU, (SpriteDef("tent_small", 0, 0, 64, 64, BOTTOM, trim=True),)),
     Texture(PLATFORMER / "Large Tent.png", TILE_PPU, (SpriteDef("tent_large", 0, 0, 96, 128, BOTTOM, trim=True),)),
     Texture(SIGNPOST_PNG, TILE_PPU, (SpriteDef("signpost", 0, 0, 32, 32, BOTTOM, trim=True),)),
+    Texture(STONE_PNG, TILE_PPU, (SpriteDef("stone_block", 0, 0, 64, 64, CENTRE, border=(16, 16, 16, 16)),)),
 ]
 for _key, _path in BACKGROUND_FILES.items():
     _w, _h = Image.open(_path).size
@@ -237,7 +245,7 @@ SPRITES = _refs()
 
 def _tiles():
     tiles = {}
-    names = [s.name for t in TEXTURES if t.path in (FLOOR, WATER_SHEET) for s in t.sprites if s.name != "water_body"]
+    names = [s.name for t in TEXTURES if t.path in (FLOOR, WATER_SHEET) for s in t.sprites if s.name != "water_body" and not s.name.endswith("_soil")]
     for name in names:
         path = TILE_DIR / (name + ".asset")
         collider = 0 if name.startswith("water") else 2
@@ -351,6 +359,18 @@ def write_folder_meta(folder):
                         % unity_ids.new_guid(relative(folder)))
 
 
+def _save_piece(image, path):
+    """Save a generated level-piece image, with a sprite meta the first time."""
+    PIECES_DIR.mkdir(parents=True, exist_ok=True)
+    write_folder_meta(PIECES_DIR)
+    image.save(path)
+    meta = Path(str(path) + ".meta")
+    if not meta.exists():
+        template = Path(str(PLATFORMER / "sun.png") + ".meta").read_text()
+        meta.write_text(re.sub(r"^guid: \w+", "guid: " + unity_ids.new_guid(relative(path)),
+                               template, count=1, flags=re.M))
+
+
 def make_signpost():
     """A small wooden signpost built from the drive's plank pixels."""
     other = Image.open(OTHER).convert("RGBA")
@@ -361,18 +381,20 @@ def make_signpost():
     sign.alpha_composite(plank, (0, 2))
     sign.alpha_composite(plank, (0, 7))
     sign.alpha_composite(plank.crop((2, 0, 30, 6)), (2, 12))
-    PIECES_DIR.mkdir(parents=True, exist_ok=True)
-    write_folder_meta(PIECES_DIR)
-    sign.save(SIGNPOST_PNG)
-    meta = Path(str(SIGNPOST_PNG) + ".meta")
-    if not meta.exists():
-        template = Path(str(PLATFORMER / "sun.png") + ".meta").read_text()
-        meta.write_text(re.sub(r"^guid: \w+", "guid: " + unity_ids.new_guid(relative(SIGNPOST_PNG)),
-                               template, count=1, flags=re.M))
+    _save_piece(sign, SIGNPOST_PNG)
+
+
+def make_stone_block():
+    """The drive's rough block recoloured to grey stone, for the rocks that rain wears away."""
+    block = np.array(Image.open(OTHER).convert("RGBA").crop((192, 96, 256, 160)))
+    for old, new in STONE_COLOURS.items():
+        block[np.all(block[..., :3] == old, axis=-1), :3] = new
+    _save_piece(Image.fromarray(block, "RGBA"), STONE_PNG)
 
 
 def main():
     make_signpost()
+    make_stone_block()
     for texture in TEXTURES:
         write_texture_meta(texture)
     (ROOT / "Assets/Tiles").mkdir(exist_ok=True)

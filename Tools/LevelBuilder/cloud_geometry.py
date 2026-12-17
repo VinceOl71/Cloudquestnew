@@ -55,3 +55,11 @@ def art_bounds(cloud, spot_x, spot_y, spot_width=0.0):
         w *= max(0.4, spot_width / (w * DECK[cloud][0]))
     cy = spot_y + _offset_y(cloud)
     return spot_x - w / 2, cy - h / 2, spot_x + w / 2, cy + h / 2
+
+
+def rain_span(cloud, spot_x, spot_width=0.0):
+    """(left, right) world x of the column a raining cloud waters (Cloud.Rain: 85% of the art's width)."""
+    w = SIZE[cloud][0]
+    if cloud == "Stratus" and spot_width > 0:
+        w *= max(0.4, spot_width / (w * DECK[cloud][0]))
+    return spot_x - w * 0.85 / 2, spot_x + w * 0.85 / 2

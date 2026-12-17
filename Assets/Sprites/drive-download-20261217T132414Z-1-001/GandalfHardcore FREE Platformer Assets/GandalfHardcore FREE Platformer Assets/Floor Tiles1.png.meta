@@ -111,6 +111,9 @@ TextureImporter:
       213: -6368420777084423678
     second: green_thin_bottom_right
   - first:
+      213: 7028981731892237082
+    second: green_soil
+  - first:
       213: -3333598560874163773
     second: autumn_top_left
   - first:
@@ -218,6 +221,9 @@ TextureImporter:
   - first:
       213: -8823512805483982767
     second: autumn_thin_bottom_right
+  - first:
+      213: -8805895593389788531
+    second: autumn_soil
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -1105,6 +1111,28 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
+      name: green_soil
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 16, y: 16, z: 16, w: 16}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13952ed4a5fb8160800000000000000
+      internalID: 7028981731892237082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
       name: autumn_top_left
       rect:
         serializedVersion: 2
@@ -1896,6 +1924,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: autumn_soil
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 16, y: 16, z: 16, w: 16}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82f2da0d9c2bc580800000000000000
+      internalID: -8805895593389788531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -1928,6 +1978,7 @@ TextureImporter:
       autumn_right_2: -1758671549750332026
       autumn_right_3: -965369486046433402
       autumn_right_4: 570271322259591540
+      autumn_soil: -8805895593389788531
       autumn_thin_bottom: 8703733601748259061
       autumn_thin_bottom_2: -4387756178417025749
       autumn_thin_bottom_3: 1591968456407113572
@@ -1964,6 +2015,7 @@ TextureImporter:
       green_right_2: -2648048402092620272
       green_right_3: -6686043120009526468
       green_right_4: 1817058832220249399
+      green_soil: 7028981731892237082
       green_thin_bottom: -7814622074531989926
       green_thin_bottom_2: -5574394543366174387
       green_thin_bottom_3: 8380727233510426274

@@ -30,6 +30,9 @@ namespace CloudQuest
         [TextArea]
         [SerializeField] private string drizzleMessage = "Too light to wear down the rock. Try heavier rain.";
 
+        [Tooltip("Put the rock back whole when the player respawns, so a level whose other pieces reset (2-2's loose soil) cannot be passed with the rock already gone.")]
+        [SerializeField] private bool resetWhenPlayerRespawns;
+
         private const float DrizzleMessageGap = 3f;
         private float drizzleSaidAt = -100f;
 
@@ -77,6 +80,45 @@ namespace CloudQuest
             fullHeight = spriteRenderer.bounds.size.y;
 
             grit = SpriteParticles.Create("Grit", transform, spriteRenderer, 1);
+        }
+
+        private void OnEnable()
+        {
+            if (resetWhenPlayerRespawns)
+            {
+                PlayerRespawn.Respawned += ResetRock;
+            }
+        }
+
+        private void OnDisable()
+        {
+            PlayerRespawn.Respawned -= ResetRock;
+        }
+
+        /// <summary>Puts the rock back whole, as it was when the level started.</summary>
+        public void ResetRock()
+        {
+            HasEroded = false;
+            absorbed = 0f;
+            wetness = 0f;
+            lastRainAt = -10f;
+            gritBudget = 0f;
+            transform.position = startPosition;
+            transform.localScale = startScale;
+            if (Tiled)
+            {
+                spriteRenderer.size = startSize;
+            }
+            if (box != null && Tiled)
+            {
+                box.size = startBoxSize;
+            }
+            spriteRenderer.color = startColour;
+            spriteRenderer.enabled = true;
+            if (solid != null)
+            {
+                solid.enabled = true;
+            }
         }
 
         public void ReceiveRain(CloudType cloud, float amount, bool erosive)
@@ -185,7 +227,11 @@ namespace CloudQuest
                 grit.Debris(at, velocity, Random.Range(0.5f, 1f), Random.Range(0.08f, 0.16f), gritColour, 12f);
             }
 
-            grit.ReleaseWhenDone();
+            // Kept when the rock can come back, so it can break again
+            if (!resetWhenPlayerRespawns)
+            {
+                grit.ReleaseWhenDone();
+            }
             spriteRenderer.enabled = false;
 
             if (solid != null)

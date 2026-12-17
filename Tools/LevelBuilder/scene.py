@@ -286,6 +286,14 @@ class Scene:
     def write(self, path):
         Path(path).write_text(self.text())
 
+    def prefab_text(self):
+        """The objects as a prefab asset: no scene settings, one root."""
+        roots = [o for o in self.objects if o.parent is None]
+        assert len(roots) == 1, "a prefab has one root"
+        out = "%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n"
+        out += "\n".join(o.render().rstrip("\n") for o in self.objects) + "\n"
+        return out
+
 
 # ----------------------------------------------------------------------------
 # Component builders
@@ -380,8 +388,8 @@ _IDENTITY = {"e00": 1, "e01": 0, "e02": 0, "e03": 0, "e10": 0, "e11": 1, "e12": 
              "e20": 0, "e21": 0, "e22": 1, "e23": 0, "e30": 0, "e31": 0, "e32": 0, "e33": 1}
 
 
-def tilemap(cells):
-    """A Tilemap. cells: dict[(cx, cy)] -> assets.TileRef."""
+def tilemap(cells, color=WHITE):
+    """A Tilemap. cells: dict[(cx, cy)] -> assets.TileRef; color tints every tile."""
     tiles = sorted({t.path: t for t in cells.values()}.values(), key=lambda t: t.path.name)
     tile_index = {t.path: i for i, t in enumerate(tiles)}
     sprites = sorted({t.sprite.yaml(): t.sprite for t in tiles}.values(), key=lambda s: s.name)
@@ -409,7 +417,7 @@ def tilemap(cells):
         ("m_TileColorArray", [{"m_RefCount": len(cells), "m_Data": WHITE}] if cells else []),
         ("m_TileObjectToInstantiateArray", []),
         ("m_AnimationFrameRate", 1),
-        ("m_Color", WHITE),
+        ("m_Color", Color(*color)),
         ("m_Origin", Vec3(min(xs), min(ys), 0)),
         ("m_Size", Vec3(max(xs) - min(xs) + 1, max(ys) - min(ys) + 1, 1)),
         ("m_TileAnchor", Vec3(0.5, 0.5, 0)),
