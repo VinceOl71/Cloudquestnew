@@ -105,3 +105,9 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+.superpowers/
+
+# Verify harness build output
+Tools/Verify/**/bin/
+Tools/Verify/**/obj/
+Tools/Verify/.build/
