@@ -14,6 +14,9 @@ public class PlayerMovement : MonoBehaviour
     public float speed = 5f;
     public float jumpForce = 10f;
 
+    [Tooltip("Tick when the player art is drawn facing left, as the Warrior sheet is, so it gets mirrored to face the way it moves.")]
+    [SerializeField] private bool artFacesLeft = true;
+
     [Header("Jump feel")]
     [Tooltip("How long after walking off a ledge a jump still counts.")]
     [SerializeField] private float coyoteTime = 0.1f;
@@ -55,6 +58,9 @@ public class PlayerMovement : MonoBehaviour
         boxCollider = GetComponent<BoxCollider2D>();
 
         body.freezeRotation = true;
+
+        // Every level runs left to right, so start out looking that way
+        Face(1f);
     }
 
     private void Update()
@@ -78,7 +84,7 @@ public class PlayerMovement : MonoBehaviour
         // Flip sprite
         if (horizontal != 0)
         {
-            spriteRenderer.flipX = horizontal < 0;
+            Face(horizontal);
         }
 
         // Remember the press for a moment. Reading the press here rather than
@@ -149,6 +155,13 @@ public class PlayerMovement : MonoBehaviour
         {
             body.linearVelocity = new Vector2(body.linearVelocity.x, -maxFallSpeed);
         }
+    }
+
+    private void Face(float direction)
+    {
+        // flipX mirrors the art, so whether a direction needs it depends on
+        // which way the art was drawn
+        spriteRenderer.flipX = (direction < 0f) != artFacesLeft;
     }
 
     private void Jump()

@@ -3,326 +3,323 @@ guid: c68352d8b5e1e2043aa299dceff60242
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1200968702714467184
-    second: GandalfHardcore Warrior_0
+      213: 6100013720250794347
+    second: Warrior_Idle_0
   - first:
-      213: -8107059521577137157
-    second: GandalfHardcore Warrior_1
+      213: -5298335945278674698
+    second: Warrior_Idle_1
   - first:
-      213: 2954559315555517488
-    second: GandalfHardcore Warrior_2
+      213: -1673947876259814017
+    second: Warrior_Idle_2
   - first:
-      213: -4358118746175364167
-    second: GandalfHardcore Warrior_3
+      213: -6788152747807194317
+    second: Warrior_Idle_3
   - first:
-      213: -2435045446610221196
-    second: GandalfHardcore Warrior_4
+      213: 4925483706161932083
+    second: Warrior_Idle_4
   - first:
-      213: 3401023053298468400
-    second: GandalfHardcore Warrior_5
+      213: -2772074829017081999
+    second: Warrior_Walk_0
   - first:
-      213: 1794414914575969410
-    second: GandalfHardcore Warrior_6
+      213: -3040272896335563736
+    second: Warrior_Walk_1
   - first:
-      213: 3786341553670389828
-    second: GandalfHardcore Warrior_7
+      213: 8550043587627991092
+    second: Warrior_Walk_2
   - first:
-      213: -740271025307568506
-    second: GandalfHardcore Warrior_8
+      213: -3108847244509844812
+    second: Warrior_Walk_3
   - first:
-      213: 8391762383152179488
-    second: GandalfHardcore Warrior_9
+      213: 2320874925494872649
+    second: Warrior_Walk_4
   - first:
-      213: -1932645346761185599
-    second: GandalfHardcore Warrior_10
+      213: -2258494514646444024
+    second: Warrior_Walk_5
   - first:
-      213: 8666194204952251887
-    second: GandalfHardcore Warrior_11
+      213: -8741445434391682428
+    second: Warrior_Walk_6
   - first:
-      213: -9187862338539501813
-    second: GandalfHardcore Warrior_12
+      213: 408202018378296124
+    second: Warrior_Walk_7
   - first:
-      213: -8603183637447503982
-    second: GandalfHardcore Warrior_13
+      213: 4520305611125227154
+    second: Warrior_Run_0
   - first:
-      213: 8659784807260525658
-    second: GandalfHardcore Warrior_14
+      213: 80942729579034014
+    second: Warrior_Run_1
   - first:
-      213: 8389770195127694559
-    second: GandalfHardcore Warrior_15
+      213: 7220009209388255942
+    second: Warrior_Run_2
   - first:
-      213: -6343506852800607830
-    second: GandalfHardcore Warrior_16
+      213: -2673280242022172267
+    second: Warrior_Run_3
   - first:
-      213: 2429408632922574463
-    second: GandalfHardcore Warrior_17
+      213: -6067474578193506982
+    second: Warrior_Run_4
   - first:
-      213: 4864587858887090217
-    second: GandalfHardcore Warrior_18
+      213: 8753955470843205252
+    second: Warrior_Run_5
   - first:
-      213: -8871665630908247465
-    second: GandalfHardcore Warrior_19
+      213: 3496443702033716011
+    second: Warrior_Run_6
   - first:
-      213: 8504449979131323554
-    second: GandalfHardcore Warrior_20
+      213: -8143817402654160858
+    second: Warrior_Run_7
   - first:
-      213: 6198662608399944846
-    second: GandalfHardcore Warrior_21
+      213: 9878148982303459
+    second: Warrior_Run2_0
   - first:
-      213: 8081309252542654114
-    second: GandalfHardcore Warrior_22
+      213: -2461971895945907601
+    second: Warrior_Run2_1
   - first:
-      213: -9008058255223689080
-    second: GandalfHardcore Warrior_23
+      213: 1593297421498772537
+    second: Warrior_Run2_2
   - first:
-      213: -9162142699273307884
-    second: GandalfHardcore Warrior_24
+      213: 3125766708327660206
+    second: Warrior_Run2_3
   - first:
-      213: 7254594446935407036
-    second: GandalfHardcore Warrior_25
+      213: 1849413309259165434
+    second: Warrior_Run2_4
   - first:
-      213: 6288051880979547158
-    second: GandalfHardcore Warrior_26
+      213: 7038186610742625326
+    second: Warrior_Run2_5
   - first:
-      213: -5193404965779213152
-    second: GandalfHardcore Warrior_27
+      213: -5445854819698034619
+    second: Warrior_Run2_6
   - first:
-      213: -4866585558326126674
-    second: GandalfHardcore Warrior_28
+      213: -5620648316175210354
+    second: Warrior_Run2_7
   - first:
-      213: 400262215390440405
-    second: GandalfHardcore Warrior_29
+      213: -8602683379860983020
+    second: Warrior_Jump_0
   - first:
-      213: -8212025902952922711
-    second: GandalfHardcore Warrior_30
+      213: -2325202051314989715
+    second: Warrior_Jump_1
   - first:
-      213: 6811899739364991368
-    second: GandalfHardcore Warrior_31
+      213: 1871895418211184608
+    second: Warrior_Jump_2
   - first:
-      213: -2410737468255698524
-    second: GandalfHardcore Warrior_32
+      213: 4695317059004411710
+    second: Warrior_Jump_3
   - first:
-      213: -804459495514811353
-    second: GandalfHardcore Warrior_33
+      213: -780015003922443734
+    second: Warrior_Fall_0
   - first:
-      213: 6321373589100997715
-    second: GandalfHardcore Warrior_34
+      213: -643686529766164255
+    second: Warrior_Fall_1
   - first:
-      213: -5959403230481696757
-    second: GandalfHardcore Warrior_35
+      213: 6016899166191310909
+    second: Warrior_Fall_2
   - first:
-      213: -3089846417842384625
-    second: GandalfHardcore Warrior_36
+      213: 4066703907984054914
+    second: Warrior_Fall_3
   - first:
-      213: 2214713903783251497
-    second: GandalfHardcore Warrior_37
+      213: -3585449675482187676
+    second: Warrior_Rest_0
   - first:
-      213: 7056861216844909502
-    second: GandalfHardcore Warrior_38
+      213: 1025240978527163175
+    second: Warrior_Rest_1
   - first:
-      213: -356110533230414351
-    second: GandalfHardcore Warrior_39
+      213: -7027490081722929173
+    second: Warrior_Rest_2
   - first:
-      213: -295098689089055254
-    second: GandalfHardcore Warrior_40
+      213: 8707853482390658588
+    second: Warrior_Rest_3
   - first:
-      213: -691344357057151719
-    second: GandalfHardcore Warrior_41
+      213: -3412208923520210487
+    second: Warrior_Sword_Idle_0
   - first:
-      213: 5255627271000547651
-    second: GandalfHardcore Warrior_42
+      213: 4206229364793576893
+    second: Warrior_Sword_Idle_1
   - first:
-      213: 7980526468640148862
-    second: GandalfHardcore Warrior_43
+      213: -3442415340441595199
+    second: Warrior_Sword_Idle_2
   - first:
-      213: -4710335380164971461
-    second: GandalfHardcore Warrior_44
+      213: 6715111519846614199
+    second: Warrior_Sword_Idle_3
   - first:
-      213: 7178719822067818435
-    second: GandalfHardcore Warrior_45
+      213: 803817996664529564
+    second: Warrior_Sword_Idle_4
   - first:
-      213: 7801247911786165345
-    second: GandalfHardcore Warrior_46
+      213: 4449034177623420051
+    second: Warrior_Sword_Walk_0
   - first:
-      213: 206201075776536256
-    second: GandalfHardcore Warrior_47
+      213: -1967911545889529425
+    second: Warrior_Sword_Walk_1
   - first:
-      213: 6813130029958769287
-    second: GandalfHardcore Warrior_48
+      213: -8426887089546115571
+    second: Warrior_Sword_Walk_2
   - first:
-      213: -178875130173805397
-    second: GandalfHardcore Warrior_49
+      213: 5768500752037366125
+    second: Warrior_Sword_Walk_3
   - first:
-      213: 5514712420812490318
-    second: GandalfHardcore Warrior_50
+      213: 2920292091605431816
+    second: Warrior_Sword_Walk_4
   - first:
-      213: 4136799494968311350
-    second: GandalfHardcore Warrior_51
+      213: -1354733336939468295
+    second: Warrior_Sword_Walk_5
   - first:
-      213: -1870709076567167083
-    second: GandalfHardcore Warrior_52
+      213: -6156911739140361490
+    second: Warrior_Sword_Walk_6
   - first:
-      213: 144514907257532845
-    second: GandalfHardcore Warrior_53
+      213: 6454540328118546955
+    second: Warrior_Sword_Walk_7
   - first:
-      213: -3121859036897212637
-    second: GandalfHardcore Warrior_54
+      213: 2084669550352855156
+    second: Warrior_Sword_Run_0
   - first:
-      213: 7169513418014127072
-    second: GandalfHardcore Warrior_55
+      213: -1830330777978722171
+    second: Warrior_Sword_Run_1
   - first:
-      213: -3050652462326266839
-    second: GandalfHardcore Warrior_56
+      213: 5911106235796675810
+    second: Warrior_Sword_Run_2
   - first:
-      213: 810520698907403698
-    second: GandalfHardcore Warrior_57
+      213: 5674620096016012409
+    second: Warrior_Sword_Run_3
   - first:
-      213: 8128402406822005491
-    second: GandalfHardcore Warrior_58
+      213: 229787585537234279
+    second: Warrior_Sword_Run_4
   - first:
-      213: -5635958403438801722
-    second: GandalfHardcore Warrior_59
+      213: -7268371076853493963
+    second: Warrior_Sword_Run_5
   - first:
-      213: 732576927522611088
-    second: GandalfHardcore Warrior_60
+      213: 4413557955608137887
+    second: Warrior_Sword_Run_6
   - first:
-      213: -6686251567103171022
-    second: GandalfHardcore Warrior_61
+      213: 1512350947373576762
+    second: Warrior_Sword_Run_7
   - first:
-      213: 830485551870188591
-    second: GandalfHardcore Warrior_62
+      213: -7386155363168820738
+    second: Warrior_Sword_Run2_0
   - first:
-      213: 1234665317902890773
-    second: GandalfHardcore Warrior_63
+      213: 1702329339971343916
+    second: Warrior_Sword_Run2_1
   - first:
-      213: 5330340204158408966
-    second: GandalfHardcore Warrior_64
+      213: -7505720237769420827
+    second: Warrior_Sword_Run2_2
   - first:
-      213: 375869901646100901
-    second: GandalfHardcore Warrior_65
+      213: -1809331890071189655
+    second: Warrior_Sword_Run2_3
   - first:
-      213: 4485536030920092042
-    second: GandalfHardcore Warrior_66
+      213: -8370409092141621168
+    second: Warrior_Sword_Run2_4
   - first:
-      213: 6892424279689278344
-    second: GandalfHardcore Warrior_67
+      213: 916874613606078292
+    second: Warrior_Sword_Run2_5
   - first:
-      213: 5219625111303230852
-    second: GandalfHardcore Warrior_68
+      213: -2158739047813108816
+    second: Warrior_Sword_Run2_6
   - first:
-      213: 8432638146064103195
-    second: GandalfHardcore Warrior_69
+      213: 1964499544663500589
+    second: Warrior_Sword_Run2_7
   - first:
-      213: 8649226139176700888
-    second: GandalfHardcore Warrior_70
+      213: 2284313958127574642
+    second: Warrior_Sword_Jump_0
   - first:
-      213: 6184169520334786329
-    second: GandalfHardcore Warrior_71
+      213: -4114256220071362999
+    second: Warrior_Sword_Jump_1
   - first:
-      213: -3195066182319551788
-    second: GandalfHardcore Warrior_72
+      213: 5493958794581992087
+    second: Warrior_Sword_Jump_2
   - first:
-      213: 5750882045134975148
-    second: GandalfHardcore Warrior_73
+      213: 7473371509095208884
+    second: Warrior_Sword_Jump_3
   - first:
-      213: -8107355505168539189
-    second: GandalfHardcore Warrior_74
+      213: 8715922631585639119
+    second: Warrior_Sword_Fall_0
   - first:
-      213: -4778054922748260796
-    second: GandalfHardcore Warrior_75
+      213: -4451845443884174769
+    second: Warrior_Sword_Fall_1
   - first:
-      213: -4854924974035893536
-    second: GandalfHardcore Warrior_76
+      213: -1298639533725859657
+    second: Warrior_Sword_Fall_2
   - first:
-      213: 3886140289695924643
-    second: GandalfHardcore Warrior_77
+      213: 6243202579774535969
+    second: Warrior_Sword_Fall_3
   - first:
-      213: -7505821966113044454
-    second: GandalfHardcore Warrior_78
+      213: 8429886994460242748
+    second: Warrior_Sword_Rest_0
   - first:
-      213: 3438664359239510153
-    second: GandalfHardcore Warrior_79
+      213: 8455154379885910708
+    second: Warrior_Sword_Rest_1
   - first:
-      213: 6729834329515824932
-    second: GandalfHardcore Warrior_80
+      213: 389277884401034773
+    second: Warrior_Sword_Rest_2
   - first:
-      213: 6338578583915836495
-    second: GandalfHardcore Warrior_81
+      213: 5858152883282781743
+    second: Warrior_Sword_Rest_3
   - first:
-      213: 1512393718968820779
-    second: GandalfHardcore Warrior_82
+      213: -3026827667155853900
+    second: Warrior_Attack_0
   - first:
-      213: 354859538642780803
-    second: GandalfHardcore Warrior_83
+      213: 1596364374938283639
+    second: Warrior_Attack_1
   - first:
-      213: 8554940736283504620
-    second: GandalfHardcore Warrior_84
+      213: 5800613196806929192
+    second: Warrior_Attack_2
   - first:
-      213: 422292978957899493
-    second: GandalfHardcore Warrior_85
+      213: -1046885350216154924
+    second: Warrior_Attack_3
   - first:
-      213: 2202277415990497235
-    second: GandalfHardcore Warrior_86
+      213: 7572074561426475109
+    second: Warrior_Attack_4
   - first:
-      213: 8152545268850789233
-    second: GandalfHardcore Warrior_87
+      213: 1584596109937954351
+    second: Warrior_Attack_5
   - first:
-      213: -4880849091822669442
-    second: GandalfHardcore Warrior_88
+      213: 5147027762984141698
+    second: Warrior_Death_0
   - first:
-      213: -5183276244839597728
-    second: GandalfHardcore Warrior_89
+      213: -2130465285208676425
+    second: Warrior_Death_1
   - first:
-      213: -4726013532960391127
-    second: GandalfHardcore Warrior_90
+      213: -5599391589480239806
+    second: Warrior_Death_2
   - first:
-      213: 82421690447531382
-    second: GandalfHardcore Warrior_91
+      213: -616852644896081997
+    second: Warrior_Death_3
   - first:
-      213: -222254855772577943
-    second: GandalfHardcore Warrior_92
+      213: -8845699964810180427
+    second: Warrior_Death_4
   - first:
-      213: 2300640191258024372
-    second: GandalfHardcore Warrior_93
+      213: -746175155555979977
+    second: Warrior_Death_5
   - first:
-      213: -8086679830202640030
-    second: GandalfHardcore Warrior_94
+      213: 4568479475596570019
+    second: Warrior_Death_6
   - first:
-      213: 5112852976828969558
-    second: GandalfHardcore Warrior_95
+      213: 6268521873370681116
+    second: Warrior_Death_7
   - first:
-      213: -1958005654433922224
-    second: GandalfHardcore Warrior_96
+      213: 1064035284538927536
+    second: Warrior_Sword_Death_0
   - first:
-      213: 3151844434786730323
-    second: GandalfHardcore Warrior_97
+      213: 5112413770861680067
+    second: Warrior_Sword_Death_1
   - first:
-      213: -7034006508523890059
-    second: GandalfHardcore Warrior_98
+      213: 2987881759393249393
+    second: Warrior_Sword_Death_2
   - first:
-      213: -1362090654503110537
-    second: GandalfHardcore Warrior_99
+      213: -8173821289095816072
+    second: Warrior_Sword_Death_3
   - first:
-      213: -4293599831508213766
-    second: GandalfHardcore Warrior_100
+      213: -8517438789755583991
+    second: Warrior_Sword_Death_4
   - first:
-      213: -2817675523075747823
-    second: GandalfHardcore Warrior_101
+      213: 5618228161041167358
+    second: Warrior_Sword_Death_5
   - first:
-      213: -9073393933634631723
-    second: GandalfHardcore Warrior_102
+      213: 3663768964792129493
+    second: Warrior_Sword_Death_6
   - first:
-      213: 5383729318300933912
-    second: GandalfHardcore Warrior_103
+      213: -7300085553220704558
+    second: Warrior_Sword_Death_7
   - first:
-      213: -1092744766677285538
-    second: GandalfHardcore Warrior_104
+      213: -3054034974286738715
+    second: Warrior_Sword_Death_8
   - first:
-      213: 7203124415258132120
-    second: GandalfHardcore Warrior_105
-  - first:
-      213: 7002044307055573042
-    second: GandalfHardcore Warrior_106
+      213: -8559799896199886315
+    second: Warrior_Sword_Death_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -355,7 +352,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -367,9 +364,9 @@ TextureImporter:
   spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
-  alignment: 0
-  spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  alignment: 9
+  spritePivot: {x: 0.515625, y: 0.359375}
+  spritePixelsToUnits: 67
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -393,7 +390,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -406,7 +403,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -418,2355 +415,2333 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_0
+      name: Warrior_Idle_0
       rect:
         serializedVersion: 2
-        x: 31
-        y: 1023
-        width: 20
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 1024
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 07358af0ca2baa010800000000000000
-      internalID: 1200968702714467184
+      spriteID: b61ce88c82a97a450800000000000000
+      internalID: 6100013720250794347
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_1
+      name: Warrior_Idle_1
       rect:
         serializedVersion: 2
-        x: 111
-        y: 1023
-        width: 20
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 1024
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bfb42737150fd7f80800000000000000
-      internalID: -8107059521577137157
+      spriteID: 6f82bf097878876b0800000000000000
+      internalID: -5298335945278674698
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_2
+      name: Warrior_Idle_2
       rect:
         serializedVersion: 2
-        x: 191
-        y: 1023
-        width: 20
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 1024
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 03402872b04b00920800000000000000
-      internalID: 2954559315555517488
+      spriteID: f75a3078641f4c8e0800000000000000
+      internalID: -1673947876259814017
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_3
+      name: Warrior_Idle_3
       rect:
         serializedVersion: 2
-        x: 271
-        y: 1023
-        width: 20
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 1024
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9b32f35371ad483c0800000000000000
-      internalID: -4358118746175364167
+      spriteID: 3334cd18a03abc1a0800000000000000
+      internalID: -6788152747807194317
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_4
+      name: Warrior_Idle_4
       rect:
         serializedVersion: 2
-        x: 351
-        y: 1023
-        width: 20
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 1024
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4778dd6511bf43ed0800000000000000
-      internalID: -2435045446610221196
+      spriteID: 337a1cc9555da5440800000000000000
+      internalID: 4925483706161932083
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_5
+      name: Warrior_Walk_0
       rect:
         serializedVersion: 2
-        x: 31
-        y: 959
-        width: 21
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 03605c4927cd23f20800000000000000
-      internalID: 3401023053298468400
+      spriteID: 17792ad41ac9789d0800000000000000
+      internalID: -2772074829017081999
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_6
+      name: Warrior_Walk_1
       rect:
         serializedVersion: 2
-        x: 112
-        y: 959
-        width: 19
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 28ca6fa8bda07e810800000000000000
-      internalID: 1794414914575969410
+      spriteID: 824bba9a8e7cec5d0800000000000000
+      internalID: -3040272896335563736
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_7
+      name: Warrior_Walk_2
       rect:
         serializedVersion: 2
-        x: 193
-        y: 959
-        width: 17
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 44003d80599cb8430800000000000000
-      internalID: 3786341553670389828
+      spriteID: 4304ca6c75bd7a670800000000000000
+      internalID: 8550043587627991092
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_8
+      name: Warrior_Walk_3
       rect:
         serializedVersion: 2
-        x: 272
-        y: 959
-        width: 19
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6863703bc670ab5f0800000000000000
-      internalID: -740271025307568506
+      spriteID: 4bae90a07e72bd4d0800000000000000
+      internalID: -3108847244509844812
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_9
+      name: Warrior_Walk_4
       rect:
         serializedVersion: 2
-        x: 351
-        y: 959
-        width: 21
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 029654f0d67857470800000000000000
-      internalID: 8391762383152179488
+      spriteID: 94aab3eb277653020800000000000000
+      internalID: 2320874925494872649
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_10
+      name: Warrior_Walk_5
       rect:
         serializedVersion: 2
-        x: 432
-        y: 959
-        width: 19
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1c6ec75fb4ddd25e0800000000000000
-      internalID: -1932645346761185599
+      spriteID: 8089457743738a0e0800000000000000
+      internalID: -2258494514646444024
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_11
+      name: Warrior_Walk_6
       rect:
         serializedVersion: 2
-        x: 512
-        y: 959
-        width: 18
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fed4ab4c6b1844870800000000000000
-      internalID: 8666194204952251887
+      spriteID: 482af9b01b520b680800000000000000
+      internalID: -8741445434391682428
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_12
+      name: Warrior_Walk_7
       rect:
         serializedVersion: 2
-        x: 592
-        y: 959
-        width: 19
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 960
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b07c92ae1e72e7080800000000000000
-      internalID: -9187862338539501813
+      spriteID: c3b290ea2993aa500800000000000000
+      internalID: 408202018378296124
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_13
+      name: Warrior_Run_0
       rect:
         serializedVersion: 2
-        x: 28
-        y: 895
-        width: 26
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 29f0d78301a5b9880800000000000000
-      internalID: -8603183637447503982
+      spriteID: 29ef253f00a5bbe30800000000000000
+      internalID: 4520305611125227154
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_14
+      name: Warrior_Run_1
       rect:
         serializedVersion: 2
-        x: 110
-        y: 895
-        width: 23
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a549614966cbd2870800000000000000
-      internalID: 8659784807260525658
+      spriteID: e9575b3dbf09f1100800000000000000
+      internalID: 80942729579034014
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_15
+      name: Warrior_Run_2
       rect:
         serializedVersion: 2
-        x: 191
-        y: 895
-        width: 21
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fd4feb3aa837e6470800000000000000
-      internalID: 8389770195127694559
+      spriteID: 6cac2a86f10a23460800000000000000
+      internalID: 7220009209388255942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_16
+      name: Warrior_Run_3
       rect:
         serializedVersion: 2
-        x: 269
-        y: 895
-        width: 22
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aa94090702657f7a0800000000000000
-      internalID: -6343506852800607830
+      spriteID: 599b23598c996ead0800000000000000
+      internalID: -2673280242022172267
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_17
+      name: Warrior_Run_4
       rect:
         serializedVersion: 2
-        x: 348
-        y: 895
-        width: 24
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f7e0e93b74ef6b120800000000000000
-      internalID: 2429408632922574463
+      spriteID: a5d101b94000ccba0800000000000000
+      internalID: -6067474578193506982
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_18
+      name: Warrior_Run_5
       rect:
         serializedVersion: 2
-        x: 430
-        y: 895
-        width: 20
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 920a4ab42ec728340800000000000000
-      internalID: 4864587858887090217
+      spriteID: 486523bce1c4c7970800000000000000
+      internalID: 8753955470843205252
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_19
+      name: Warrior_Run_6
       rect:
         serializedVersion: 2
-        x: 511
-        y: 895
-        width: 19
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7521cafdc1381e480800000000000000
-      internalID: -8871665630908247465
+      spriteID: b231fd4a50dd58030800000000000000
+      internalID: 3496443702033716011
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_20
+      name: Warrior_Run_7
       rect:
         serializedVersion: 2
-        x: 591
-        y: 895
-        width: 20
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 896
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2a463309230e50670800000000000000
-      internalID: 8504449979131323554
+      spriteID: 628872758395bfe80800000000000000
+      internalID: -8143817402654160858
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_21
+      name: Warrior_Run2_0
       rect:
         serializedVersion: 2
-        x: 31
-        y: 831
-        width: 18
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e8ccc28ecc2160650800000000000000
-      internalID: 6198662608399944846
+      spriteID: 3eae029cf18132000800000000000000
+      internalID: 9878148982303459
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_22
+      name: Warrior_Run2_1
       rect:
         serializedVersion: 2
-        x: 111
-        y: 831
-        width: 19
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2a6e1e5d2f3962070800000000000000
-      internalID: 8081309252542654114
+      spriteID: f62362fca9155ddd0800000000000000
+      internalID: -2461971895945907601
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_23
+      name: Warrior_Run2_2
       rect:
         serializedVersion: 2
-        x: 191
-        y: 831
-        width: 19
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 880fd5d5eb2fcf280800000000000000
-      internalID: -9008058255223689080
+      spriteID: 93ceafd20978c1610800000000000000
+      internalID: 1593297421498772537
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_24
+      name: Warrior_Run2_3
       rect:
         serializedVersion: 2
-        x: 268
-        y: 831
-        width: 24
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 419306412c789d080800000000000000
-      internalID: -9162142699273307884
+      spriteID: eaabc9c9244f06b20800000000000000
+      internalID: 3125766708327660206
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_25
+      name: Warrior_Run2_4
       rect:
         serializedVersion: 2
-        x: 350
-        y: 831
-        width: 20
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cb93b17863f7da460800000000000000
-      internalID: 7254594446935407036
+      spriteID: afea54d2b9f6aa910800000000000000
+      internalID: 1849413309259165434
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_26
+      name: Warrior_Run2_5
       rect:
         serializedVersion: 2
-        x: 433
-        y: 831
-        width: 17
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6144307ced5a34750800000000000000
-      internalID: 6288051880979547158
+      spriteID: e24893cbe69aca160800000000000000
+      internalID: 7038186610742625326
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_27
+      name: Warrior_Run2_6
       rect:
         serializedVersion: 2
-        x: 510
-        y: 831
-        width: 21
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0a4faff03b15de7b0800000000000000
-      internalID: -5193404965779213152
+      spriteID: 548bc8515ef6c64b0800000000000000
+      internalID: -5445854819698034619
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_28
+      name: Warrior_Run2_7
       rect:
         serializedVersion: 2
-        x: 588
-        y: 831
-        width: 25
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 832
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ea7dcee083a667cb0800000000000000
-      internalID: -4866585558326126674
+      spriteID: e88aafac2227ff1b0800000000000000
+      internalID: -5620648316175210354
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_29
+      name: Warrior_Jump_0
       rect:
         serializedVersion: 2
-        x: 28
+        x: 0
         y: 768
-        width: 22
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5dbab5d3d540e8500800000000000000
-      internalID: 400262215390440405
+      spriteID: 413ba348b012d9880800000000000000
+      internalID: -8602683379860983020
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_30
+      name: Warrior_Jump_1
       rect:
         serializedVersion: 2
-        x: 108
+        x: 80
         y: 768
-        width: 23
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9a14f2053f5090e80800000000000000
-      internalID: -8212025902952922711
+      spriteID: d654c54cd093bbfd0800000000000000
+      internalID: -2325202051314989715
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_31
+      name: Warrior_Jump_2
       rect:
         serializedVersion: 2
-        x: 188
+        x: 160
         y: 768
-        width: 23
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8812d62d8bab88e50800000000000000
-      internalID: 6811899739364991368
+      spriteID: 0efa82317fe4af910800000000000000
+      internalID: 1871895418211184608
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_32
+      name: Warrior_Jump_3
       rect:
         serializedVersion: 2
-        x: 268
+        x: 240
         y: 768
-        width: 22
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4a105e59b075b8ed0800000000000000
-      internalID: -2410737468255698524
+      spriteID: e3f2ac10dfd192140800000000000000
+      internalID: 4695317059004411710
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_33
+      name: Warrior_Fall_0
       rect:
         serializedVersion: 2
-        x: 26
+        x: 0
         y: 704
-        width: 26
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 72456add95cf5d4f0800000000000000
-      internalID: -804459495514811353
+      spriteID: a225ab39c74dc25f0800000000000000
+      internalID: -780015003922443734
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_34
+      name: Warrior_Fall_1
       rect:
         serializedVersion: 2
-        x: 106
+        x: 80
         y: 704
-        width: 26
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 35ca6e689c70ab750800000000000000
-      internalID: 6321373589100997715
+      spriteID: 1e87596f28a2117f0800000000000000
+      internalID: -643686529766164255
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_35
+      name: Warrior_Fall_2
       rect:
         serializedVersion: 2
-        x: 187
+        x: 160
         y: 704
-        width: 25
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b08b2dd0652fb4da0800000000000000
-      internalID: -5959403230481696757
+      spriteID: d385d2aa9e1508350800000000000000
+      internalID: 6016899166191310909
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_36
+      name: Warrior_Fall_3
       rect:
         serializedVersion: 2
-        x: 267
+        x: 240
         y: 704
-        width: 25
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f01ddfdbd09ae15d0800000000000000
-      internalID: -3089846417842384625
+      spriteID: 28a151278a5df6830800000000000000
+      internalID: 4066703907984054914
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_37
+      name: Warrior_Rest_0
       rect:
         serializedVersion: 2
-        x: 18
-        y: 639
-        width: 44
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 640
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 92e8e1abf8e3cbe10800000000000000
-      internalID: 2214713903783251497
+      spriteID: 46838d4448ced3ec0800000000000000
+      internalID: -3585449675482187676
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_38
+      name: Warrior_Rest_1
       rect:
         serializedVersion: 2
-        x: 98
-        y: 639
-        width: 46
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 640
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ebb854b43e10fe160800000000000000
-      internalID: 7056861216844909502
+      spriteID: 723194eec336a3e00800000000000000
+      internalID: 1025240978527163175
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_39
+      name: Warrior_Rest_2
       rect:
         serializedVersion: 2
-        x: 178
-        y: 639
-        width: 48
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 640
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1f5b6065b57de0bf0800000000000000
-      internalID: -356110533230414351
+      spriteID: befe2500107597e90800000000000000
+      internalID: -7027490081722929173
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_40
+      name: Warrior_Rest_3
       rect:
         serializedVersion: 2
-        x: 258
-        y: 639
-        width: 50
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 640
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ae5d9274e4997ebf0800000000000000
-      internalID: -295098689089055254
+      spriteID: c1e1b062b9288d870800000000000000
+      internalID: 8707853482390658588
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_41
+      name: Warrior_Sword_Idle_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 575
-        width: 25
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 576
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 91d332c58f9d766f0800000000000000
-      internalID: -691344357057151719
+      spriteID: 9c9e82e001665a0d0800000000000000
+      internalID: -3412208923520210487
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_42
+      name: Warrior_Sword_Idle_1
       rect:
         serializedVersion: 2
-        x: 106
-        y: 575
-        width: 25
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 576
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 341e7df482dbfe840800000000000000
-      internalID: 5255627271000547651
+      spriteID: dbd865c52578f5a30800000000000000
+      internalID: 4206229364793576893
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_43
+      name: Warrior_Sword_Idle_2
       rect:
         serializedVersion: 2
-        x: 186
-        y: 575
-        width: 25
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 576
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e7d06e36a8680ce60800000000000000
-      internalID: 7980526468640148862
+      spriteID: 1c29f9f8c751a30d0800000000000000
+      internalID: -3442415340441595199
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_44
+      name: Warrior_Sword_Idle_3
       rect:
         serializedVersion: 2
-        x: 266
-        y: 575
-        width: 25
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 576
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b34ff4c9de681aeb0800000000000000
-      internalID: -4710335380164971461
+      spriteID: 7b4479f595ed03d50800000000000000
+      internalID: 6715111519846614199
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_45
+      name: Warrior_Sword_Idle_4
       rect:
         serializedVersion: 2
-        x: 346
-        y: 575
-        width: 25
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 576
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3cf5868c4afef9360800000000000000
-      internalID: 7178719822067818435
+      spriteID: c92614b853cb72b00800000000000000
+      internalID: 803817996664529564
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_46
+      name: Warrior_Sword_Walk_0
       rect:
         serializedVersion: 2
-        x: 23
-        y: 511
-        width: 29
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 164b5ca94a9934c60800000000000000
-      internalID: 7801247911786165345
+      spriteID: 39ce0d633052ebd30800000000000000
+      internalID: 4449034177623420051
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_47
+      name: Warrior_Sword_Walk_1
       rect:
         serializedVersion: 2
-        x: 104
-        y: 511
-        width: 27
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0ceb6f139c29cd200800000000000000
-      internalID: 206201075776536256
+      spriteID: fa16ddd10e290b4e0800000000000000
+      internalID: -1967911545889529425
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_48
+      name: Warrior_Sword_Walk_2
       rect:
         serializedVersion: 2
-        x: 184
-        y: 511
-        width: 26
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 78a2d3c2aa91d8e50800000000000000
-      internalID: 6813130029958769287
+      spriteID: d064741f6dead0b80800000000000000
+      internalID: -8426887089546115571
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_49
+      name: Warrior_Sword_Walk_3
       rect:
         serializedVersion: 2
-        x: 267
-        y: 511
-        width: 24
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: baca6de4402848df0800000000000000
-      internalID: -178875130173805397
+      spriteID: d69c2c30fd4dd0050800000000000000
+      internalID: 5768500752037366125
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_50
+      name: Warrior_Sword_Walk_4
       rect:
         serializedVersion: 2
-        x: 348
-        y: 511
-        width: 24
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e4686f08ab1388c40800000000000000
-      internalID: 5514712420812490318
+      spriteID: 80636885f26f68820800000000000000
+      internalID: 2920292091605431816
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_51
+      name: Warrior_Sword_Walk_5
       rect:
         serializedVersion: 2
-        x: 427
-        y: 511
-        width: 24
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 63ef994193dd86930800000000000000
-      internalID: 4136799494968311350
+      spriteID: 9f9e75e2535033de0800000000000000
+      internalID: -1354733336939468295
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_52
+      name: Warrior_Sword_Walk_6
       rect:
         serializedVersion: 2
-        x: 506
-        y: 511
-        width: 24
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 59f6d1d9108e906e0800000000000000
-      internalID: -1870709076567167083
+      spriteID: ee23b1bd4614e8aa0800000000000000
+      internalID: -6156911739140361490
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_53
+      name: Warrior_Sword_Walk_7
       rect:
         serializedVersion: 2
-        x: 584
-        y: 511
-        width: 27
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 512
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: da175dfda8b610200800000000000000
-      internalID: 144514907257532845
+      spriteID: b0270f51b32239950800000000000000
+      internalID: 6454540328118546955
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_54
+      name: Warrior_Sword_Run_0
       rect:
         serializedVersion: 2
-        x: 17
-        y: 447
-        width: 37
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 32706ea0fbdeca4d0800000000000000
-      internalID: -3121859036897212637
+      spriteID: 470fad639eb3eec10800000000000000
+      internalID: 2084669550352855156
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_55
+      name: Warrior_Sword_Run_1
       rect:
         serializedVersion: 2
-        x: 100
-        y: 447
-        width: 33
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0e3f02dc77a3f7360800000000000000
-      internalID: 7169513418014127072
+      spriteID: 5882d1ddadb5996e0800000000000000
+      internalID: -1830330777978722171
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_56
+      name: Warrior_Sword_Run_2
       rect:
         serializedVersion: 2
-        x: 182
-        y: 447
-        width: 30
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9244fd1afb7e9a5d0800000000000000
-      internalID: -3050652462326266839
+      spriteID: 2ecd1469dc7780250800000000000000
+      internalID: 5911106235796675810
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_57
+      name: Warrior_Sword_Run_3
       rect:
         serializedVersion: 2
-        x: 265
-        y: 447
-        width: 26
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2b52a75084c8f3b00800000000000000
-      internalID: 810520698907403698
+      spriteID: 974d35279ec40ce40800000000000000
+      internalID: 5674620096016012409
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_58
+      name: Warrior_Sword_Run_4
       rect:
         serializedVersion: 2
-        x: 347
-        y: 447
-        width: 25
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3fa4e024ce2edc070800000000000000
-      internalID: 8128402406822005491
+      spriteID: 765ddb1779e503300800000000000000
+      internalID: 229787585537234279
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_59
+      name: Warrior_Sword_Run_5
       rect:
         serializedVersion: 2
-        x: 425
-        y: 447
-        width: 25
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6cc072251bd09c1b0800000000000000
-      internalID: -5635958403438801722
+      spriteID: 53f8c6cd30f812b90800000000000000
+      internalID: -7268371076853493963
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_60
+      name: Warrior_Sword_Run_6
       rect:
         serializedVersion: 2
-        x: 504
-        y: 447
-        width: 26
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 09fd1af85d2aa2a00800000000000000
-      internalID: 732576927522611088
+      spriteID: f905f9b939b104d30800000000000000
+      internalID: 4413557955608137887
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_61
+      name: Warrior_Sword_Run_7
       rect:
         serializedVersion: 2
-        x: 578
-        y: 447
-        width: 33
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 448
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 236aaefff99a533a0800000000000000
-      internalID: -6686251567103171022
+      spriteID: a327de18c23fcf410800000000000000
+      internalID: 1512350947373576762
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_62
+      name: Warrior_Sword_Run2_0
       rect:
         serializedVersion: 2
-        x: 19
-        y: 383
-        width: 30
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f2c1156953a768b00800000000000000
-      internalID: 830485551870188591
+      spriteID: ef1e97aa4da1f7990800000000000000
+      internalID: -7386155363168820738
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_63
+      name: Warrior_Sword_Run2_1
       rect:
         serializedVersion: 2
-        x: 105
-        y: 383
-        width: 25
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 517b81aa099622110800000000000000
-      internalID: 1234665317902890773
+      spriteID: c2697bfe383ef9710800000000000000
+      internalID: 1702329339971343916
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_64
+      name: Warrior_Sword_Run2_2
       rect:
         serializedVersion: 2
-        x: 186
-        y: 383
-        width: 24
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 60958d0ac2c29f940800000000000000
-      internalID: 5330340204158408966
+      spriteID: 5ef0b44f53356d790800000000000000
+      internalID: -7505720237769420827
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_65
+      name: Warrior_Sword_Run2_3
       rect:
         serializedVersion: 2
-        x: 268
-        y: 383
-        width: 24
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5a970612fab573500800000000000000
-      internalID: 375869901646100901
+      spriteID: 96745837b36f3e6e0800000000000000
+      internalID: -1809331890071189655
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_66
+      name: Warrior_Sword_Run2_4
       rect:
         serializedVersion: 2
-        x: 346
-        y: 383
-        width: 24
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a8925363143df3e30800000000000000
-      internalID: 4485536030920092042
+      spriteID: 050e23e674556db80800000000000000
+      internalID: -8370409092141621168
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_67
+      name: Warrior_Sword_Run2_5
       rect:
         serializedVersion: 2
-        x: 423
-        y: 383
-        width: 27
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 88338206d5fc6af50800000000000000
-      internalID: 6892424279689278344
+      spriteID: 457509f6a9469bc00800000000000000
+      internalID: 916874613606078292
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_68
+      name: Warrior_Sword_Run2_6
       rect:
         serializedVersion: 2
-        x: 501
-        y: 383
-        width: 30
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 48510fb4265df6840800000000000000
-      internalID: 5219625111303230852
+      spriteID: 0bba554064e9a02e0800000000000000
+      internalID: -2158739047813108816
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_69
+      name: Warrior_Sword_Run2_7
       rect:
         serializedVersion: 2
-        x: 578
-        y: 383
-        width: 35
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 384
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b173f8f37bfb60570800000000000000
-      internalID: 8432638146064103195
+      spriteID: d27a5117ded434b10800000000000000
+      internalID: 1964499544663500589
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_70
+      name: Warrior_Sword_Jump_0
       rect:
         serializedVersion: 2
-        x: 27
+        x: 0
         y: 320
-        width: 23
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8db86a71959380870800000000000000
-      internalID: 8649226139176700888
+      spriteID: 27e19ad217383bf10800000000000000
+      internalID: 2284313958127574642
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_71
+      name: Warrior_Sword_Jump_1
       rect:
         serializedVersion: 2
-        x: 107
+        x: 80
         y: 320
-        width: 24
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 91f4a52e96592d550800000000000000
-      internalID: 6184169520334786329
+      spriteID: 94e74bf14c937e6c0800000000000000
+      internalID: -4114256220071362999
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_72
+      name: Warrior_Sword_Jump_2
       rect:
         serializedVersion: 2
-        x: 187
+        x: 160
         y: 320
-        width: 24
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4dacaf04c38d8a3d0800000000000000
-      internalID: -3195066182319551788
+      spriteID: 79261b95a667e3c40800000000000000
+      internalID: 5493958794581992087
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_73
+      name: Warrior_Sword_Jump_3
       rect:
         serializedVersion: 2
-        x: 267
+        x: 240
         y: 320
-        width: 23
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ca0317520cc3fcf40800000000000000
-      internalID: 5750882045134975148
+      spriteID: 4b7152abacfb6b760800000000000000
+      internalID: 7473371509095208884
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_74
+      name: Warrior_Sword_Fall_0
       rect:
         serializedVersion: 2
-        x: 26
+        x: 0
         y: 256
-        width: 34
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bc12f966f13ec7f80800000000000000
-      internalID: -8107355505168539189
+      spriteID: fca2379547d25f870800000000000000
+      internalID: 8715922631585639119
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_75
+      name: Warrior_Sword_Fall_1
       rect:
         serializedVersion: 2
-        x: 106
+        x: 80
         y: 256
-        width: 34
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 44e884cec50f0bdb0800000000000000
-      internalID: -4778054922748260796
+      spriteID: f42b75ad72ed732c0800000000000000
+      internalID: -4451845443884174769
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_76
+      name: Warrior_Sword_Fall_2
       rect:
         serializedVersion: 2
-        x: 187
+        x: 160
         y: 256
-        width: 33
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0e20b676577df9cb0800000000000000
-      internalID: -4854924974035893536
+      spriteID: 7b0cdfc793e4afde0800000000000000
+      internalID: -1298639533725859657
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_77
+      name: Warrior_Sword_Fall_3
       rect:
         serializedVersion: 2
-        x: 267
+        x: 240
         y: 256
-        width: 33
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3a1c8aaf0085ee530800000000000000
-      internalID: 3886140289695924643
+      spriteID: 129734c1baf44a650800000000000000
+      internalID: 6243202579774535969
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_78
+      name: Warrior_Sword_Rest_0
       rect:
         serializedVersion: 2
-        x: 18
-        y: 191
-        width: 44
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 192
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a18028a70b6f5d790800000000000000
-      internalID: -7505821966113044454
+      spriteID: c33fc79de89fcf470800000000000000
+      internalID: 8429886994460242748
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_79
+      name: Warrior_Sword_Rest_1
       rect:
         serializedVersion: 2
-        x: 98
-        y: 191
-        width: 46
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 192
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9886442140798bf20800000000000000
-      internalID: 3438664359239510153
+      spriteID: 4ba10367c1eb65570800000000000000
+      internalID: 8455154379885910708
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_80
+      name: Warrior_Sword_Rest_2
       rect:
         serializedVersion: 2
-        x: 178
-        y: 191
-        width: 48
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 192
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4271500aaac256d50800000000000000
-      internalID: 6729834329515824932
+      spriteID: 516a3a26c2ef66500800000000000000
+      internalID: 389277884401034773
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_81
+      name: Warrior_Sword_Rest_3
       rect:
         serializedVersion: 2
-        x: 258
-        y: 191
-        width: 50
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 192
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f44b33b83a727f750800000000000000
-      internalID: 6338578583915836495
+      spriteID: f26200072075c4150800000000000000
+      internalID: 5858152883282781743
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_82
+      name: Warrior_Attack_0
       rect:
         serializedVersion: 2
-        x: 323
-        y: 127
-        width: 53
-        height: 65
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 128
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b242bab031a1df410800000000000000
-      internalID: 1512393718968820779
+      spriteID: 4bdd9d6064c8ef5d0800000000000000
+      internalID: -3026827667155853900
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_83
+      name: Warrior_Attack_1
       rect:
         serializedVersion: 2
-        x: 26
-        y: 127
-        width: 25
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 128
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 38246f9ced6bce400800000000000000
-      internalID: 354859538642780803
+      spriteID: 77ee84ce0fc672610800000000000000
+      internalID: 1596364374938283639
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_84
+      name: Warrior_Attack_2
       rect:
         serializedVersion: 2
-        x: 110
-        y: 127
-        width: 35
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 128
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cef62bc064149b670800000000000000
-      internalID: 8554940736283504620
+      spriteID: 82bbe1338faef7050800000000000000
+      internalID: 5800613196806929192
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_85
+      name: Warrior_Attack_3
       rect:
         serializedVersion: 2
-        x: 189
-        y: 127
-        width: 46
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 128
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5e65de91a394cd500800000000000000
-      internalID: 422292978957899493
+      spriteID: 4d04ec31257b871f0800000000000000
+      internalID: -1046885350216154924
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_86
+      name: Warrior_Attack_4
       rect:
         serializedVersion: 2
-        x: 269
-        y: 127
-        width: 50
-        height: 51
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 128
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3df8af444af009e10800000000000000
-      internalID: 2202277415990497235
+      spriteID: 568c89ee1b9651960800000000000000
+      internalID: 7572074561426475109
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_87
+      name: Warrior_Attack_5
       rect:
         serializedVersion: 2
-        x: 405
-        y: 153
-        width: 7
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 128
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 17b842d5ab8a32170800000000000000
-      internalID: 8152545268850789233
+      spriteID: f2e415534cd9df510800000000000000
+      internalID: 1584596109937954351
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_88
+      name: Warrior_Death_0
       rect:
         serializedVersion: 2
-        x: 406
-        y: 127
-        width: 43
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e713f9f5c9db34cb0800000000000000
-      internalID: -4880849091822669442
+      spriteID: 2834eb5fa7aed6740800000000000000
+      internalID: 5147027762984141698
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_89
+      name: Warrior_Death_1
       rect:
         serializedVersion: 2
-        x: 30
-        y: 63
-        width: 21
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 80
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0697d9da7bd4118b0800000000000000
-      internalID: -5183276244839597728
+      spriteID: 7b7e5dc5c111f62e0800000000000000
+      internalID: -2130465285208676425
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_90
+      name: Warrior_Death_2
       rect:
         serializedVersion: 2
-        x: 108
-        y: 63
-        width: 20
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 92005343bb3d96eb0800000000000000
-      internalID: -4726013532960391127
+      spriteID: 24d68b62407fa42b0800000000000000
+      internalID: -5599391589480239806
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_91
+      name: Warrior_Death_3
       rect:
         serializedVersion: 2
-        x: 184
-        y: 63
-        width: 24
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 67d89ec3712d42100800000000000000
-      internalID: 82421690447531382
+      spriteID: 3b77536a9cf7077f0800000000000000
+      internalID: -616852644896081997
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_92
+      name: Warrior_Death_4
       rect:
         serializedVersion: 2
-        x: 263
-        y: 63
-        width: 25
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 320
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 96fd110e2646aecf0800000000000000
-      internalID: -222254855772577943
+      spriteID: 5b8cdcf9fb2cd3580800000000000000
+      internalID: -8845699964810180427
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_93
+      name: Warrior_Death_5
       rect:
         serializedVersion: 2
-        x: 341
-        y: 63
-        width: 27
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 400
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4b9dbeb80148def10800000000000000
-      internalID: 2300640191258024372
+      spriteID: 73d2dd046ad05a5f0800000000000000
+      internalID: -746175155555979977
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_94
+      name: Warrior_Death_6
       rect:
         serializedVersion: 2
-        x: 402
-        y: 63
-        width: 48
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 480
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 269947c1a8756cf80800000000000000
-      internalID: -8086679830202640030
+      spriteID: 3ada892d0ef766f30800000000000000
+      internalID: 4568479475596570019
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_95
+      name: Warrior_Death_7
       rect:
         serializedVersion: 2
-        x: 482
-        y: 63
-        width: 48
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 560
+        y: 64
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 65270b081b084f640800000000000000
-      internalID: 5112852976828969558
+      spriteID: c1f86098e634ef650800000000000000
+      internalID: 6268521873370681116
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_96
+      name: Warrior_Sword_Death_0
       rect:
         serializedVersion: 2
-        x: 562
-        y: 63
-        width: 48
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05382433b34c3d4e0800000000000000
-      internalID: -1958005654433922224
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GandalfHardcore Warrior_97
-      rect:
-        serializedVersion: 2
-        x: 27
+        x: 0
         y: 0
-        width: 24
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 35141c270d99dbb20800000000000000
-      internalID: 3151844434786730323
+      spriteID: 0b9ac6b247634ce00800000000000000
+      internalID: 1064035284538927536
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_98
+      name: Warrior_Sword_Death_1
       rect:
         serializedVersion: 2
-        x: 102
+        x: 80
         y: 0
-        width: 26
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 57ad5a72950326e90800000000000000
-      internalID: -7034006508523890059
+      spriteID: 3c59605ec31f2f640800000000000000
+      internalID: 5112413770861680067
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_99
+      name: Warrior_Sword_Death_2
       rect:
         serializedVersion: 2
-        x: 181
+        x: 160
         y: 0
-        width: 27
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 778767234c1e81de0800000000000000
-      internalID: -1362090654503110537
+      spriteID: 178f08331a6177920800000000000000
+      internalID: 2987881759393249393
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_100
+      name: Warrior_Sword_Death_3
       rect:
         serializedVersion: 2
-        x: 263
+        x: 240
         y: 0
-        width: 25
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: aff9643a3b11a64c0800000000000000
-      internalID: -4293599831508213766
+      spriteID: 87c1be528d0c09e80800000000000000
+      internalID: -8173821289095816072
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_101
+      name: Warrior_Sword_Death_4
       rect:
         serializedVersion: 2
-        x: 341
+        x: 320
         y: 0
-        width: 27
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 110d1ca5a0b95e8d0800000000000000
-      internalID: -2817675523075747823
+      spriteID: 9024c7c4c8afbc980800000000000000
+      internalID: -8517438789755583991
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_102
+      name: Warrior_Sword_Death_5
       rect:
         serializedVersion: 2
-        x: 402
+        x: 400
         y: 0
-        width: 48
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5d7068e4a44d41280800000000000000
-      internalID: -9073393933634631723
+      spriteID: ef374fdeeb4f7fd40800000000000000
+      internalID: 5618228161041167358
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_103
+      name: Warrior_Sword_Death_6
       rect:
         serializedVersion: 2
-        x: 482
+        x: 480
         y: 0
-        width: 48
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 81fde207a49d6ba40800000000000000
-      internalID: 5383729318300933912
+      spriteID: 5d71985467258d230800000000000000
+      internalID: 3663768964792129493
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_104
+      name: Warrior_Sword_Death_7
       rect:
         serializedVersion: 2
-        x: 562
+        x: 560
         y: 0
-        width: 48
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e558800ac6ac5d0f0800000000000000
-      internalID: -1092744766677285538
+      spriteID: 2d6a15aedd2e0ba90800000000000000
+      internalID: -7300085553220704558
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_105
+      name: Warrior_Sword_Death_8
       rect:
         serializedVersion: 2
-        x: 642
+        x: 640
         y: 0
-        width: 48
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 89e776ced73a6f360800000000000000
-      internalID: 7203124415258132120
+      spriteID: 5ea05023f53ed95d0800000000000000
+      internalID: -3054034974286738715
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GandalfHardcore Warrior_106
+      name: Warrior_Sword_Death_9
       rect:
         serializedVersion: 2
-        x: 722
+        x: 720
         y: 0
-        width: 48
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 80
+        height: 64
+      alignment: 9
+      pivot: {x: 0.515625, y: 0.359375}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 238f797e2324c2160800000000000000
-      internalID: 7002044307055573042
+      spriteID: 51a849e985b753980800000000000000
+      internalID: -8559799896199886315
       vertices: []
       indices: 
       edges: []
@@ -2785,113 +2760,112 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      GandalfHardcore Warrior_0: 1200968702714467184
-      GandalfHardcore Warrior_1: -8107059521577137157
-      GandalfHardcore Warrior_10: -1932645346761185599
-      GandalfHardcore Warrior_100: -4293599831508213766
-      GandalfHardcore Warrior_101: -2817675523075747823
-      GandalfHardcore Warrior_102: -9073393933634631723
-      GandalfHardcore Warrior_103: 5383729318300933912
-      GandalfHardcore Warrior_104: -1092744766677285538
-      GandalfHardcore Warrior_105: 7203124415258132120
-      GandalfHardcore Warrior_106: 7002044307055573042
-      GandalfHardcore Warrior_11: 8666194204952251887
-      GandalfHardcore Warrior_12: -9187862338539501813
-      GandalfHardcore Warrior_13: -8603183637447503982
-      GandalfHardcore Warrior_14: 8659784807260525658
-      GandalfHardcore Warrior_15: 8389770195127694559
-      GandalfHardcore Warrior_16: -6343506852800607830
-      GandalfHardcore Warrior_17: 2429408632922574463
-      GandalfHardcore Warrior_18: 4864587858887090217
-      GandalfHardcore Warrior_19: -8871665630908247465
-      GandalfHardcore Warrior_2: 2954559315555517488
-      GandalfHardcore Warrior_20: 8504449979131323554
-      GandalfHardcore Warrior_21: 6198662608399944846
-      GandalfHardcore Warrior_22: 8081309252542654114
-      GandalfHardcore Warrior_23: -9008058255223689080
-      GandalfHardcore Warrior_24: -9162142699273307884
-      GandalfHardcore Warrior_25: 7254594446935407036
-      GandalfHardcore Warrior_26: 6288051880979547158
-      GandalfHardcore Warrior_27: -5193404965779213152
-      GandalfHardcore Warrior_28: -4866585558326126674
-      GandalfHardcore Warrior_29: 400262215390440405
-      GandalfHardcore Warrior_3: -4358118746175364167
-      GandalfHardcore Warrior_30: -8212025902952922711
-      GandalfHardcore Warrior_31: 6811899739364991368
-      GandalfHardcore Warrior_32: -2410737468255698524
-      GandalfHardcore Warrior_33: -804459495514811353
-      GandalfHardcore Warrior_34: 6321373589100997715
-      GandalfHardcore Warrior_35: -5959403230481696757
-      GandalfHardcore Warrior_36: -3089846417842384625
-      GandalfHardcore Warrior_37: 2214713903783251497
-      GandalfHardcore Warrior_38: 7056861216844909502
-      GandalfHardcore Warrior_39: -356110533230414351
-      GandalfHardcore Warrior_4: -2435045446610221196
-      GandalfHardcore Warrior_40: -295098689089055254
-      GandalfHardcore Warrior_41: -691344357057151719
-      GandalfHardcore Warrior_42: 5255627271000547651
-      GandalfHardcore Warrior_43: 7980526468640148862
-      GandalfHardcore Warrior_44: -4710335380164971461
-      GandalfHardcore Warrior_45: 7178719822067818435
-      GandalfHardcore Warrior_46: 7801247911786165345
-      GandalfHardcore Warrior_47: 206201075776536256
-      GandalfHardcore Warrior_48: 6813130029958769287
-      GandalfHardcore Warrior_49: -178875130173805397
-      GandalfHardcore Warrior_5: 3401023053298468400
-      GandalfHardcore Warrior_50: 5514712420812490318
-      GandalfHardcore Warrior_51: 4136799494968311350
-      GandalfHardcore Warrior_52: -1870709076567167083
-      GandalfHardcore Warrior_53: 144514907257532845
-      GandalfHardcore Warrior_54: -3121859036897212637
-      GandalfHardcore Warrior_55: 7169513418014127072
-      GandalfHardcore Warrior_56: -3050652462326266839
-      GandalfHardcore Warrior_57: 810520698907403698
-      GandalfHardcore Warrior_58: 8128402406822005491
-      GandalfHardcore Warrior_59: -5635958403438801722
-      GandalfHardcore Warrior_6: 1794414914575969410
-      GandalfHardcore Warrior_60: 732576927522611088
-      GandalfHardcore Warrior_61: -6686251567103171022
-      GandalfHardcore Warrior_62: 830485551870188591
-      GandalfHardcore Warrior_63: 1234665317902890773
-      GandalfHardcore Warrior_64: 5330340204158408966
-      GandalfHardcore Warrior_65: 375869901646100901
-      GandalfHardcore Warrior_66: 4485536030920092042
-      GandalfHardcore Warrior_67: 6892424279689278344
-      GandalfHardcore Warrior_68: 5219625111303230852
-      GandalfHardcore Warrior_69: 8432638146064103195
-      GandalfHardcore Warrior_7: 3786341553670389828
-      GandalfHardcore Warrior_70: 8649226139176700888
-      GandalfHardcore Warrior_71: 6184169520334786329
-      GandalfHardcore Warrior_72: -3195066182319551788
-      GandalfHardcore Warrior_73: 5750882045134975148
-      GandalfHardcore Warrior_74: -8107355505168539189
-      GandalfHardcore Warrior_75: -4778054922748260796
-      GandalfHardcore Warrior_76: -4854924974035893536
-      GandalfHardcore Warrior_77: 3886140289695924643
-      GandalfHardcore Warrior_78: -7505821966113044454
-      GandalfHardcore Warrior_79: 3438664359239510153
-      GandalfHardcore Warrior_8: -740271025307568506
-      GandalfHardcore Warrior_80: 6729834329515824932
-      GandalfHardcore Warrior_81: 6338578583915836495
-      GandalfHardcore Warrior_82: 1512393718968820779
-      GandalfHardcore Warrior_83: 354859538642780803
-      GandalfHardcore Warrior_84: 8554940736283504620
-      GandalfHardcore Warrior_85: 422292978957899493
-      GandalfHardcore Warrior_86: 2202277415990497235
-      GandalfHardcore Warrior_87: 8152545268850789233
-      GandalfHardcore Warrior_88: -4880849091822669442
-      GandalfHardcore Warrior_89: -5183276244839597728
-      GandalfHardcore Warrior_9: 8391762383152179488
-      GandalfHardcore Warrior_90: -4726013532960391127
-      GandalfHardcore Warrior_91: 82421690447531382
-      GandalfHardcore Warrior_92: -222254855772577943
-      GandalfHardcore Warrior_93: 2300640191258024372
-      GandalfHardcore Warrior_94: -8086679830202640030
-      GandalfHardcore Warrior_95: 5112852976828969558
-      GandalfHardcore Warrior_96: -1958005654433922224
-      GandalfHardcore Warrior_97: 3151844434786730323
-      GandalfHardcore Warrior_98: -7034006508523890059
-      GandalfHardcore Warrior_99: -1362090654503110537
+      Warrior_Attack_0: -3026827667155853900
+      Warrior_Attack_1: 1596364374938283639
+      Warrior_Attack_2: 5800613196806929192
+      Warrior_Attack_3: -1046885350216154924
+      Warrior_Attack_4: 7572074561426475109
+      Warrior_Attack_5: 1584596109937954351
+      Warrior_Death_0: 5147027762984141698
+      Warrior_Death_1: -2130465285208676425
+      Warrior_Death_2: -5599391589480239806
+      Warrior_Death_3: -616852644896081997
+      Warrior_Death_4: -8845699964810180427
+      Warrior_Death_5: -746175155555979977
+      Warrior_Death_6: 4568479475596570019
+      Warrior_Death_7: 6268521873370681116
+      Warrior_Fall_0: -780015003922443734
+      Warrior_Fall_1: -643686529766164255
+      Warrior_Fall_2: 6016899166191310909
+      Warrior_Fall_3: 4066703907984054914
+      Warrior_Idle_0: 6100013720250794347
+      Warrior_Idle_1: -5298335945278674698
+      Warrior_Idle_2: -1673947876259814017
+      Warrior_Idle_3: -6788152747807194317
+      Warrior_Idle_4: 4925483706161932083
+      Warrior_Jump_0: -8602683379860983020
+      Warrior_Jump_1: -2325202051314989715
+      Warrior_Jump_2: 1871895418211184608
+      Warrior_Jump_3: 4695317059004411710
+      Warrior_Rest_0: -3585449675482187676
+      Warrior_Rest_1: 1025240978527163175
+      Warrior_Rest_2: -7027490081722929173
+      Warrior_Rest_3: 8707853482390658588
+      Warrior_Run2_0: 9878148982303459
+      Warrior_Run2_1: -2461971895945907601
+      Warrior_Run2_2: 1593297421498772537
+      Warrior_Run2_3: 3125766708327660206
+      Warrior_Run2_4: 1849413309259165434
+      Warrior_Run2_5: 7038186610742625326
+      Warrior_Run2_6: -5445854819698034619
+      Warrior_Run2_7: -5620648316175210354
+      Warrior_Run_0: 4520305611125227154
+      Warrior_Run_1: 80942729579034014
+      Warrior_Run_2: 7220009209388255942
+      Warrior_Run_3: -2673280242022172267
+      Warrior_Run_4: -6067474578193506982
+      Warrior_Run_5: 8753955470843205252
+      Warrior_Run_6: 3496443702033716011
+      Warrior_Run_7: -8143817402654160858
+      Warrior_Sword_Death_0: 1064035284538927536
+      Warrior_Sword_Death_1: 5112413770861680067
+      Warrior_Sword_Death_2: 2987881759393249393
+      Warrior_Sword_Death_3: -8173821289095816072
+      Warrior_Sword_Death_4: -8517438789755583991
+      Warrior_Sword_Death_5: 5618228161041167358
+      Warrior_Sword_Death_6: 3663768964792129493
+      Warrior_Sword_Death_7: -7300085553220704558
+      Warrior_Sword_Death_8: -3054034974286738715
+      Warrior_Sword_Death_9: -8559799896199886315
+      Warrior_Sword_Fall_0: 8715922631585639119
+      Warrior_Sword_Fall_1: -4451845443884174769
+      Warrior_Sword_Fall_2: -1298639533725859657
+      Warrior_Sword_Fall_3: 6243202579774535969
+      Warrior_Sword_Idle_0: -3412208923520210487
+      Warrior_Sword_Idle_1: 4206229364793576893
+      Warrior_Sword_Idle_2: -3442415340441595199
+      Warrior_Sword_Idle_3: 6715111519846614199
+      Warrior_Sword_Idle_4: 803817996664529564
+      Warrior_Sword_Jump_0: 2284313958127574642
+      Warrior_Sword_Jump_1: -4114256220071362999
+      Warrior_Sword_Jump_2: 5493958794581992087
+      Warrior_Sword_Jump_3: 7473371509095208884
+      Warrior_Sword_Rest_0: 8429886994460242748
+      Warrior_Sword_Rest_1: 8455154379885910708
+      Warrior_Sword_Rest_2: 389277884401034773
+      Warrior_Sword_Rest_3: 5858152883282781743
+      Warrior_Sword_Run2_0: -7386155363168820738
+      Warrior_Sword_Run2_1: 1702329339971343916
+      Warrior_Sword_Run2_2: -7505720237769420827
+      Warrior_Sword_Run2_3: -1809331890071189655
+      Warrior_Sword_Run2_4: -8370409092141621168
+      Warrior_Sword_Run2_5: 916874613606078292
+      Warrior_Sword_Run2_6: -2158739047813108816
+      Warrior_Sword_Run2_7: 1964499544663500589
+      Warrior_Sword_Run_0: 2084669550352855156
+      Warrior_Sword_Run_1: -1830330777978722171
+      Warrior_Sword_Run_2: 5911106235796675810
+      Warrior_Sword_Run_3: 5674620096016012409
+      Warrior_Sword_Run_4: 229787585537234279
+      Warrior_Sword_Run_5: -7268371076853493963
+      Warrior_Sword_Run_6: 4413557955608137887
+      Warrior_Sword_Run_7: 1512350947373576762
+      Warrior_Sword_Walk_0: 4449034177623420051
+      Warrior_Sword_Walk_1: -1967911545889529425
+      Warrior_Sword_Walk_2: -8426887089546115571
+      Warrior_Sword_Walk_3: 5768500752037366125
+      Warrior_Sword_Walk_4: 2920292091605431816
+      Warrior_Sword_Walk_5: -1354733336939468295
+      Warrior_Sword_Walk_6: -6156911739140361490
+      Warrior_Sword_Walk_7: 6454540328118546955
+      Warrior_Walk_0: -2772074829017081999
+      Warrior_Walk_1: -3040272896335563736
+      Warrior_Walk_2: 8550043587627991092
+      Warrior_Walk_3: -3108847244509844812
+      Warrior_Walk_4: 2320874925494872649
+      Warrior_Walk_5: -2258494514646444024
+      Warrior_Walk_6: -8741445434391682428
+      Warrior_Walk_7: 408202018378296124
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
