@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: f1c0b4af7e862a24b95db9d13c4d5c7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8292123761891233601
+    second: Cape green_0
+  - first:
+      213: 6178106561924288401
+    second: Cape green_1
+  - first:
+      213: 2744842280226417067
+    second: Cape green_2
+  - first:
+      213: -6959172475063724522
+    second: Cape green_3
+  - first:
+      213: -5707558955115028184
+    second: Cape green_4
+  - first:
+      213: -5253418522851899432
+    second: Cape green_5
+  - first:
+      213: -345153909964737546
+    second: Cape green_6
+  - first:
+      213: -1059818197005313454
+    second: Cape green_7
+  - first:
+      213: 5201348545646207545
+    second: Cape green_8
+  - first:
+      213: 5055739496716327165
+    second: Cape green_9
+  - first:
+      213: -7113198983650880425
+    second: Cape green_10
+  - first:
+      213: 177962793693470846
+    second: Cape green_11
+  - first:
+      213: -3365850627012558105
+    second: Cape green_12
+  - first:
+      213: -6272004330963207822
+    second: Cape green_13
+  - first:
+      213: -3891304736419571619
+    second: Cape green_14
+  - first:
+      213: 6245672812044706402
+    second: Cape green_15
+  - first:
+      213: 724254020152751989
+    second: Cape green_16
+  - first:
+      213: -3810336019733528044
+    second: Cape green_17
+  - first:
+      213: -7576330879369324313
+    second: Cape green_18
+  - first:
+      213: -2749956304412613024
+    second: Cape green_19
+  - first:
+      213: -852849077667085008
+    second: Cape green_20
+  - first:
+      213: 3705105742619186082
+    second: Cape green_21
+  - first:
+      213: 3095686139264505813
+    second: Cape green_22
+  - first:
+      213: 471200202392131989
+    second: Cape green_23
+  - first:
+      213: 3487306969403299915
+    second: Cape green_24
+  - first:
+      213: -2933392937334279234
+    second: Cape green_25
+  - first:
+      213: 166633914696828750
+    second: Cape green_26
+  - first:
+      213: 7439117627990583676
+    second: Cape green_27
+  - first:
+      213: 6012771859130502305
+    second: Cape green_28
+  - first:
+      213: 6596070515361589353
+    second: Cape green_29
+  - first:
+      213: -6851219885940395559
+    second: Cape green_30
+  - first:
+      213: 7686916076620785481
+    second: Cape green_31
+  - first:
+      213: 4572155080804102737
+    second: Cape green_32
+  - first:
+      213: -5359307997211070036
+    second: Cape green_33
+  - first:
+      213: 1409216626554855716
+    second: Cape green_34
+  - first:
+      213: 8230745726216835990
+    second: Cape green_35
+  - first:
+      213: -4961193148280549880
+    second: Cape green_36
+  - first:
+      213: -7137048737807849661
+    second: Cape green_37
+  - first:
+      213: 6044431204483054223
+    second: Cape green_38
+  - first:
+      213: 5831124232487747190
+    second: Cape green_39
+  - first:
+      213: -657263294844720141
+    second: Cape green_40
+  - first:
+      213: 3704280200215633489
+    second: Cape green_41
+  - first:
+      213: 9049379687886961508
+    second: Cape green_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cape green_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 388
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0b5e24f557cec80800000000000000
+      internalID: -8292123761891233601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 388
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fc1006f2b0db550800000000000000
+      internalID: 6178106561924288401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_2
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 389
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba96e55d283a71620800000000000000
+      internalID: 2744842280226417067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_3
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 389
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6169625518d0c6f90800000000000000
+      internalID: -6959172475063724522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_4
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 389
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821e4c9ce5daac0b0800000000000000
+      internalID: -5707558955115028184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 327
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d784f0ffab1817b0800000000000000
+      internalID: -5253418522851899432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_6
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 325
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3f6bbf854c53bf0800000000000000
+      internalID: -345153909964737546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_7
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 327
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ad00907f4ca41f0800000000000000
+      internalID: -1059818197005313454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_8
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 328
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932ac30c1f6ee2840800000000000000
+      internalID: 5201348545646207545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_9
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 326
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df850ba2948992640800000000000000
+      internalID: 5055739496716327165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_10
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 326
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754d1d23637d84d90800000000000000
+      internalID: -7113198983650880425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_11
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 326
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70e55dc730487200800000000000000
+      internalID: 177962793693470846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_12
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 327
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e204e110b81a41d0800000000000000
+      internalID: -3365850627012558105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_13
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 264
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279f93f9a4d55f8a0800000000000000
+      internalID: -6272004330963207822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_14
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 262
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d589ae095fe4ff9c0800000000000000
+      internalID: -3891304736419571619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_15
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 264
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2626d31e4561da650800000000000000
+      internalID: 6245672812044706402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 265
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5777a5ea1311d0a00800000000000000
+      internalID: 724254020152751989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 263
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41248ecf397fe1bc0800000000000000
+      internalID: -3810336019733528044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_18
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 263
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e85e52d4377bd690800000000000000
+      internalID: -7576330879369324313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_19
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 263
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066e3af9f4136d9d0800000000000000
+      internalID: -2749956304412613024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_20
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 264
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03542ae48421a24f0800000000000000
+      internalID: -852849077667085008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_21
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 199
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3931cda0e2b6330800000000000000
+      internalID: 3705105742619186082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_22
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 199
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d716fa542616fa20800000000000000
+      internalID: 3095686139264505813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_23
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 199
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599dca9661a0a8600800000000000000
+      internalID: 471200202392131989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_24
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 200
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48170e4637656030800000000000000
+      internalID: 3487306969403299915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 152
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3fc8f4aae7a47d0800000000000000
+      internalID: -2933392937334279234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_26
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 151
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47890d99a0005200800000000000000
+      internalID: 166633914696828750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_27
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 150
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79a9ba811e0d3760800000000000000
+      internalID: 7439117627990583676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_28
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 151
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac40fa1628a17350800000000000000
+      internalID: 6012771859130502305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_29
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 68
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9682e8daf23f98b50800000000000000
+      internalID: 6596070515361589353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_30
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 68
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d13e6420d39be0a0800000000000000
+      internalID: -6851219885940395559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 68
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947a835d1796daa60800000000000000
+      internalID: 7686916076620785481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_32
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 68
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152735952de837f30800000000000000
+      internalID: 4572155080804102737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_33
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 69
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1f25875c9ef95b0800000000000000
+      internalID: -5359307997211070036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_34
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 68
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42160653e0b8e8310800000000000000
+      internalID: 1409216626554855716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_35
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 4
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69318bf21ab793270800000000000000
+      internalID: 8230745726216835990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_36
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 5
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ec2aefd1d462bb0800000000000000
+      internalID: -4961193148280549880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_37
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34720569cfb14fc90800000000000000
+      internalID: -7137048737807849661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_38
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 0
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8abf7cd72222e350800000000000000
+      internalID: 6044431204483054223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_39
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 0
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67eba9648905ce050800000000000000
+      internalID: 5831124232487747190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_40
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 0
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fba0e2048ee0e6f0800000000000000
+      internalID: -657263294844720141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_41
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 0
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e9d5a473f386330800000000000000
+      internalID: 3704280200215633489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cape green_42
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 4
+        width: 88
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b332661ead59d70800000000000000
+      internalID: 9049379687886961508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cape green_0: -8292123761891233601
+      Cape green_1: 6178106561924288401
+      Cape green_10: -7113198983650880425
+      Cape green_11: 177962793693470846
+      Cape green_12: -3365850627012558105
+      Cape green_13: -6272004330963207822
+      Cape green_14: -3891304736419571619
+      Cape green_15: 6245672812044706402
+      Cape green_16: 724254020152751989
+      Cape green_17: -3810336019733528044
+      Cape green_18: -7576330879369324313
+      Cape green_19: -2749956304412613024
+      Cape green_2: 2744842280226417067
+      Cape green_20: -852849077667085008
+      Cape green_21: 3705105742619186082
+      Cape green_22: 3095686139264505813
+      Cape green_23: 471200202392131989
+      Cape green_24: 3487306969403299915
+      Cape green_25: -2933392937334279234
+      Cape green_26: 166633914696828750
+      Cape green_27: 7439117627990583676
+      Cape green_28: 6012771859130502305
+      Cape green_29: 6596070515361589353
+      Cape green_3: -6959172475063724522
+      Cape green_30: -6851219885940395559
+      Cape green_31: 7686916076620785481
+      Cape green_32: 4572155080804102737
+      Cape green_33: -5359307997211070036
+      Cape green_34: 1409216626554855716
+      Cape green_35: 8230745726216835990
+      Cape green_36: -4961193148280549880
+      Cape green_37: -7137048737807849661
+      Cape green_38: 6044431204483054223
+      Cape green_39: 5831124232487747190
+      Cape green_4: -5707558955115028184
+      Cape green_40: -657263294844720141
+      Cape green_41: 3704280200215633489
+      Cape green_42: 9049379687886961508
+      Cape green_5: -5253418522851899432
+      Cape green_6: -345153909964737546
+      Cape green_7: -1059818197005313454
+      Cape green_8: 5201348545646207545
+      Cape green_9: 5055739496716327165
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

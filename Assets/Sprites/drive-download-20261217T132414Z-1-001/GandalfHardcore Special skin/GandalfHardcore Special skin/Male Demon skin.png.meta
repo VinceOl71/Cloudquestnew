@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 4e013fd903c33734b8675f486d26a684
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6854714339579862425
+    second: Male Demon skin_0
+  - first:
+      213: 4187367873202710181
+    second: Male Demon skin_1
+  - first:
+      213: -5434050191746811609
+    second: Male Demon skin_2
+  - first:
+      213: 634779340305904838
+    second: Male Demon skin_3
+  - first:
+      213: 5305485497926929580
+    second: Male Demon skin_4
+  - first:
+      213: 5064340949771850919
+    second: Male Demon skin_5
+  - first:
+      213: -794882012319857076
+    second: Male Demon skin_6
+  - first:
+      213: 1003222192862188136
+    second: Male Demon skin_7
+  - first:
+      213: -4672792001398178616
+    second: Male Demon skin_8
+  - first:
+      213: -4853467275573897275
+    second: Male Demon skin_9
+  - first:
+      213: 1291331461949698463
+    second: Male Demon skin_10
+  - first:
+      213: 1987596094744410562
+    second: Male Demon skin_11
+  - first:
+      213: -4307427604271022568
+    second: Male Demon skin_12
+  - first:
+      213: -9153326030778448425
+    second: Male Demon skin_13
+  - first:
+      213: 2673620310567859324
+    second: Male Demon skin_14
+  - first:
+      213: 4457799013638922890
+    second: Male Demon skin_15
+  - first:
+      213: 7164993317610985173
+    second: Male Demon skin_16
+  - first:
+      213: -8359806009996852352
+    second: Male Demon skin_17
+  - first:
+      213: 3787255855736051566
+    second: Male Demon skin_18
+  - first:
+      213: 3934919991688544644
+    second: Male Demon skin_19
+  - first:
+      213: -5845713745400596270
+    second: Male Demon skin_20
+  - first:
+      213: -3778629598648829099
+    second: Male Demon skin_21
+  - first:
+      213: -5234300634106875193
+    second: Male Demon skin_22
+  - first:
+      213: -6946773734013829903
+    second: Male Demon skin_23
+  - first:
+      213: -6551291352479037312
+    second: Male Demon skin_24
+  - first:
+      213: -1772216795216272837
+    second: Male Demon skin_25
+  - first:
+      213: -8562452292599883141
+    second: Male Demon skin_26
+  - first:
+      213: -5224170259218270117
+    second: Male Demon skin_27
+  - first:
+      213: -7344409525719457641
+    second: Male Demon skin_28
+  - first:
+      213: -2118048047384114128
+    second: Male Demon skin_29
+  - first:
+      213: -2474031336336802595
+    second: Male Demon skin_30
+  - first:
+      213: 6403084544713097435
+    second: Male Demon skin_31
+  - first:
+      213: 7783460236020064046
+    second: Male Demon skin_32
+  - first:
+      213: 746459700480029499
+    second: Male Demon skin_33
+  - first:
+      213: 5932855412539324319
+    second: Male Demon skin_34
+  - first:
+      213: 4259372381489674867
+    second: Male Demon skin_35
+  - first:
+      213: -3332746337700421875
+    second: Male Demon skin_36
+  - first:
+      213: 2899405567499128252
+    second: Male Demon skin_37
+  - first:
+      213: -6647942203062448477
+    second: Male Demon skin_38
+  - first:
+      213: 4101813602395272943
+    second: Male Demon skin_39
+  - first:
+      213: -6669395369995150752
+    second: Male Demon skin_40
+  - first:
+      213: -8818294518810119706
+    second: Male Demon skin_41
+  - first:
+      213: 9074142270414373256
+    second: Male Demon skin_42
+  - first:
+      213: -5285733920152081719
+    second: Male Demon skin_43
+  - first:
+      213: 459701320850237983
+    second: Male Demon skin_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Demon skin_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 383
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d1f6fbf56d02f50800000000000000
+      internalID: 6854714339579862425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 383
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6612225e48c1a30800000000000000
+      internalID: 4187367873202710181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729b94534206694b0800000000000000
+      internalID: -5434050191746811609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4b0b162703fc800800000000000000
+      internalID: 634779340305904838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_4
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caccbe063fed0a940800000000000000
+      internalID: 5305485497926929580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a49d940347284640800000000000000
+      internalID: 5064340949771850919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46c351750308f4f0800000000000000
+      internalID: -794882012319857076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 319
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862d654e4492ced00800000000000000
+      internalID: 1003222192862188136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccff57ae68e62fb0800000000000000
+      internalID: -4672792001398178616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c75f664a3505acb0800000000000000
+      internalID: -4853467275573897275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f913cc47f1bbbe110800000000000000
+      internalID: 1291331461949698463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9b1301e1c559b10800000000000000
+      internalID: 1987596094744410562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81eb6b76a61f834c0800000000000000
+      internalID: -4307427604271022568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 255
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d54d1ea87ad8f080800000000000000
+      internalID: -9153326030778448425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 255
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74baabc18b9a1520800000000000000
+      internalID: 2673620310567859324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 255
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a82e800a5984ddd30800000000000000
+      internalID: 4457799013638922890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 255
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6104ae57b2f6360800000000000000
+      internalID: 7164993317610985173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 255
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08346fed9b00cfb80800000000000000
+      internalID: -8359806009996852352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_18
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 255
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e675aa292290f8430800000000000000
+      internalID: 3787255855736051566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 255
+        width: 20
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481cd2462e4ab9630800000000000000
+      internalID: 3934919991688544644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_20
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 256
+        width: 22
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d877ca025adfdea0800000000000000
+      internalID: -5845713745400596270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b72ca666c9f8bc0800000000000000
+      internalID: -3778629598648829099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c235784e470c57b0800000000000000
+      internalID: -5234300634106875193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc7711381a189f90800000000000000
+      internalID: -6946773734013829903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0880663a9332515a0800000000000000
+      internalID: -6551291352479037312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b322720e632d767e0800000000000000
+      internalID: -1772216795216272837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ada55710f0c2980800000000000000
+      internalID: -8562452292599883141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_27
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58722df3d40087b0800000000000000
+      internalID: -5224170259218270117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_28
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7902f7ed27a631a90800000000000000
+      internalID: -7344409525719457641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cc576d58e2b92e0800000000000000
+      internalID: -2118048047384114128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_30
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 63
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcb57a8b997aadd0800000000000000
+      internalID: -2474031336336802595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_31
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 63
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd00b6ae7735cd850800000000000000
+      internalID: 6403084544713097435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_32
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 63
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f9a5b98d7640c60800000000000000
+      internalID: 7783460236020064046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 63
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33b1468425fb5a00800000000000000
+      internalID: 746459700480029499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97f828609cb55250800000000000000
+      internalID: 5932855412539324319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_35
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a3dc42d945c1b30800000000000000
+      internalID: 4259372381489674867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_36
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fd1ee0dd4bfb1d0800000000000000
+      internalID: -3332746337700421875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_37
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd439e7002cc3820800000000000000
+      internalID: 2899405567499128252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_38
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae8223e9c3cdb3a0800000000000000
+      internalID: -6647942203062448477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_39
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6b2a13db19ce830800000000000000
+      internalID: 4101813602395272943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06addc83f3c8173a0800000000000000
+      internalID: -6669395369995150752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e17c814bdf1f9580800000000000000
+      internalID: -8818294518810119706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881c76d6154dded70800000000000000
+      internalID: 9074142270414373256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 48
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca2a10310d45a6b0800000000000000
+      internalID: -5285733920152081719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Demon skin_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 48
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a6e0c6aef216600800000000000000
+      internalID: 459701320850237983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Demon skin_0: 6854714339579862425
+      Male Demon skin_1: 4187367873202710181
+      Male Demon skin_10: 1291331461949698463
+      Male Demon skin_11: 1987596094744410562
+      Male Demon skin_12: -4307427604271022568
+      Male Demon skin_13: -9153326030778448425
+      Male Demon skin_14: 2673620310567859324
+      Male Demon skin_15: 4457799013638922890
+      Male Demon skin_16: 7164993317610985173
+      Male Demon skin_17: -8359806009996852352
+      Male Demon skin_18: 3787255855736051566
+      Male Demon skin_19: 3934919991688544644
+      Male Demon skin_2: -5434050191746811609
+      Male Demon skin_20: -5845713745400596270
+      Male Demon skin_21: -3778629598648829099
+      Male Demon skin_22: -5234300634106875193
+      Male Demon skin_23: -6946773734013829903
+      Male Demon skin_24: -6551291352479037312
+      Male Demon skin_25: -1772216795216272837
+      Male Demon skin_26: -8562452292599883141
+      Male Demon skin_27: -5224170259218270117
+      Male Demon skin_28: -7344409525719457641
+      Male Demon skin_29: -2118048047384114128
+      Male Demon skin_3: 634779340305904838
+      Male Demon skin_30: -2474031336336802595
+      Male Demon skin_31: 6403084544713097435
+      Male Demon skin_32: 7783460236020064046
+      Male Demon skin_33: 746459700480029499
+      Male Demon skin_34: 5932855412539324319
+      Male Demon skin_35: 4259372381489674867
+      Male Demon skin_36: -3332746337700421875
+      Male Demon skin_37: 2899405567499128252
+      Male Demon skin_38: -6647942203062448477
+      Male Demon skin_39: 4101813602395272943
+      Male Demon skin_4: 5305485497926929580
+      Male Demon skin_40: -6669395369995150752
+      Male Demon skin_41: -8818294518810119706
+      Male Demon skin_42: 9074142270414373256
+      Male Demon skin_43: -5285733920152081719
+      Male Demon skin_44: 459701320850237983
+      Male Demon skin_5: 5064340949771850919
+      Male Demon skin_6: -794882012319857076
+      Male Demon skin_7: 1003222192862188136
+      Male Demon skin_8: -4672792001398178616
+      Male Demon skin_9: -4853467275573897275
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

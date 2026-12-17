@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: 761f583e24ef02c47b763d913a42ec87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1271010783929964936
+    second: Blue Corset v2 Long Sleeves_0
+  - first:
+      213: -1227109710556958815
+    second: Blue Corset v2 Long Sleeves_1
+  - first:
+      213: -971625543612620818
+    second: Blue Corset v2 Long Sleeves_2
+  - first:
+      213: -484053809040155852
+    second: Blue Corset v2 Long Sleeves_3
+  - first:
+      213: 1988211812326630116
+    second: Blue Corset v2 Long Sleeves_4
+  - first:
+      213: 3466232917408640515
+    second: Blue Corset v2 Long Sleeves_5
+  - first:
+      213: -7347438763007043306
+    second: Blue Corset v2 Long Sleeves_6
+  - first:
+      213: 5021984255035960880
+    second: Blue Corset v2 Long Sleeves_7
+  - first:
+      213: -3737730756785906413
+    second: Blue Corset v2 Long Sleeves_8
+  - first:
+      213: 7930784882680387927
+    second: Blue Corset v2 Long Sleeves_9
+  - first:
+      213: -1610851538054207271
+    second: Blue Corset v2 Long Sleeves_10
+  - first:
+      213: -8808348352081365910
+    second: Blue Corset v2 Long Sleeves_11
+  - first:
+      213: -5667511885644246476
+    second: Blue Corset v2 Long Sleeves_12
+  - first:
+      213: -7049835542613312626
+    second: Blue Corset v2 Long Sleeves_13
+  - first:
+      213: 1737160712248657162
+    second: Blue Corset v2 Long Sleeves_14
+  - first:
+      213: -5837116815753022667
+    second: Blue Corset v2 Long Sleeves_15
+  - first:
+      213: -8759319942030861532
+    second: Blue Corset v2 Long Sleeves_16
+  - first:
+      213: 2671755987905711131
+    second: Blue Corset v2 Long Sleeves_17
+  - first:
+      213: -2410677286484852650
+    second: Blue Corset v2 Long Sleeves_18
+  - first:
+      213: -9092059988426833952
+    second: Blue Corset v2 Long Sleeves_19
+  - first:
+      213: -4271841500760989740
+    second: Blue Corset v2 Long Sleeves_20
+  - first:
+      213: -6698241746248416621
+    second: Blue Corset v2 Long Sleeves_21
+  - first:
+      213: 8981930200844460589
+    second: Blue Corset v2 Long Sleeves_22
+  - first:
+      213: 4112861272622408346
+    second: Blue Corset v2 Long Sleeves_23
+  - first:
+      213: 3319952566500535904
+    second: Blue Corset v2 Long Sleeves_24
+  - first:
+      213: 2484554910945072665
+    second: Blue Corset v2 Long Sleeves_25
+  - first:
+      213: -6973764351717965363
+    second: Blue Corset v2 Long Sleeves_26
+  - first:
+      213: 5215657809507881703
+    second: Blue Corset v2 Long Sleeves_27
+  - first:
+      213: 8837924394659438033
+    second: Blue Corset v2 Long Sleeves_28
+  - first:
+      213: -7706912414989325485
+    second: Blue Corset v2 Long Sleeves_29
+  - first:
+      213: -2870904677863464995
+    second: Blue Corset v2 Long Sleeves_30
+  - first:
+      213: 6005555291952366571
+    second: Blue Corset v2 Long Sleeves_31
+  - first:
+      213: 6630909778024707544
+    second: Blue Corset v2 Long Sleeves_32
+  - first:
+      213: -6353348485875396172
+    second: Blue Corset v2 Long Sleeves_33
+  - first:
+      213: 8014403041793288589
+    second: Blue Corset v2 Long Sleeves_34
+  - first:
+      213: 9035817760744404037
+    second: Blue Corset v2 Long Sleeves_35
+  - first:
+      213: 7664797378826144355
+    second: Blue Corset v2 Long Sleeves_36
+  - first:
+      213: 4505860023752482038
+    second: Blue Corset v2 Long Sleeves_37
+  - first:
+      213: 1759837173679565919
+    second: Blue Corset v2 Long Sleeves_38
+  - first:
+      213: -4267811762162570753
+    second: Blue Corset v2 Long Sleeves_39
+  - first:
+      213: -4169382502574268729
+    second: Blue Corset v2 Long Sleeves_40
+  - first:
+      213: 5399307324325250764
+    second: Blue Corset v2 Long Sleeves_41
+  - first:
+      213: -6428063198323877839
+    second: Blue Corset v2 Long Sleeves_42
+  - first:
+      213: -1659190602257765690
+    second: Blue Corset v2 Long Sleeves_43
+  - first:
+      213: 353599955255702968
+    second: Blue Corset v2 Long Sleeves_44
+  - first:
+      213: 4482659012993981886
+    second: Blue Corset v2 Long Sleeves_45
+  - first:
+      213: -4887167046803363264
+    second: Blue Corset v2 Long Sleeves_46
+  - first:
+      213: -340326972408154220
+    second: Blue Corset v2 Long Sleeves_47
+  - first:
+      213: -8223555910843230914
+    second: Blue Corset v2 Long Sleeves_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88916d9e29983a110800000000000000
+      internalID: 1271010783929964936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afe1d1483e68fee0800000000000000
+      internalID: -1227109710556958815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef164a47b71482f0800000000000000
+      internalID: -971625543612620818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b9cf310ab4849f0800000000000000
+      internalID: -484053809040155852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2e6fbfb1c879b10800000000000000
+      internalID: 1988211812326630116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e68e639788a1030800000000000000
+      internalID: 3466232917408640515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619970a9f57a80a90800000000000000
+      internalID: -7347438763007043306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 335
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ee505821ca1b540800000000000000
+      internalID: 5021984255035960880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d59b71ea9e02cc0800000000000000
+      internalID: -3737730756785906413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759d33ae4decf0e60800000000000000
+      internalID: 7930784882680387927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d823609f0b15a9e0800000000000000
+      internalID: -1610851538054207271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 335
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64fa48a7d572c580800000000000000
+      internalID: -8808348352081365910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432dedfb7f3f851b0800000000000000
+      internalID: -5667511885644246476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 271
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b3c95fce3f92e90800000000000000
+      internalID: -7049835542613312626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 273
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a058853c672ab1810800000000000000
+      internalID: 1737160712248657162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533f494be256efea0800000000000000
+      internalID: -5837116815753022667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b514debe4a07680800000000000000
+      internalID: -8759319942030861532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c84a95aebf31520800000000000000
+      internalID: 2671755987905711131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650c7feb7cd8b8ed0800000000000000
+      internalID: -2410677286484852650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efb641cc9382d180800000000000000
+      internalID: -9092059988426833952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df9e5ac9ce57b4c0800000000000000
+      internalID: -4271841500760989740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392cb2fde901b03a0800000000000000
+      internalID: -6698241746248416621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22efaaede936ac70800000000000000
+      internalID: 8981930200844460589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 209
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92ae1d5981d31930800000000000000
+      internalID: 4112861272622408346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 209
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e2965f447d21e20800000000000000
+      internalID: 3319952566500535904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91655db1789ea7220800000000000000
+      internalID: 2484554910945072665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1819c4546383f90800000000000000
+      internalID: -6973764351717965363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_27
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e295bdd42db16840800000000000000
+      internalID: 5215657809507881703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_28
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd5f6f596d96aa70800000000000000
+      internalID: 8837924394659438033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_29
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b6385ddfb8b0590800000000000000
+      internalID: -7706912414989325485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfd0fbf76f7828d0800000000000000
+      internalID: -2870904677863464995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 157
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3c9cf18b4085350800000000000000
+      internalID: 6005555291952366571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_32
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5b3d0af49b50c50800000000000000
+      internalID: 6630909778024707544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_33
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1912da63f54d7a0800000000000000
+      internalID: -6353348485875396172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_34
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 78
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8926e8ba11e83f60800000000000000
+      internalID: 8014403041793288589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_35
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544f55c216ca56d70800000000000000
+      internalID: 9035817760744404037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_36
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a07403b94de5a60800000000000000
+      internalID: 7664797378826144355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_37
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 78
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc566b81d7088e30800000000000000
+      internalID: 4505860023752482038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_38
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 78
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ca2bfd5923c6810800000000000000
+      internalID: 1759837173679565919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_39
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9e01c60dfa5c4c0800000000000000
+      internalID: -4267811762162570753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_40
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ced45944b06326c0800000000000000
+      internalID: -4169382502574268729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_41
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6429b97613eea40800000000000000
+      internalID: 5399307324325250764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_42
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138d426149eeac6a0800000000000000
+      internalID: -6428063198323877839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_43
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca62c120fe59f8e0800000000000000
+      internalID: -1659190602257765690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b53c9d294d38e400800000000000000
+      internalID: 353599955255702968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 5
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd95b64f9a953e30800000000000000
+      internalID: 4482659012993981886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_46
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a6a49d67b4d2cb0800000000000000
+      internalID: -4887167046803363264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_47
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497b026fb6ae64bf0800000000000000
+      internalID: -340326972408154220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Corset v2 Long Sleeves_48
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3510a7287f00ed80800000000000000
+      internalID: -8223555910843230914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue Corset v2 Long Sleeves_0: 1271010783929964936
+      Blue Corset v2 Long Sleeves_1: -1227109710556958815
+      Blue Corset v2 Long Sleeves_10: -1610851538054207271
+      Blue Corset v2 Long Sleeves_11: -8808348352081365910
+      Blue Corset v2 Long Sleeves_12: -5667511885644246476
+      Blue Corset v2 Long Sleeves_13: -7049835542613312626
+      Blue Corset v2 Long Sleeves_14: 1737160712248657162
+      Blue Corset v2 Long Sleeves_15: -5837116815753022667
+      Blue Corset v2 Long Sleeves_16: -8759319942030861532
+      Blue Corset v2 Long Sleeves_17: 2671755987905711131
+      Blue Corset v2 Long Sleeves_18: -2410677286484852650
+      Blue Corset v2 Long Sleeves_19: -9092059988426833952
+      Blue Corset v2 Long Sleeves_2: -971625543612620818
+      Blue Corset v2 Long Sleeves_20: -4271841500760989740
+      Blue Corset v2 Long Sleeves_21: -6698241746248416621
+      Blue Corset v2 Long Sleeves_22: 8981930200844460589
+      Blue Corset v2 Long Sleeves_23: 4112861272622408346
+      Blue Corset v2 Long Sleeves_24: 3319952566500535904
+      Blue Corset v2 Long Sleeves_25: 2484554910945072665
+      Blue Corset v2 Long Sleeves_26: -6973764351717965363
+      Blue Corset v2 Long Sleeves_27: 5215657809507881703
+      Blue Corset v2 Long Sleeves_28: 8837924394659438033
+      Blue Corset v2 Long Sleeves_29: -7706912414989325485
+      Blue Corset v2 Long Sleeves_3: -484053809040155852
+      Blue Corset v2 Long Sleeves_30: -2870904677863464995
+      Blue Corset v2 Long Sleeves_31: 6005555291952366571
+      Blue Corset v2 Long Sleeves_32: 6630909778024707544
+      Blue Corset v2 Long Sleeves_33: -6353348485875396172
+      Blue Corset v2 Long Sleeves_34: 8014403041793288589
+      Blue Corset v2 Long Sleeves_35: 9035817760744404037
+      Blue Corset v2 Long Sleeves_36: 7664797378826144355
+      Blue Corset v2 Long Sleeves_37: 4505860023752482038
+      Blue Corset v2 Long Sleeves_38: 1759837173679565919
+      Blue Corset v2 Long Sleeves_39: -4267811762162570753
+      Blue Corset v2 Long Sleeves_4: 1988211812326630116
+      Blue Corset v2 Long Sleeves_40: -4169382502574268729
+      Blue Corset v2 Long Sleeves_41: 5399307324325250764
+      Blue Corset v2 Long Sleeves_42: -6428063198323877839
+      Blue Corset v2 Long Sleeves_43: -1659190602257765690
+      Blue Corset v2 Long Sleeves_44: 353599955255702968
+      Blue Corset v2 Long Sleeves_45: 4482659012993981886
+      Blue Corset v2 Long Sleeves_46: -4887167046803363264
+      Blue Corset v2 Long Sleeves_47: -340326972408154220
+      Blue Corset v2 Long Sleeves_48: -8223555910843230914
+      Blue Corset v2 Long Sleeves_5: 3466232917408640515
+      Blue Corset v2 Long Sleeves_6: -7347438763007043306
+      Blue Corset v2 Long Sleeves_7: 5021984255035960880
+      Blue Corset v2 Long Sleeves_8: -3737730756785906413
+      Blue Corset v2 Long Sleeves_9: 7930784882680387927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 941e3b42c9773804dad70371e6ae7b42
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6529306174141640653
+    second: Male Hat6_0
+  - first:
+      213: 2371162786353810481
+    second: Male Hat6_1
+  - first:
+      213: 6821459828548969789
+    second: Male Hat6_2
+  - first:
+      213: -2845842864659279208
+    second: Male Hat6_3
+  - first:
+      213: -8309349143733469928
+    second: Male Hat6_4
+  - first:
+      213: -1391649575821543089
+    second: Male Hat6_5
+  - first:
+      213: -1978109196544418446
+    second: Male Hat6_6
+  - first:
+      213: -754606036681131992
+    second: Male Hat6_7
+  - first:
+      213: -1949444493118744932
+    second: Male Hat6_8
+  - first:
+      213: -8437046885175320888
+    second: Male Hat6_9
+  - first:
+      213: 6595998966846528510
+    second: Male Hat6_10
+  - first:
+      213: 9217230238956373794
+    second: Male Hat6_11
+  - first:
+      213: 4554665020629352986
+    second: Male Hat6_12
+  - first:
+      213: 6898293150072262021
+    second: Male Hat6_13
+  - first:
+      213: -3427076512753399407
+    second: Male Hat6_14
+  - first:
+      213: 6510917246923510556
+    second: Male Hat6_15
+  - first:
+      213: -1309136128083229808
+    second: Male Hat6_16
+  - first:
+      213: -3098700257205225959
+    second: Male Hat6_17
+  - first:
+      213: -1036692949273448353
+    second: Male Hat6_18
+  - first:
+      213: 2848144314892137157
+    second: Male Hat6_19
+  - first:
+      213: 5075933248501417044
+    second: Male Hat6_20
+  - first:
+      213: 4086165082525217503
+    second: Male Hat6_21
+  - first:
+      213: -4414150701480721517
+    second: Male Hat6_22
+  - first:
+      213: -7561601512993936838
+    second: Male Hat6_23
+  - first:
+      213: -8133440821342805125
+    second: Male Hat6_24
+  - first:
+      213: 1928152802468337190
+    second: Male Hat6_25
+  - first:
+      213: 6140451885239182797
+    second: Male Hat6_26
+  - first:
+      213: -7468001086497640688
+    second: Male Hat6_27
+  - first:
+      213: -3918083676198734523
+    second: Male Hat6_28
+  - first:
+      213: 9057444659252933962
+    second: Male Hat6_29
+  - first:
+      213: 2661807768132722963
+    second: Male Hat6_30
+  - first:
+      213: 7346980169343943911
+    second: Male Hat6_31
+  - first:
+      213: 3381650160545950463
+    second: Male Hat6_32
+  - first:
+      213: 8374109871280782539
+    second: Male Hat6_33
+  - first:
+      213: -656685513257691138
+    second: Male Hat6_34
+  - first:
+      213: -521901758143507859
+    second: Male Hat6_35
+  - first:
+      213: 718799160403242360
+    second: Male Hat6_36
+  - first:
+      213: -1884022838321796760
+    second: Male Hat6_37
+  - first:
+      213: 8686610154637815102
+    second: Male Hat6_38
+  - first:
+      213: 7682272171533384602
+    second: Male Hat6_39
+  - first:
+      213: -824410818118964648
+    second: Male Hat6_40
+  - first:
+      213: -7702725251644195311
+    second: Male Hat6_41
+  - first:
+      213: -7571627537736335398
+    second: Male Hat6_42
+  - first:
+      213: 2598010424173012189
+    second: Male Hat6_43
+  - first:
+      213: -2385023516244755599
+    second: Male Hat6_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Hat6_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 415
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330d58cd0ae3365a0800000000000000
+      internalID: -6529306174141640653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 415
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c8e31cdff08e020800000000000000
+      internalID: 2371162786353810481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 416
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35224a8291baae50800000000000000
+      internalID: 6821459828548969789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 416
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89257651ef88188d0800000000000000
+      internalID: -2845842864659279208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 416
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81df1158af24fac80800000000000000
+      internalID: -8309349143733469928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 351
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f497555851edface0800000000000000
+      internalID: -1391649575821543089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 351
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d590d8a285c84e0800000000000000
+      internalID: -1978109196544418446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 352
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8287146cec91785f0800000000000000
+      internalID: -754606036681131992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 352
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96d056ef8e22f4e0800000000000000
+      internalID: -1949444493118744932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 351
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce1fcf2f8699ea80800000000000000
+      internalID: -8437046885175320888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 351
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb1bbdfc12b98b50800000000000000
+      internalID: 6595998966846528510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 352
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227cbfd311e2aef70800000000000000
+      internalID: 9217230238956373794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 352
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12828164bb653f30800000000000000
+      internalID: 4554665020629352986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 288
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d419e3219abbf50800000000000000
+      internalID: 6898293150072262021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 287
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199cf3fa1149070d0800000000000000
+      internalID: -3427076512753399407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 288
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1317d06dbc6b5a50800000000000000
+      internalID: 6510917246923510556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 288
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09308faa0a305dde0800000000000000
+      internalID: -1309136128083229808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 288
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916fedf98843ff4d0800000000000000
+      internalID: -3098700257205225959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 287
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f507769514dec91f0800000000000000
+      internalID: -1036692949273448353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 288
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2b13e0a24a68720800000000000000
+      internalID: 2848144314892137157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 288
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45485846566517640800000000000000
+      internalID: 5075933248501417044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_21
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 227
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2358d3e79f4b830800000000000000
+      internalID: 4086165082525217503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_22
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 227
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393433df259cdb2c0800000000000000
+      internalID: -4414150701480721517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 227
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3aa0fcac7bcf0790800000000000000
+      internalID: -7561601512993936838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_24
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 227
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7363327aa6302f80800000000000000
+      internalID: -8133440821342805125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 161
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6269ccf02cc22ca10800000000000000
+      internalID: 1928152802468337190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_26
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 161
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc52f04c474473550800000000000000
+      internalID: 6140451885239182797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 161
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fa31934945c5890800000000000000
+      internalID: -7468001086497640688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_28
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 161
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545fae7c7ab20a9c0800000000000000
+      internalID: -3918083676198734523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 95
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45b78fdde182bd70800000000000000
+      internalID: 9057444659252933962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 95
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3112defef04a0f420800000000000000
+      internalID: 2661807768132722963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 96
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4c59db987b5f560800000000000000
+      internalID: 7346980169343943911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 96
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaebfd77e80eee20800000000000000
+      internalID: 3381650160545950463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 93
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc78cb5f80d63470800000000000000
+      internalID: 8374109871280782539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 95
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef75125410cf2e6f0800000000000000
+      internalID: -656685513257691138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 31
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62543abd15d1c8f0800000000000000
+      internalID: -521901758143507859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 29
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d2fac2700b9f900800000000000000
+      internalID: 718799160403242360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 24
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8692b15e53b9ad5e0800000000000000
+      internalID: -1884022838321796760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_38
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 23
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3dec7979e90d8870800000000000000
+      internalID: 8686610154637815102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_39
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 24
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bbd1c66d9ec9a60800000000000000
+      internalID: 7682272171533384602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 23
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aa7059aba1f84f0800000000000000
+      internalID: -824410818118964648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 23
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ef055c13c6a1590800000000000000
+      internalID: -7702725251644195311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adff8a1eedc2ce690800000000000000
+      internalID: -7571627537736335398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4289747bcfd0420800000000000000
+      internalID: 2598010424173012189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Hat6_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b37459fb1b6eed0800000000000000
+      internalID: -2385023516244755599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Hat6_0: -6529306174141640653
+      Male Hat6_1: 2371162786353810481
+      Male Hat6_10: 6595998966846528510
+      Male Hat6_11: 9217230238956373794
+      Male Hat6_12: 4554665020629352986
+      Male Hat6_13: 6898293150072262021
+      Male Hat6_14: -3427076512753399407
+      Male Hat6_15: 6510917246923510556
+      Male Hat6_16: -1309136128083229808
+      Male Hat6_17: -3098700257205225959
+      Male Hat6_18: -1036692949273448353
+      Male Hat6_19: 2848144314892137157
+      Male Hat6_2: 6821459828548969789
+      Male Hat6_20: 5075933248501417044
+      Male Hat6_21: 4086165082525217503
+      Male Hat6_22: -4414150701480721517
+      Male Hat6_23: -7561601512993936838
+      Male Hat6_24: -8133440821342805125
+      Male Hat6_25: 1928152802468337190
+      Male Hat6_26: 6140451885239182797
+      Male Hat6_27: -7468001086497640688
+      Male Hat6_28: -3918083676198734523
+      Male Hat6_29: 9057444659252933962
+      Male Hat6_3: -2845842864659279208
+      Male Hat6_30: 2661807768132722963
+      Male Hat6_31: 7346980169343943911
+      Male Hat6_32: 3381650160545950463
+      Male Hat6_33: 8374109871280782539
+      Male Hat6_34: -656685513257691138
+      Male Hat6_35: -521901758143507859
+      Male Hat6_36: 718799160403242360
+      Male Hat6_37: -1884022838321796760
+      Male Hat6_38: 8686610154637815102
+      Male Hat6_39: 7682272171533384602
+      Male Hat6_4: -8309349143733469928
+      Male Hat6_40: -824410818118964648
+      Male Hat6_41: -7702725251644195311
+      Male Hat6_42: -7571627537736335398
+      Male Hat6_43: 2598010424173012189
+      Male Hat6_44: -2385023516244755599
+      Male Hat6_5: -1391649575821543089
+      Male Hat6_6: -1978109196544418446
+      Male Hat6_7: -754606036681131992
+      Male Hat6_8: -1949444493118744932
+      Male Hat6_9: -8437046885175320888
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 30200f1bdf229974e989f31ab0485eea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7731694572537592830
+    second: Female Red cap_0
+  - first:
+      213: -5033126551250774229
+    second: Female Red cap_1
+  - first:
+      213: -7787039860376754985
+    second: Female Red cap_2
+  - first:
+      213: 121379793346111191
+    second: Female Red cap_3
+  - first:
+      213: 6948642391165717682
+    second: Female Red cap_4
+  - first:
+      213: -6088827457056785486
+    second: Female Red cap_5
+  - first:
+      213: 7139932750356720319
+    second: Female Red cap_6
+  - first:
+      213: -3745969059445483524
+    second: Female Red cap_7
+  - first:
+      213: 7642999116923433723
+    second: Female Red cap_8
+  - first:
+      213: -7088937027268479631
+    second: Female Red cap_9
+  - first:
+      213: 5080511690433691950
+    second: Female Red cap_10
+  - first:
+      213: -1817357427992868622
+    second: Female Red cap_11
+  - first:
+      213: -3062214656551674849
+    second: Female Red cap_12
+  - first:
+      213: -2410865785496592106
+    second: Female Red cap_13
+  - first:
+      213: 2937894968768517992
+    second: Female Red cap_14
+  - first:
+      213: -3006273518480539135
+    second: Female Red cap_15
+  - first:
+      213: -8586882270902665014
+    second: Female Red cap_16
+  - first:
+      213: 3903063408714806074
+    second: Female Red cap_17
+  - first:
+      213: 1791800146362614605
+    second: Female Red cap_18
+  - first:
+      213: 5109787902074114466
+    second: Female Red cap_19
+  - first:
+      213: -7406980597875804378
+    second: Female Red cap_20
+  - first:
+      213: -637516273178790332
+    second: Female Red cap_21
+  - first:
+      213: 113291503954524912
+    second: Female Red cap_22
+  - first:
+      213: -5489306376704787344
+    second: Female Red cap_23
+  - first:
+      213: 6057115409117525679
+    second: Female Red cap_24
+  - first:
+      213: 1816105024872626307
+    second: Female Red cap_25
+  - first:
+      213: -4287581771028795898
+    second: Female Red cap_26
+  - first:
+      213: 6809629433111052764
+    second: Female Red cap_27
+  - first:
+      213: -185369285407098377
+    second: Female Red cap_28
+  - first:
+      213: 7385032905234807634
+    second: Female Red cap_29
+  - first:
+      213: -8777011294428391532
+    second: Female Red cap_30
+  - first:
+      213: -3108062611667692380
+    second: Female Red cap_31
+  - first:
+      213: 7892570862482677315
+    second: Female Red cap_32
+  - first:
+      213: 417396813715901273
+    second: Female Red cap_33
+  - first:
+      213: 2283521557803876251
+    second: Female Red cap_34
+  - first:
+      213: 2253552563269629976
+    second: Female Red cap_35
+  - first:
+      213: 6725131648739718052
+    second: Female Red cap_36
+  - first:
+      213: 2828034713555822049
+    second: Female Red cap_37
+  - first:
+      213: 8001521400842296700
+    second: Female Red cap_38
+  - first:
+      213: 7484898906318713624
+    second: Female Red cap_39
+  - first:
+      213: 5049290291074625422
+    second: Female Red cap_40
+  - first:
+      213: 7049558922556932618
+    second: Female Red cap_41
+  - first:
+      213: -4616964212459185447
+    second: Female Red cap_42
+  - first:
+      213: -2803152002111071977
+    second: Female Red cap_43
+  - first:
+      213: -3842394536256938452
+    second: Female Red cap_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Red cap_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb3bebdf3f7c4b60800000000000000
+      internalID: 7731694572537592830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b275c1b711eb62ab0800000000000000
+      internalID: -5033126551250774229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4af662180eee390800000000000000
+      internalID: -7787039860376754985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d62e49674a3fa100800000000000000
+      internalID: 121379793346111191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc47a470798e6060800000000000000
+      internalID: 6948642391165717682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb3c7310b3208ba0800000000000000
+      internalID: -6088827457056785486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaa039e103261360800000000000000
+      internalID: 7139932750356720319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7d528ccf4a30cc0800000000000000
+      internalID: -3745969059445483524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf278d6d333611a60800000000000000
+      internalID: 7642999116923433723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1757c8e15590f9d90800000000000000
+      internalID: -7088937027268479631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e210589f67a918640800000000000000
+      internalID: 5080511690433691950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8419a4c0377c6e0800000000000000
+      internalID: -1817357427992868622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c1e328ef3d085d0800000000000000
+      internalID: -3062214656551674849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61125566752ea8ed0800000000000000
+      internalID: -2410865785496592106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867dad098ef75c820800000000000000
+      internalID: 2937894968768517992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102cd41b9229746d0800000000000000
+      internalID: -3006273518480539135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac04fb2e11445d880800000000000000
+      internalID: -8586882270902665014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33754cad777a2630800000000000000
+      internalID: 3903063408714806074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43cf606db0cdd810800000000000000
+      internalID: 1791800146362614605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a157bc260d99e640800000000000000
+      internalID: 5109787902074114466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627f66dd36e153990800000000000000
+      internalID: -7406980597875804378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446b5a6c3561727f0800000000000000
+      internalID: -637516273178790332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa7749c50e729100800000000000000
+      internalID: 113291503954524912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c79391fe012d3b0800000000000000
+      internalID: -5489306376704787344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6bef36f523f0450800000000000000
+      internalID: 6057115409117525679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388b552e5e9143910800000000000000
+      internalID: 1816105024872626307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e636888137f74c0800000000000000
+      internalID: -4287581771028795898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd101a4f3e9a08e50800000000000000
+      internalID: 6809629433111052764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9ba07fd9f6d6df0800000000000000
+      internalID: -185369285407098377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b771bbc48ec7660800000000000000
+      internalID: 7385032905234807634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4971106fabac13680800000000000000
+      internalID: -8777011294428391532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4dfdb9581fdd4d0800000000000000
+      internalID: -3108062611667692380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ed0eef16b088d60800000000000000
+      internalID: 7892570862482677315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 99
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b8aebc034eac500800000000000000
+      internalID: 417396813715901273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fb8d912c2b0bf10800000000000000
+      internalID: 2283521557803876251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 36
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8187b50dd1a364f10800000000000000
+      internalID: 2253552563269629976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 35
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a33ede6a97745d50800000000000000
+      internalID: 6725131648739718052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5e7f1a6923f3720800000000000000
+      internalID: 2828034713555822049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_38
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d14e7f15d1b0f60800000000000000
+      internalID: 8001521400842296700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_39
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81336da06e3bfd760800000000000000
+      internalID: 7484898906318713624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_40
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fe45774cea21640800000000000000
+      internalID: 5049290291074625422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_41
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 26
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02013a6d7015d160800000000000000
+      internalID: 7049558922556932618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9daddafa28f3defb0800000000000000
+      internalID: -4616964212459185447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7199eb61b143919d0800000000000000
+      internalID: -2803152002111071977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Red cap_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ed083f6821daac0800000000000000
+      internalID: -3842394536256938452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Red cap_0: 7731694572537592830
+      Female Red cap_1: -5033126551250774229
+      Female Red cap_10: 5080511690433691950
+      Female Red cap_11: -1817357427992868622
+      Female Red cap_12: -3062214656551674849
+      Female Red cap_13: -2410865785496592106
+      Female Red cap_14: 2937894968768517992
+      Female Red cap_15: -3006273518480539135
+      Female Red cap_16: -8586882270902665014
+      Female Red cap_17: 3903063408714806074
+      Female Red cap_18: 1791800146362614605
+      Female Red cap_19: 5109787902074114466
+      Female Red cap_2: -7787039860376754985
+      Female Red cap_20: -7406980597875804378
+      Female Red cap_21: -637516273178790332
+      Female Red cap_22: 113291503954524912
+      Female Red cap_23: -5489306376704787344
+      Female Red cap_24: 6057115409117525679
+      Female Red cap_25: 1816105024872626307
+      Female Red cap_26: -4287581771028795898
+      Female Red cap_27: 6809629433111052764
+      Female Red cap_28: -185369285407098377
+      Female Red cap_29: 7385032905234807634
+      Female Red cap_3: 121379793346111191
+      Female Red cap_30: -8777011294428391532
+      Female Red cap_31: -3108062611667692380
+      Female Red cap_32: 7892570862482677315
+      Female Red cap_33: 417396813715901273
+      Female Red cap_34: 2283521557803876251
+      Female Red cap_35: 2253552563269629976
+      Female Red cap_36: 6725131648739718052
+      Female Red cap_37: 2828034713555822049
+      Female Red cap_38: 8001521400842296700
+      Female Red cap_39: 7484898906318713624
+      Female Red cap_4: 6948642391165717682
+      Female Red cap_40: 5049290291074625422
+      Female Red cap_41: 7049558922556932618
+      Female Red cap_42: -4616964212459185447
+      Female Red cap_43: -2803152002111071977
+      Female Red cap_44: -3842394536256938452
+      Female Red cap_5: -6088827457056785486
+      Female Red cap_6: 7139932750356720319
+      Female Red cap_7: -3745969059445483524
+      Female Red cap_8: 7642999116923433723
+      Female Red cap_9: -7088937027268479631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

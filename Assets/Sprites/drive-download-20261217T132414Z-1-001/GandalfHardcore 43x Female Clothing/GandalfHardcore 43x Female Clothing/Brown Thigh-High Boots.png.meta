@@ -1,0 +1,1937 @@
+fileFormatVersion: 2
+guid: 86eb517d79e4d3543a1a813e6c752556
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1971363805641189086
+    second: Brown Thigh-High Boots_0
+  - first:
+      213: 6772617101679028740
+    second: Brown Thigh-High Boots_1
+  - first:
+      213: -7885390965230302168
+    second: Brown Thigh-High Boots_2
+  - first:
+      213: 2000317777398480170
+    second: Brown Thigh-High Boots_3
+  - first:
+      213: -1410015677930822183
+    second: Brown Thigh-High Boots_4
+  - first:
+      213: -3928305039225005504
+    second: Brown Thigh-High Boots_5
+  - first:
+      213: 3611069795936629607
+    second: Brown Thigh-High Boots_6
+  - first:
+      213: 1076129831955369119
+    second: Brown Thigh-High Boots_7
+  - first:
+      213: 1886132041074456362
+    second: Brown Thigh-High Boots_8
+  - first:
+      213: -8610261822728335512
+    second: Brown Thigh-High Boots_9
+  - first:
+      213: -1899847051216676683
+    second: Brown Thigh-High Boots_10
+  - first:
+      213: -5318742955976878579
+    second: Brown Thigh-High Boots_11
+  - first:
+      213: -9040332050075035795
+    second: Brown Thigh-High Boots_12
+  - first:
+      213: -1896794979981115150
+    second: Brown Thigh-High Boots_13
+  - first:
+      213: 8941888052070208055
+    second: Brown Thigh-High Boots_14
+  - first:
+      213: -2766931023341357469
+    second: Brown Thigh-High Boots_15
+  - first:
+      213: 2978450226517774786
+    second: Brown Thigh-High Boots_16
+  - first:
+      213: 314621155878751047
+    second: Brown Thigh-High Boots_17
+  - first:
+      213: 7570626846600202935
+    second: Brown Thigh-High Boots_18
+  - first:
+      213: -3066969423519091048
+    second: Brown Thigh-High Boots_19
+  - first:
+      213: -469131026244732841
+    second: Brown Thigh-High Boots_20
+  - first:
+      213: -1988713476375337465
+    second: Brown Thigh-High Boots_21
+  - first:
+      213: 8848776251805832756
+    second: Brown Thigh-High Boots_22
+  - first:
+      213: 5756518651523546299
+    second: Brown Thigh-High Boots_23
+  - first:
+      213: -3773614242172267447
+    second: Brown Thigh-High Boots_24
+  - first:
+      213: -4128076229091189377
+    second: Brown Thigh-High Boots_25
+  - first:
+      213: -6490546683453634389
+    second: Brown Thigh-High Boots_26
+  - first:
+      213: -5054370038668420280
+    second: Brown Thigh-High Boots_27
+  - first:
+      213: 1522153727700776537
+    second: Brown Thigh-High Boots_28
+  - first:
+      213: 1439927875972927165
+    second: Brown Thigh-High Boots_29
+  - first:
+      213: 7141377868399613346
+    second: Brown Thigh-High Boots_30
+  - first:
+      213: -8127903337907096583
+    second: Brown Thigh-High Boots_31
+  - first:
+      213: 1058328859532231816
+    second: Brown Thigh-High Boots_32
+  - first:
+      213: -7186667115641769561
+    second: Brown Thigh-High Boots_33
+  - first:
+      213: -8199471711521008586
+    second: Brown Thigh-High Boots_34
+  - first:
+      213: 8104728681047000557
+    second: Brown Thigh-High Boots_35
+  - first:
+      213: -2665755553679678719
+    second: Brown Thigh-High Boots_36
+  - first:
+      213: 2443440348270842427
+    second: Brown Thigh-High Boots_37
+  - first:
+      213: -8657776963051951319
+    second: Brown Thigh-High Boots_38
+  - first:
+      213: -9133288061541711230
+    second: Brown Thigh-High Boots_39
+  - first:
+      213: -3057109230586439266
+    second: Brown Thigh-High Boots_40
+  - first:
+      213: 860772627202941723
+    second: Brown Thigh-High Boots_41
+  - first:
+      213: -4264816832695926613
+    second: Brown Thigh-High Boots_42
+  - first:
+      213: -8366094877268876721
+    second: Brown Thigh-High Boots_43
+  - first:
+      213: 3978250423964438342
+    second: Brown Thigh-High Boots_44
+  - first:
+      213: -54123512088269297
+    second: Brown Thigh-High Boots_45
+  - first:
+      213: 2120417739336793727
+    second: Brown Thigh-High Boots_46
+  - first:
+      213: 5136810087130049082
+    second: Brown Thigh-High Boots_47
+  - first:
+      213: 2935232203138674224
+    second: Brown Thigh-High Boots_48
+  - first:
+      213: 3311341059007305697
+    second: Brown Thigh-High Boots_49
+  - first:
+      213: 6788393391176017943
+    second: Brown Thigh-High Boots_50
+  - first:
+      213: 1181504822817048043
+    second: Brown Thigh-High Boots_51
+  - first:
+      213: -4979120500903914643
+    second: Brown Thigh-High Boots_52
+  - first:
+      213: -7162579778001291298
+    second: Brown Thigh-High Boots_53
+  - first:
+      213: 6952708330956889543
+    second: Brown Thigh-High Boots_54
+  - first:
+      213: -6601061738991451425
+    second: Brown Thigh-High Boots_55
+  - first:
+      213: 4232836914778735462
+    second: Brown Thigh-High Boots_56
+  - first:
+      213: -7560449254574061051
+    second: Brown Thigh-High Boots_57
+  - first:
+      213: 3548013931837110222
+    second: Brown Thigh-High Boots_58
+  - first:
+      213: 5391970100142449746
+    second: Brown Thigh-High Boots_59
+  - first:
+      213: 4106577542646543530
+    second: Brown Thigh-High Boots_60
+  - first:
+      213: 7863671107122712253
+    second: Brown Thigh-High Boots_61
+  - first:
+      213: 3061620296968593821
+    second: Brown Thigh-High Boots_62
+  - first:
+      213: 6136113947923377985
+    second: Brown Thigh-High Boots_63
+  - first:
+      213: -2087746204060819645
+    second: Brown Thigh-High Boots_64
+  - first:
+      213: -6184782180347448058
+    second: Brown Thigh-High Boots_65
+  - first:
+      213: -5783030443765640355
+    second: Brown Thigh-High Boots_66
+  - first:
+      213: -5388551213407952498
+    second: Brown Thigh-High Boots_67
+  - first:
+      213: 7765072287992452931
+    second: Brown Thigh-High Boots_68
+  - first:
+      213: 4058203166156502067
+    second: Brown Thigh-High Boots_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229d1b1401f44a4e0800000000000000
+      internalID: -1971363805641189086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a60510f5b2dfd50800000000000000
+      internalID: 6772617101679028740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_2
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c8f5a12b6719290800000000000000
+      internalID: -7885390965230302168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d3cbf9b6e82cb10800000000000000
+      internalID: 2000317777398480170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5a335263e9e6ce0800000000000000
+      internalID: -1410015677930822183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_5
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04add9f316bdb79c0800000000000000
+      internalID: -3928305039225005504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_6
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763f1fdd8d81d1230800000000000000
+      internalID: 3611069795936629607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_7
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c86ed616e2fee00800000000000000
+      internalID: 1076129831955369119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_8
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 383
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27b9b32913ec2a10800000000000000
+      internalID: 1886132041074456362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_9
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 383
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f8b29cd74328880800000000000000
+      internalID: -8610261822728335512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 323
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b818a83c2362a5e0800000000000000
+      internalID: -1899847051216676683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 319
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06136126770036b0800000000000000
+      internalID: -5318742955976878579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_12
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67d2bfe5e94a8280800000000000000
+      internalID: -9040332050075035795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_13
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 319
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f04b7ee30b3da5e0800000000000000
+      internalID: -1896794979981115150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 319
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73254f4aec7f71c70800000000000000
+      internalID: 8941888052070208055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_15
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 319
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366fab3e4e2e999d0800000000000000
+      internalID: -2766931023341357469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_16
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 319
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c116c453b4955920800000000000000
+      internalID: 2978450226517774786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_17
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 319
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bc9fa3642cd5400800000000000000
+      internalID: 314621155878751047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_18
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 319
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba04ae8105401960800000000000000
+      internalID: 7570626846600202935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_19
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 319
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896f82e0f8fef65d0800000000000000
+      internalID: -3066969423519091048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_20
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 260
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758719331df4d79f0800000000000000
+      internalID: -469131026244732841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 255
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706ad9041aba664e0800000000000000
+      internalID: -1988713476375337465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 255
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4369cc14e1b2dca70800000000000000
+      internalID: 8848776251805832756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_23
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 259
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcb8f6d63343ef40800000000000000
+      internalID: 5756518651523546299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_24
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 255
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94497f717dd61abc0800000000000000
+      internalID: -3773614242172267447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_25
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 255
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d19478a8026b6c0800000000000000
+      internalID: -4128076229091189377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_26
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 255
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba808a60e22fce5a0800000000000000
+      internalID: -6490546683453634389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_27
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 255
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b9ac1aa354bd9b0800000000000000
+      internalID: -5054370038668420280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_28
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 261
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956342920c6cf1510800000000000000
+      internalID: 1522153727700776537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_29
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 255
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe8c8d26c6abf310800000000000000
+      internalID: 1439927875972927165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_30
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 255
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a59bcca5554b1360800000000000000
+      internalID: 7141377868399613346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_31
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3f5574af2e33f80800000000000000
+      internalID: -8127903337907096583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_32
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88486ff8d70ffae00800000000000000
+      internalID: 1058328859532231816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_33
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1f03db554d34c90800000000000000
+      internalID: -7186667115641769561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_34
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 196
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6341de8cbef953e80800000000000000
+      internalID: -8199471711521008586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_35
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de50ab27bc7c97070800000000000000
+      internalID: 8104728681047000557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_36
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103e5ec9275510bd0800000000000000
+      internalID: -2665755553679678719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b325a840d08d8e120800000000000000
+      internalID: 2443440348270842427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_38
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b6ab419b569d780800000000000000
+      internalID: -8657776963051951319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_39
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2828d74f5ea004180800000000000000
+      internalID: -9133288061541711230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_40
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99d35f1a57f295d0800000000000000
+      internalID: -3057109230586439266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_41
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 129
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13afc4d42412fb00800000000000000
+      internalID: 860772627202941723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_42
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 137
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba08d07cfa350d4c0800000000000000
+      internalID: -4264816832695926613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_43
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f426c2bd809a5eb80800000000000000
+      internalID: -8366094877268876721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_44
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f82f3dea5953730800000000000000
+      internalID: 3978250423964438342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_45
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 63
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e6bf7d3f6bf3ff0800000000000000
+      internalID: -54123512088269297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_46
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 63
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e3b9013bc3d6d10800000000000000
+      internalID: 2120417739336793727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_47
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3aa70aee8d994740800000000000000
+      internalID: 5136810087130049082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_48
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e2e51232a0cb820800000000000000
+      internalID: 2935232203138674224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_49
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7db40262f34fd20800000000000000
+      internalID: 3311341059007305697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_50
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 63
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718e7a4a2d7353e50800000000000000
+      internalID: 6788393391176017943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_51
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5cb60606c856010800000000000000
+      internalID: 1181504822817048043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_52
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 63
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63d1c1f84c96eab0800000000000000
+      internalID: -4979120500903914643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_53
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 63
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed736d014a7699c90800000000000000
+      internalID: -7162579778001291298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_54
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd9595d36bfc7060800000000000000
+      internalID: 6952708330956889543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_55
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd20ef282515464a0800000000000000
+      internalID: -6601061738991451425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_56
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6630c895fbe0eba30800000000000000
+      internalID: 4232836914778735462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_57
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a0fbeb573e31790800000000000000
+      internalID: -7560449254574061051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_58
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 0
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7b9417fd31d3130800000000000000
+      internalID: 3548013931837110222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_59
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254a48afc3024da40800000000000000
+      internalID: 5391970100142449746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_60
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa43b08748e7df830800000000000000
+      internalID: 4106577542646543530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_61
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe4d8a553f512d60800000000000000
+      internalID: 7863671107122712253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_62
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9160fd507f0d7a20800000000000000
+      internalID: 3061620296968593821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_63
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fea47002bd72550800000000000000
+      internalID: 6136113947923377985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_64
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 0
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fd8c583e5d603e0800000000000000
+      internalID: -2087746204060819645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_65
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6057937106d3b2aa0800000000000000
+      internalID: -6184782180347448058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_66
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 0
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d535412837c8ebfa0800000000000000
+      internalID: -5783030443765640355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_67
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81a1de98350835b0800000000000000
+      internalID: -5388551213407952498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_68
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3471505da1413cb60800000000000000
+      internalID: 7765072287992452931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Brown Thigh-High Boots_69
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334bf114742a15830800000000000000
+      internalID: 4058203166156502067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Brown Thigh-High Boots_0: -1971363805641189086
+      Brown Thigh-High Boots_1: 6772617101679028740
+      Brown Thigh-High Boots_10: -1899847051216676683
+      Brown Thigh-High Boots_11: -5318742955976878579
+      Brown Thigh-High Boots_12: -9040332050075035795
+      Brown Thigh-High Boots_13: -1896794979981115150
+      Brown Thigh-High Boots_14: 8941888052070208055
+      Brown Thigh-High Boots_15: -2766931023341357469
+      Brown Thigh-High Boots_16: 2978450226517774786
+      Brown Thigh-High Boots_17: 314621155878751047
+      Brown Thigh-High Boots_18: 7570626846600202935
+      Brown Thigh-High Boots_19: -3066969423519091048
+      Brown Thigh-High Boots_2: -7885390965230302168
+      Brown Thigh-High Boots_20: -469131026244732841
+      Brown Thigh-High Boots_21: -1988713476375337465
+      Brown Thigh-High Boots_22: 8848776251805832756
+      Brown Thigh-High Boots_23: 5756518651523546299
+      Brown Thigh-High Boots_24: -3773614242172267447
+      Brown Thigh-High Boots_25: -4128076229091189377
+      Brown Thigh-High Boots_26: -6490546683453634389
+      Brown Thigh-High Boots_27: -5054370038668420280
+      Brown Thigh-High Boots_28: 1522153727700776537
+      Brown Thigh-High Boots_29: 1439927875972927165
+      Brown Thigh-High Boots_3: 2000317777398480170
+      Brown Thigh-High Boots_30: 7141377868399613346
+      Brown Thigh-High Boots_31: -8127903337907096583
+      Brown Thigh-High Boots_32: 1058328859532231816
+      Brown Thigh-High Boots_33: -7186667115641769561
+      Brown Thigh-High Boots_34: -8199471711521008586
+      Brown Thigh-High Boots_35: 8104728681047000557
+      Brown Thigh-High Boots_36: -2665755553679678719
+      Brown Thigh-High Boots_37: 2443440348270842427
+      Brown Thigh-High Boots_38: -8657776963051951319
+      Brown Thigh-High Boots_39: -9133288061541711230
+      Brown Thigh-High Boots_4: -1410015677930822183
+      Brown Thigh-High Boots_40: -3057109230586439266
+      Brown Thigh-High Boots_41: 860772627202941723
+      Brown Thigh-High Boots_42: -4264816832695926613
+      Brown Thigh-High Boots_43: -8366094877268876721
+      Brown Thigh-High Boots_44: 3978250423964438342
+      Brown Thigh-High Boots_45: -54123512088269297
+      Brown Thigh-High Boots_46: 2120417739336793727
+      Brown Thigh-High Boots_47: 5136810087130049082
+      Brown Thigh-High Boots_48: 2935232203138674224
+      Brown Thigh-High Boots_49: 3311341059007305697
+      Brown Thigh-High Boots_5: -3928305039225005504
+      Brown Thigh-High Boots_50: 6788393391176017943
+      Brown Thigh-High Boots_51: 1181504822817048043
+      Brown Thigh-High Boots_52: -4979120500903914643
+      Brown Thigh-High Boots_53: -7162579778001291298
+      Brown Thigh-High Boots_54: 6952708330956889543
+      Brown Thigh-High Boots_55: -6601061738991451425
+      Brown Thigh-High Boots_56: 4232836914778735462
+      Brown Thigh-High Boots_57: -7560449254574061051
+      Brown Thigh-High Boots_58: 3548013931837110222
+      Brown Thigh-High Boots_59: 5391970100142449746
+      Brown Thigh-High Boots_6: 3611069795936629607
+      Brown Thigh-High Boots_60: 4106577542646543530
+      Brown Thigh-High Boots_61: 7863671107122712253
+      Brown Thigh-High Boots_62: 3061620296968593821
+      Brown Thigh-High Boots_63: 6136113947923377985
+      Brown Thigh-High Boots_64: -2087746204060819645
+      Brown Thigh-High Boots_65: -6184782180347448058
+      Brown Thigh-High Boots_66: -5783030443765640355
+      Brown Thigh-High Boots_67: -5388551213407952498
+      Brown Thigh-High Boots_68: 7765072287992452931
+      Brown Thigh-High Boots_69: 4058203166156502067
+      Brown Thigh-High Boots_7: 1076129831955369119
+      Brown Thigh-High Boots_8: 1886132041074456362
+      Brown Thigh-High Boots_9: -8610261822728335512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

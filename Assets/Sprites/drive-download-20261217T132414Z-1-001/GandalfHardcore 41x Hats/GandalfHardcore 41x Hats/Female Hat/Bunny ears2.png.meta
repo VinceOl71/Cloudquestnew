@@ -1,0 +1,2431 @@
+fileFormatVersion: 2
+guid: 243e62add82ea274e9b3cd039b70f49c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4509655449991639747
+    second: Bunny ears2_0
+  - first:
+      213: 7597195357141246547
+    second: Bunny ears2_1
+  - first:
+      213: 3575305645250790472
+    second: Bunny ears2_2
+  - first:
+      213: -2673245713640444043
+    second: Bunny ears2_3
+  - first:
+      213: 1277296592884534775
+    second: Bunny ears2_4
+  - first:
+      213: 8897341382144163472
+    second: Bunny ears2_5
+  - first:
+      213: -2596666305934974237
+    second: Bunny ears2_6
+  - first:
+      213: 4401892079941051959
+    second: Bunny ears2_7
+  - first:
+      213: 5827777488233124857
+    second: Bunny ears2_8
+  - first:
+      213: 7064986885915416726
+    second: Bunny ears2_9
+  - first:
+      213: 774788542790192152
+    second: Bunny ears2_10
+  - first:
+      213: 7003904851292312010
+    second: Bunny ears2_11
+  - first:
+      213: -2502806513162528648
+    second: Bunny ears2_12
+  - first:
+      213: -1754950070293606123
+    second: Bunny ears2_13
+  - first:
+      213: -512355876536596640
+    second: Bunny ears2_14
+  - first:
+      213: 4737452557282848113
+    second: Bunny ears2_15
+  - first:
+      213: 6145754455632048493
+    second: Bunny ears2_16
+  - first:
+      213: 8816798348839068749
+    second: Bunny ears2_17
+  - first:
+      213: 1877888013736028299
+    second: Bunny ears2_18
+  - first:
+      213: 2167251225641136073
+    second: Bunny ears2_19
+  - first:
+      213: 2552826483204678928
+    second: Bunny ears2_20
+  - first:
+      213: -8035680207980265149
+    second: Bunny ears2_21
+  - first:
+      213: -6663212862048060389
+    second: Bunny ears2_22
+  - first:
+      213: -1915789792591167626
+    second: Bunny ears2_23
+  - first:
+      213: -4281341268859488452
+    second: Bunny ears2_24
+  - first:
+      213: -195804252984968768
+    second: Bunny ears2_25
+  - first:
+      213: 3508579901278372492
+    second: Bunny ears2_26
+  - first:
+      213: -5654726315251587980
+    second: Bunny ears2_27
+  - first:
+      213: -6448021314511136672
+    second: Bunny ears2_28
+  - first:
+      213: 485291807016297868
+    second: Bunny ears2_29
+  - first:
+      213: -6903641926672813899
+    second: Bunny ears2_30
+  - first:
+      213: 6469054906529498084
+    second: Bunny ears2_31
+  - first:
+      213: -8936138711877028191
+    second: Bunny ears2_32
+  - first:
+      213: 6923774965205069861
+    second: Bunny ears2_33
+  - first:
+      213: 371379955800114217
+    second: Bunny ears2_34
+  - first:
+      213: 5089780493163047206
+    second: Bunny ears2_35
+  - first:
+      213: -1587468786341005668
+    second: Bunny ears2_36
+  - first:
+      213: -9136989894294411791
+    second: Bunny ears2_37
+  - first:
+      213: -3591286142331902500
+    second: Bunny ears2_38
+  - first:
+      213: 3590749173238424806
+    second: Bunny ears2_39
+  - first:
+      213: -5655264178713591527
+    second: Bunny ears2_40
+  - first:
+      213: -4722000305344644457
+    second: Bunny ears2_41
+  - first:
+      213: 96890425080597814
+    second: Bunny ears2_42
+  - first:
+      213: -1959760090949820059
+    second: Bunny ears2_43
+  - first:
+      213: 9022769918224611567
+    second: Bunny ears2_44
+  - first:
+      213: -5306028268634166912
+    second: Bunny ears2_45
+  - first:
+      213: -9214794400528255284
+    second: Bunny ears2_46
+  - first:
+      213: -7329163759503373091
+    second: Bunny ears2_47
+  - first:
+      213: -3390695547692698140
+    second: Bunny ears2_48
+  - first:
+      213: 6111085388000281765
+    second: Bunny ears2_49
+  - first:
+      213: -4980580936095524188
+    second: Bunny ears2_50
+  - first:
+      213: -6188356900224188280
+    second: Bunny ears2_51
+  - first:
+      213: 8065984909573576605
+    second: Bunny ears2_52
+  - first:
+      213: 7141414153094751186
+    second: Bunny ears2_53
+  - first:
+      213: -9027259742973100297
+    second: Bunny ears2_54
+  - first:
+      213: 5680294252153406581
+    second: Bunny ears2_55
+  - first:
+      213: 4915523470735419690
+    second: Bunny ears2_56
+  - first:
+      213: -9166177665515003603
+    second: Bunny ears2_57
+  - first:
+      213: -5927021372532644688
+    second: Bunny ears2_58
+  - first:
+      213: 7279465411805280070
+    second: Bunny ears2_59
+  - first:
+      213: -5470580251928722855
+    second: Bunny ears2_60
+  - first:
+      213: 2221762514214646056
+    second: Bunny ears2_61
+  - first:
+      213: -5567211282533646543
+    second: Bunny ears2_62
+  - first:
+      213: -5573722131396851737
+    second: Bunny ears2_63
+  - first:
+      213: -9134905725138413536
+    second: Bunny ears2_64
+  - first:
+      213: -4833015097732895137
+    second: Bunny ears2_65
+  - first:
+      213: -3319817098647387253
+    second: Bunny ears2_66
+  - first:
+      213: 4347910453309671547
+    second: Bunny ears2_67
+  - first:
+      213: -7572705558308427751
+    second: Bunny ears2_68
+  - first:
+      213: -4186933215467702675
+    second: Bunny ears2_69
+  - first:
+      213: -1839658204285087673
+    second: Bunny ears2_70
+  - first:
+      213: -3513744458004060159
+    second: Bunny ears2_71
+  - first:
+      213: 2793894729838497848
+    second: Bunny ears2_72
+  - first:
+      213: 6127720412023324528
+    second: Bunny ears2_73
+  - first:
+      213: -3470613738679247260
+    second: Bunny ears2_74
+  - first:
+      213: 8513999026609081448
+    second: Bunny ears2_75
+  - first:
+      213: 7168900841030791879
+    second: Bunny ears2_76
+  - first:
+      213: -4523669662127521169
+    second: Bunny ears2_77
+  - first:
+      213: 5686677715330103552
+    second: Bunny ears2_78
+  - first:
+      213: 1746063603478879230
+    second: Bunny ears2_79
+  - first:
+      213: -8779894855949451947
+    second: Bunny ears2_80
+  - first:
+      213: 2976164491765111070
+    second: Bunny ears2_81
+  - first:
+      213: 2267289297071872208
+    second: Bunny ears2_82
+  - first:
+      213: -2158713545376334286
+    second: Bunny ears2_83
+  - first:
+      213: 6557436465383156864
+    second: Bunny ears2_84
+  - first:
+      213: 4079632019439816032
+    second: Bunny ears2_85
+  - first:
+      213: 2230113724467652515
+    second: Bunny ears2_86
+  - first:
+      213: -5595426838320508193
+    second: Bunny ears2_87
+  - first:
+      213: 8775410608449576957
+    second: Bunny ears2_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bunny ears2_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 424
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d08dbe24c7a61c0800000000000000
+      internalID: -4509655449991639747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 423
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352a6a7fce8ae6960800000000000000
+      internalID: 7597195357141246547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_2
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 424
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8444f94aa890e9130800000000000000
+      internalID: 3575305645250790472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_3
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 423
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f2029df29b6ead0800000000000000
+      internalID: -2673245713640444043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_4
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 425
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd03bbdb7ed9b110800000000000000
+      internalID: 1277296592884534775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_5
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 424
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ef510d8d4b97b70800000000000000
+      internalID: 8897341382144163472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_6
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 425
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e22582a0c9c6fbd0800000000000000
+      internalID: -2596666305934974237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_7
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 424
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736ed744689a61d30800000000000000
+      internalID: 4401892079941051959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_8
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 425
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f35728afbc60e050800000000000000
+      internalID: 5827777488233124857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_9
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 424
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69818cd0420eb0260800000000000000
+      internalID: 7064986885915416726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_10
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 360
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c4d0d131a90ca00800000000000000
+      internalID: 774788542790192152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_11
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 359
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1d9ed9a5ed23160800000000000000
+      internalID: 7003904851292312010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_12
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 360
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878d9699cbe344dd0800000000000000
+      internalID: -2502806513162528648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_13
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 359
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5115a9d853a25a7e0800000000000000
+      internalID: -1754950070293606123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_14
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 361
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067c37c7b0fb3e8f0800000000000000
+      internalID: -512355876536596640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 360
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d2c113000deb140800000000000000
+      internalID: 4737452557282848113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_16
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 361
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61f8b4ad1b1a4550800000000000000
+      internalID: 6145754455632048493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_17
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 360
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44adc6826f8b5a70800000000000000
+      internalID: 8816798348839068749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_18
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 360
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8823b2f2399f0a10800000000000000
+      internalID: 1877888013736028299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_19
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 359
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfae53d18f931e10800000000000000
+      internalID: 2167251225641136073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_20
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 360
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015ef9839267d6320800000000000000
+      internalID: 2552826483204678928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_21
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 359
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34103bafc678b7090800000000000000
+      internalID: -8035680207980265149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_22
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 361
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cbfc684338783a0800000000000000
+      internalID: -6663212862048060389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_23
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 360
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fb84c755fb965e0800000000000000
+      internalID: -1915789792591167626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_24
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 361
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37f86bacce9594c0800000000000000
+      internalID: -4281341268859488452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_25
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 360
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9f15fb11d584df0800000000000000
+      internalID: -195804252984968768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_26
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 297
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82c5c9b4daf0b030800000000000000
+      internalID: 3508579901278372492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_27
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 296
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474206550606681b0800000000000000
+      internalID: -5654726315251587980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_28
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 296
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0689a6c07c60486a0800000000000000
+      internalID: -6448021314511136672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_29
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 295
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c852d99c35a1cb600800000000000000
+      internalID: 485291807016297868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_30
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 297
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b07c28ae365130a0800000000000000
+      internalID: -6903641926672813899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 296
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e34038b923b6c950800000000000000
+      internalID: 6469054906529498084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_32
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 297
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6f3feef257cf380800000000000000
+      internalID: -8936138711877028191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_33
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 296
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5207ac9a5a0361060800000000000000
+      internalID: 6923774965205069861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_34
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 297
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9248a262a18672500800000000000000
+      internalID: 371379955800114217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_35
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 296
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62922b7446882a640800000000000000
+      internalID: 5089780493163047206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_36
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 296
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96bf12bc8d28f9e0800000000000000
+      internalID: -1587468786341005668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_37
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 295
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f56f3ad914e23180800000000000000
+      internalID: -9136989894294411791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_38
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 297
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5268fe740392ec0800000000000000
+      internalID: -3591286142331902500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_39
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 296
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e467643957e4d130800000000000000
+      internalID: 3590749173238424806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_40
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 297
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91109cc31377481b0800000000000000
+      internalID: -5655264178713591527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_41
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 296
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a75a29db5187eb0800000000000000
+      internalID: -4722000305344644457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_42
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 236
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dc0190459385100800000000000000
+      internalID: 96890425080597814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_43
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 235
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561e2fd94988dc4e0800000000000000
+      internalID: -1959760090949820059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_44
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 236
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8bbd99f61573d70800000000000000
+      internalID: 9022769918224611567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_45
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 235
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08921e7f6633d56b0800000000000000
+      internalID: -5306028268634166912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_46
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 236
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6314690597e1080800000000000000
+      internalID: -9214794400528255284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_47
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 235
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc822e6464994a90800000000000000
+      internalID: -7329163759503373091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_48
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 236
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e537423d54d1f0d0800000000000000
+      internalID: -3390695547692698140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_49
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 235
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a446df48cfeec450800000000000000
+      internalID: 6111085388000281765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_50
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 169
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa91f0e60c61eab0800000000000000
+      internalID: -4980580936095524188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_51
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 168
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880ccc2cf2a8e1aa0800000000000000
+      internalID: -6188356900224188280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_52
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 169
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d975bc23a8220ff60800000000000000
+      internalID: 8065984909573576605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_53
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 168
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3e82dd5566b1360800000000000000
+      internalID: 7141414153094751186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_54
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 169
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe77ec971bb8b280800000000000000
+      internalID: -9027259742973100297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_55
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 168
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5740c4fd68574de40800000000000000
+      internalID: 5680294252153406581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_56
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 169
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29a7469d82773440800000000000000
+      internalID: 4915523470735419690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_57
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 168
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21ebda4af13bc080800000000000000
+      internalID: -9166177665515003603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_58
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 104
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b42b02e67dfebda0800000000000000
+      internalID: -5927021372532644688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_59
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 103
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6477569493bd50560800000000000000
+      internalID: 7279465411805280070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_60
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 104
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9528588ce389414b0800000000000000
+      internalID: -5470580251928722855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_61
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 103
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821fa0b3c3945de10800000000000000
+      internalID: 2221762514214646056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_62
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 105
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ff80bb5da4db2b0800000000000000
+      internalID: -5567211282533646543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_63
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 104
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e78b59904926a2b0800000000000000
+      internalID: -5573722131396851737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_64
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 105
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028517c44ab4a3180800000000000000
+      internalID: -9134905725138413536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_65
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 104
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ee781006eadecb0800000000000000
+      internalID: -4833015097732895137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_66
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 103
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83cadb10f3ade1d0800000000000000
+      internalID: -3319817098647387253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_67
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 102
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b780bb46581e65c30800000000000000
+      internalID: 4347910453309671547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_68
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 104
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9186668aa6858e690800000000000000
+      internalID: -7572705558308427751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_69
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 103
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6673c18c6605e5c0800000000000000
+      internalID: -4186933215467702675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_70
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 40
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74054713c983876e0800000000000000
+      internalID: -1839658204285087673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_71
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 39
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108ab25380cac3fc0800000000000000
+      internalID: -3513744458004060159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_72
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 38
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8301cdf3478e5c620800000000000000
+      internalID: 2793894729838497848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_73
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 37
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f7f89af390a0550800000000000000
+      internalID: 6127720412023324528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_74
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 32
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ede695137e5dfc0800000000000000
+      internalID: -3470613738679247260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_75
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 31
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c4e0f610dc72670800000000000000
+      internalID: 8513999026609081448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_76
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 31
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2b3ab155d0d7360800000000000000
+      internalID: 7168900841030791879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_77
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 30
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f628da3e862b831c0800000000000000
+      internalID: -4523669662127521169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_78
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 32
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0097166b0432bee40800000000000000
+      internalID: 5686677715330103552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_79
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 31
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbd898a8934b3810800000000000000
+      internalID: 1746063603478879230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_80
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 31
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d7ad9752c872680800000000000000
+      internalID: -8779894855949451947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_81
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 30
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e195acc36d57d4920800000000000000
+      internalID: 2976164491765111070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_82
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 31
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d893036a97077f10800000000000000
+      internalID: 2267289297071872208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_83
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 30
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ef404c775ba02e0800000000000000
+      internalID: -2158713545376334286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_84
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 5
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c2b54f8b1b00b50800000000000000
+      internalID: 6557436465383156864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_85
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d0505f4b3cd9830800000000000000
+      internalID: 4079632019439816032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_86
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a72e93ed94f2fe10800000000000000
+      internalID: 2230113724467652515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_87
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 5
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd21837bfec0952b0800000000000000
+      internalID: -5595426838320508193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bunny ears2_88
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd4da447588c970800000000000000
+      internalID: 8775410608449576957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bunny ears2_0: -4509655449991639747
+      Bunny ears2_1: 7597195357141246547
+      Bunny ears2_10: 774788542790192152
+      Bunny ears2_11: 7003904851292312010
+      Bunny ears2_12: -2502806513162528648
+      Bunny ears2_13: -1754950070293606123
+      Bunny ears2_14: -512355876536596640
+      Bunny ears2_15: 4737452557282848113
+      Bunny ears2_16: 6145754455632048493
+      Bunny ears2_17: 8816798348839068749
+      Bunny ears2_18: 1877888013736028299
+      Bunny ears2_19: 2167251225641136073
+      Bunny ears2_2: 3575305645250790472
+      Bunny ears2_20: 2552826483204678928
+      Bunny ears2_21: -8035680207980265149
+      Bunny ears2_22: -6663212862048060389
+      Bunny ears2_23: -1915789792591167626
+      Bunny ears2_24: -4281341268859488452
+      Bunny ears2_25: -195804252984968768
+      Bunny ears2_26: 3508579901278372492
+      Bunny ears2_27: -5654726315251587980
+      Bunny ears2_28: -6448021314511136672
+      Bunny ears2_29: 485291807016297868
+      Bunny ears2_3: -2673245713640444043
+      Bunny ears2_30: -6903641926672813899
+      Bunny ears2_31: 6469054906529498084
+      Bunny ears2_32: -8936138711877028191
+      Bunny ears2_33: 6923774965205069861
+      Bunny ears2_34: 371379955800114217
+      Bunny ears2_35: 5089780493163047206
+      Bunny ears2_36: -1587468786341005668
+      Bunny ears2_37: -9136989894294411791
+      Bunny ears2_38: -3591286142331902500
+      Bunny ears2_39: 3590749173238424806
+      Bunny ears2_4: 1277296592884534775
+      Bunny ears2_40: -5655264178713591527
+      Bunny ears2_41: -4722000305344644457
+      Bunny ears2_42: 96890425080597814
+      Bunny ears2_43: -1959760090949820059
+      Bunny ears2_44: 9022769918224611567
+      Bunny ears2_45: -5306028268634166912
+      Bunny ears2_46: -9214794400528255284
+      Bunny ears2_47: -7329163759503373091
+      Bunny ears2_48: -3390695547692698140
+      Bunny ears2_49: 6111085388000281765
+      Bunny ears2_5: 8897341382144163472
+      Bunny ears2_50: -4980580936095524188
+      Bunny ears2_51: -6188356900224188280
+      Bunny ears2_52: 8065984909573576605
+      Bunny ears2_53: 7141414153094751186
+      Bunny ears2_54: -9027259742973100297
+      Bunny ears2_55: 5680294252153406581
+      Bunny ears2_56: 4915523470735419690
+      Bunny ears2_57: -9166177665515003603
+      Bunny ears2_58: -5927021372532644688
+      Bunny ears2_59: 7279465411805280070
+      Bunny ears2_6: -2596666305934974237
+      Bunny ears2_60: -5470580251928722855
+      Bunny ears2_61: 2221762514214646056
+      Bunny ears2_62: -5567211282533646543
+      Bunny ears2_63: -5573722131396851737
+      Bunny ears2_64: -9134905725138413536
+      Bunny ears2_65: -4833015097732895137
+      Bunny ears2_66: -3319817098647387253
+      Bunny ears2_67: 4347910453309671547
+      Bunny ears2_68: -7572705558308427751
+      Bunny ears2_69: -4186933215467702675
+      Bunny ears2_7: 4401892079941051959
+      Bunny ears2_70: -1839658204285087673
+      Bunny ears2_71: -3513744458004060159
+      Bunny ears2_72: 2793894729838497848
+      Bunny ears2_73: 6127720412023324528
+      Bunny ears2_74: -3470613738679247260
+      Bunny ears2_75: 8513999026609081448
+      Bunny ears2_76: 7168900841030791879
+      Bunny ears2_77: -4523669662127521169
+      Bunny ears2_78: 5686677715330103552
+      Bunny ears2_79: 1746063603478879230
+      Bunny ears2_8: 5827777488233124857
+      Bunny ears2_80: -8779894855949451947
+      Bunny ears2_81: 2976164491765111070
+      Bunny ears2_82: 2267289297071872208
+      Bunny ears2_83: -2158713545376334286
+      Bunny ears2_84: 6557436465383156864
+      Bunny ears2_85: 4079632019439816032
+      Bunny ears2_86: 2230113724467652515
+      Bunny ears2_87: -5595426838320508193
+      Bunny ears2_88: 8775410608449576957
+      Bunny ears2_9: 7064986885915416726
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

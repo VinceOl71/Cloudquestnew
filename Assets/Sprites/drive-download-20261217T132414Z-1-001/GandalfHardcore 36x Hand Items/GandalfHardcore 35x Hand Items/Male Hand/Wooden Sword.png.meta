@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 28689229bddda354aa0cf08425cdc926
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4476182205578675844
+    second: Wooden Sword_0
+  - first:
+      213: -7185555285436683542
+    second: Wooden Sword_1
+  - first:
+      213: 6627654367617968683
+    second: Wooden Sword_2
+  - first:
+      213: 4940220272345004179
+    second: Wooden Sword_3
+  - first:
+      213: -2532783528790616146
+    second: Wooden Sword_4
+  - first:
+      213: 9101490244366846655
+    second: Wooden Sword_5
+  - first:
+      213: 7576972222276914512
+    second: Wooden Sword_6
+  - first:
+      213: -2889873875920955516
+    second: Wooden Sword_7
+  - first:
+      213: -3122350182978925969
+    second: Wooden Sword_8
+  - first:
+      213: 4304165002528219460
+    second: Wooden Sword_9
+  - first:
+      213: 7716136680329558021
+    second: Wooden Sword_10
+  - first:
+      213: 29163977730206310
+    second: Wooden Sword_11
+  - first:
+      213: 1430427624396750223
+    second: Wooden Sword_12
+  - first:
+      213: 6522858580351016610
+    second: Wooden Sword_13
+  - first:
+      213: -7598562198870771934
+    second: Wooden Sword_14
+  - first:
+      213: -4745695191885303281
+    second: Wooden Sword_15
+  - first:
+      213: 2493452216459316542
+    second: Wooden Sword_16
+  - first:
+      213: -7522855147783360012
+    second: Wooden Sword_17
+  - first:
+      213: 158906035711280609
+    second: Wooden Sword_18
+  - first:
+      213: 5348886076602890719
+    second: Wooden Sword_19
+  - first:
+      213: -734779259692158532
+    second: Wooden Sword_20
+  - first:
+      213: 686746359555786457
+    second: Wooden Sword_21
+  - first:
+      213: -6030621390933012155
+    second: Wooden Sword_22
+  - first:
+      213: 5962767623881333268
+    second: Wooden Sword_23
+  - first:
+      213: -7077415383471105136
+    second: Wooden Sword_24
+  - first:
+      213: -9068071251025878646
+    second: Wooden Sword_25
+  - first:
+      213: -1972481513201480834
+    second: Wooden Sword_26
+  - first:
+      213: 2026562877462080632
+    second: Wooden Sword_27
+  - first:
+      213: 189229132871516197
+    second: Wooden Sword_28
+  - first:
+      213: 7255003498126552527
+    second: Wooden Sword_29
+  - first:
+      213: -3988950829223224343
+    second: Wooden Sword_30
+  - first:
+      213: 8876594483380108877
+    second: Wooden Sword_31
+  - first:
+      213: -7612248379916149777
+    second: Wooden Sword_32
+  - first:
+      213: 7792879031894588313
+    second: Wooden Sword_33
+  - first:
+      213: 7559108492042953140
+    second: Wooden Sword_34
+  - first:
+      213: -7631420894921720610
+    second: Wooden Sword_35
+  - first:
+      213: -8300514987292456953
+    second: Wooden Sword_36
+  - first:
+      213: 8819719166799325834
+    second: Wooden Sword_37
+  - first:
+      213: 1861605552714663835
+    second: Wooden Sword_38
+  - first:
+      213: -8933877773874122786
+    second: Wooden Sword_39
+  - first:
+      213: -8785793495030092929
+    second: Wooden Sword_40
+  - first:
+      213: -5539154614900097722
+    second: Wooden Sword_41
+  - first:
+      213: 2551436076410838895
+    second: Wooden Sword_42
+  - first:
+      213: 3094574982141788123
+    second: Wooden Sword_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wooden Sword_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 389
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486017900089e1e30800000000000000
+      internalID: 4476182205578675844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 390
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeaad91e987c74c90800000000000000
+      internalID: -7185555285436683542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 391
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a6fe358882afb50800000000000000
+      internalID: 6627654367617968683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_3
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 390
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398be4dc9203f8440800000000000000
+      internalID: 4940220272345004179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_4
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 390
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea79971ccceb9dcd0800000000000000
+      internalID: -2532783528790616146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_5
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 331
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba4b2ec72dfe4e70800000000000000
+      internalID: 9101490244366846655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 332
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d41d57710d62960800000000000000
+      internalID: 7576972222276914512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_7
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 332
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487dc04650b15e7d0800000000000000
+      internalID: -2889873875920955516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_8
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 333
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a4a2f2d0f2ba4d0800000000000000
+      internalID: -3122350182978925969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_9
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 331
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441ec5ee3477bbb30800000000000000
+      internalID: 4304165002528219460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_10
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 331
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508b76dcd69351b60800000000000000
+      internalID: 7716136680329558021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_11
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 333
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66aa8d4bb7c976000800000000000000
+      internalID: 29163977730206310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 333
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8df21d7856e9d310800000000000000
+      internalID: 1430427624396750223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_13
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 272
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae5ee9b159d58a50800000000000000
+      internalID: 6522858580351016610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_14
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 269
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227b89460fb7c8690800000000000000
+      internalID: -7598562198870771934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_15
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 268
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02b563ed57e32eb0800000000000000
+      internalID: -4745695191885303281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 269
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3dc77a74958a9220800000000000000
+      internalID: 2493452216459316542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_17
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 269
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f177a3d913799790800000000000000
+      internalID: -7522855147783360012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_18
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 268
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e58c33923c843200800000000000000
+      internalID: 158906035711280609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_19
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 269
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9b2fb0c8f0b3a40800000000000000
+      internalID: 5348886076602890719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_20
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 271
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb179b5082a8dc5f0800000000000000
+      internalID: -734779259692158532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_21
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 202
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d68d1cec20d78900800000000000000
+      internalID: 686746359555786457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 202
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541d09aebcdee4ca0800000000000000
+      internalID: -6030621390933012155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_23
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 202
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a95a3df8100c250800000000000000
+      internalID: 5962767623881333268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_24
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 202
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bd15cd438f7cd90800000000000000
+      internalID: -7077415383471105136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_25
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 172
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81abaced3db72280800000000000000
+      internalID: -9068071251025878646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_26
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 172
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bc99fa38650a4e0800000000000000
+      internalID: -1972481513201480834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_27
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 172
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cee1a233ccf1c10800000000000000
+      internalID: 2026562877462080632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_28
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 172
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52046fdc4e640a200800000000000000
+      internalID: 189229132871516197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_29
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 104
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdac0e2e33fea460800000000000000
+      internalID: 7255003498126552527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 102
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb56adea5664a8c0800000000000000
+      internalID: -3988950829223224343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_31
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 102
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e301507afff2b70800000000000000
+      internalID: 8876594483380108877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 81
+        width: 53
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb1e0d0e6cdb5690800000000000000
+      internalID: -7612248379916149777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bbaa9e03ed52c60800000000000000
+      internalID: 7792879031894588313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_34
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 69
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1ebd6af1957e860800000000000000
+      internalID: 7559108492042953140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 72
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc72ba012fb71690800000000000000
+      internalID: -7631420894921720610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_36
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 5
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70880a9d895aecc80800000000000000
+      internalID: -8300514987292456953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_37
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 6
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a27c37adfe56a70800000000000000
+      internalID: 8819719166799325834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_38
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97c3711360c5d910800000000000000
+      internalID: 1861605552714663835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_39
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfa9759f7d740480800000000000000
+      internalID: -8933877773874122786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_40
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b2bca8d57921680800000000000000
+      internalID: -8785793495030092929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 28
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64df9e6b938f023b0800000000000000
+      internalID: -5539154614900097722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_42
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f9599e795886320800000000000000
+      internalID: 2551436076410838895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wooden Sword_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf3f5dec8322fa20800000000000000
+      internalID: 3094574982141788123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wooden Sword_0: 4476182205578675844
+      Wooden Sword_1: -7185555285436683542
+      Wooden Sword_10: 7716136680329558021
+      Wooden Sword_11: 29163977730206310
+      Wooden Sword_12: 1430427624396750223
+      Wooden Sword_13: 6522858580351016610
+      Wooden Sword_14: -7598562198870771934
+      Wooden Sword_15: -4745695191885303281
+      Wooden Sword_16: 2493452216459316542
+      Wooden Sword_17: -7522855147783360012
+      Wooden Sword_18: 158906035711280609
+      Wooden Sword_19: 5348886076602890719
+      Wooden Sword_2: 6627654367617968683
+      Wooden Sword_20: -734779259692158532
+      Wooden Sword_21: 686746359555786457
+      Wooden Sword_22: -6030621390933012155
+      Wooden Sword_23: 5962767623881333268
+      Wooden Sword_24: -7077415383471105136
+      Wooden Sword_25: -9068071251025878646
+      Wooden Sword_26: -1972481513201480834
+      Wooden Sword_27: 2026562877462080632
+      Wooden Sword_28: 189229132871516197
+      Wooden Sword_29: 7255003498126552527
+      Wooden Sword_3: 4940220272345004179
+      Wooden Sword_30: -3988950829223224343
+      Wooden Sword_31: 8876594483380108877
+      Wooden Sword_32: -7612248379916149777
+      Wooden Sword_33: 7792879031894588313
+      Wooden Sword_34: 7559108492042953140
+      Wooden Sword_35: -7631420894921720610
+      Wooden Sword_36: -8300514987292456953
+      Wooden Sword_37: 8819719166799325834
+      Wooden Sword_38: 1861605552714663835
+      Wooden Sword_39: -8933877773874122786
+      Wooden Sword_4: -2532783528790616146
+      Wooden Sword_40: -8785793495030092929
+      Wooden Sword_41: -5539154614900097722
+      Wooden Sword_42: 2551436076410838895
+      Wooden Sword_43: 3094574982141788123
+      Wooden Sword_5: 9101490244366846655
+      Wooden Sword_6: 7576972222276914512
+      Wooden Sword_7: -2889873875920955516
+      Wooden Sword_8: -3122350182978925969
+      Wooden Sword_9: 4304165002528219460
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 27db6db91c9b73545b8bb34dd7671ba1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2361877921277094789
+    second: Iron Pickaxe_0
+  - first:
+      213: -749466256645789164
+    second: Iron Pickaxe_1
+  - first:
+      213: -1722011211112763774
+    second: Iron Pickaxe_2
+  - first:
+      213: -2875278548048802995
+    second: Iron Pickaxe_3
+  - first:
+      213: 759126243475800234
+    second: Iron Pickaxe_4
+  - first:
+      213: -6885445386503548259
+    second: Iron Pickaxe_5
+  - first:
+      213: 658790121143937381
+    second: Iron Pickaxe_6
+  - first:
+      213: 4945991573900108215
+    second: Iron Pickaxe_7
+  - first:
+      213: 1765264269843033803
+    second: Iron Pickaxe_8
+  - first:
+      213: -6069238478768696601
+    second: Iron Pickaxe_9
+  - first:
+      213: 7784566703843688995
+    second: Iron Pickaxe_10
+  - first:
+      213: 8773041061058549406
+    second: Iron Pickaxe_11
+  - first:
+      213: 1681948125924755449
+    second: Iron Pickaxe_12
+  - first:
+      213: 3996499478022187409
+    second: Iron Pickaxe_13
+  - first:
+      213: -5601586284628186550
+    second: Iron Pickaxe_14
+  - first:
+      213: 195532302239119057
+    second: Iron Pickaxe_15
+  - first:
+      213: 3347963497858461373
+    second: Iron Pickaxe_16
+  - first:
+      213: 727603252174293845
+    second: Iron Pickaxe_17
+  - first:
+      213: 4953795933326439896
+    second: Iron Pickaxe_18
+  - first:
+      213: -6040723785108664746
+    second: Iron Pickaxe_19
+  - first:
+      213: -225454373066290382
+    second: Iron Pickaxe_20
+  - first:
+      213: 4600690779043849795
+    second: Iron Pickaxe_21
+  - first:
+      213: 296266543739731383
+    second: Iron Pickaxe_22
+  - first:
+      213: -4830403113776435144
+    second: Iron Pickaxe_23
+  - first:
+      213: 943122687590176343
+    second: Iron Pickaxe_24
+  - first:
+      213: -375389131083083933
+    second: Iron Pickaxe_25
+  - first:
+      213: 4377370811527725843
+    second: Iron Pickaxe_26
+  - first:
+      213: -2893381204369214466
+    second: Iron Pickaxe_27
+  - first:
+      213: -2004193750742251744
+    second: Iron Pickaxe_28
+  - first:
+      213: 7756583408365668139
+    second: Iron Pickaxe_29
+  - first:
+      213: 8021115050911206763
+    second: Iron Pickaxe_30
+  - first:
+      213: 762624070344164981
+    second: Iron Pickaxe_31
+  - first:
+      213: -3922295997658817638
+    second: Iron Pickaxe_32
+  - first:
+      213: 6665176475793172759
+    second: Iron Pickaxe_33
+  - first:
+      213: 5384602037524071072
+    second: Iron Pickaxe_34
+  - first:
+      213: -2724978103015403825
+    second: Iron Pickaxe_35
+  - first:
+      213: 7849359025414815652
+    second: Iron Pickaxe_36
+  - first:
+      213: 271476274576950242
+    second: Iron Pickaxe_37
+  - first:
+      213: 2206520992088356535
+    second: Iron Pickaxe_38
+  - first:
+      213: -7347558318392513367
+    second: Iron Pickaxe_39
+  - first:
+      213: -8341852814525640269
+    second: Iron Pickaxe_40
+  - first:
+      213: 1060315469757282157
+    second: Iron Pickaxe_41
+  - first:
+      213: -1539577474937261757
+    second: Iron Pickaxe_42
+  - first:
+      213: -2464460251524293265
+    second: Iron Pickaxe_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Iron Pickaxe_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 383
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b2f84a47317c020800000000000000
+      internalID: 2361877921277094789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a6c71196c5995f0800000000000000
+      internalID: -749466256645789164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_2
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 385
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e22665def2a18e0800000000000000
+      internalID: -1722011211112763774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_3
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b0049f465f818d0800000000000000
+      internalID: -2875278548048802995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_4
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa04d02eb45f88a00800000000000000
+      internalID: 759126243475800234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 332
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d929a11d6ebf170a0800000000000000
+      internalID: -6885445386503548259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 330
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5692250ff1e742900800000000000000
+      internalID: 658790121143937381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_7
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 330
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b12468a121b3a440800000000000000
+      internalID: 4945991573900108215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_8
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 331
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bceeeaa208a7f7810800000000000000
+      internalID: 1765264269843033803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_9
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 332
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e21cdf72cbb5cba0800000000000000
+      internalID: -6069238478768696601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_10
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 332
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322cfe83c26580c60800000000000000
+      internalID: 7784566703843688995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_11
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 335
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e969f4c0d5a10c970800000000000000
+      internalID: 8773041061058549406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_12
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 334
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f70160c8ea775710800000000000000
+      internalID: 1681948125924755449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 273
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199eb84d91b667730800000000000000
+      internalID: 3996499478022187409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_14
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 267
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a690ed3fa2342b0800000000000000
+      internalID: -5601586284628186550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_15
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 266
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6b319c79ba6b200800000000000000
+      internalID: 195532302239119057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 267
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbee3d2201b567e20800000000000000
+      internalID: 3347963497858461373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_17
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 270
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b84478d47f81a00800000000000000
+      internalID: 727603252174293845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_18
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 269
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d572bfa72b6fb440800000000000000
+      internalID: 4953795933326439896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_19
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 271
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e485af8b90b2ca0800000000000000
+      internalID: -6040723785108664746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_20
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 273
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b435431760fdcf0800000000000000
+      internalID: -225454373066290382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_21
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 195
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346e25653efe8df30800000000000000
+      internalID: 4600690779043849795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_22
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 195
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd70721adc8c1400800000000000000
+      internalID: 296266543739731383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_23
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 195
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8303a69e5f5f6fcb0800000000000000
+      internalID: -4830403113776435144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_24
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 195
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7569c656615a61d00800000000000000
+      internalID: 943122687590176343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f004df2995acaf0800000000000000
+      internalID: -375389131083083933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_26
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313064f8f8b8fbc30800000000000000
+      internalID: 4377370811527725843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_27
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3f7c9df15a8d7d0800000000000000
+      internalID: -2893381204369214466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_28
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02743f1076caf24e0800000000000000
+      internalID: -2004193750742251744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_29
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 105
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b270356838be4ab60800000000000000
+      internalID: 7756583408365668139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 104
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d0a1024a9b05f60800000000000000
+      internalID: 8021115050911206763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 102
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576c60a2d82659a00800000000000000
+      internalID: 762624070344164981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 76
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b1c9342943199c0800000000000000
+      internalID: -3922295997658817638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71921fce0b67f7c50800000000000000
+      internalID: 6665176475793172759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_34
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 63
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a287773603f9ba40800000000000000
+      internalID: 5384602037524071072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 68
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce8c055adeee2ad0800000000000000
+      internalID: -2724978103015403825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_36
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 0
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af3b5822768eec60800000000000000
+      internalID: 7849359025414815652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_37
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 6
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e30b1fbb3a74c300800000000000000
+      internalID: 271476274576950242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_38
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b67ed2d6232f9e10800000000000000
+      internalID: 2206520992088356535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_39
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac6fb173aa380a90800000000000000
+      internalID: -7347558318392513367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_40
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b15b9def09cb3c80800000000000000
+      internalID: -8341852814525640269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67fbbc4d4ff6be00800000000000000
+      internalID: 1060315469757282157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_42
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341fb2e817252aae0800000000000000
+      internalID: -1539577474937261757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Iron Pickaxe_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d13d0657a7ccdd0800000000000000
+      internalID: -2464460251524293265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Iron Pickaxe_0: 2361877921277094789
+      Iron Pickaxe_1: -749466256645789164
+      Iron Pickaxe_10: 7784566703843688995
+      Iron Pickaxe_11: 8773041061058549406
+      Iron Pickaxe_12: 1681948125924755449
+      Iron Pickaxe_13: 3996499478022187409
+      Iron Pickaxe_14: -5601586284628186550
+      Iron Pickaxe_15: 195532302239119057
+      Iron Pickaxe_16: 3347963497858461373
+      Iron Pickaxe_17: 727603252174293845
+      Iron Pickaxe_18: 4953795933326439896
+      Iron Pickaxe_19: -6040723785108664746
+      Iron Pickaxe_2: -1722011211112763774
+      Iron Pickaxe_20: -225454373066290382
+      Iron Pickaxe_21: 4600690779043849795
+      Iron Pickaxe_22: 296266543739731383
+      Iron Pickaxe_23: -4830403113776435144
+      Iron Pickaxe_24: 943122687590176343
+      Iron Pickaxe_25: -375389131083083933
+      Iron Pickaxe_26: 4377370811527725843
+      Iron Pickaxe_27: -2893381204369214466
+      Iron Pickaxe_28: -2004193750742251744
+      Iron Pickaxe_29: 7756583408365668139
+      Iron Pickaxe_3: -2875278548048802995
+      Iron Pickaxe_30: 8021115050911206763
+      Iron Pickaxe_31: 762624070344164981
+      Iron Pickaxe_32: -3922295997658817638
+      Iron Pickaxe_33: 6665176475793172759
+      Iron Pickaxe_34: 5384602037524071072
+      Iron Pickaxe_35: -2724978103015403825
+      Iron Pickaxe_36: 7849359025414815652
+      Iron Pickaxe_37: 271476274576950242
+      Iron Pickaxe_38: 2206520992088356535
+      Iron Pickaxe_39: -7347558318392513367
+      Iron Pickaxe_4: 759126243475800234
+      Iron Pickaxe_40: -8341852814525640269
+      Iron Pickaxe_41: 1060315469757282157
+      Iron Pickaxe_42: -1539577474937261757
+      Iron Pickaxe_43: -2464460251524293265
+      Iron Pickaxe_5: -6885445386503548259
+      Iron Pickaxe_6: 658790121143937381
+      Iron Pickaxe_7: 4945991573900108215
+      Iron Pickaxe_8: 1765264269843033803
+      Iron Pickaxe_9: -6069238478768696601
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

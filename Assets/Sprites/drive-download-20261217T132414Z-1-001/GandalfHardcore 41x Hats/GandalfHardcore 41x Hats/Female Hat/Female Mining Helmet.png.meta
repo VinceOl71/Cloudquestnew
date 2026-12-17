@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 13fdbd84fa2695a41adf758b371af4e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5253139885706484706
+    second: Female Mining Helmet_0
+  - first:
+      213: 602911269004273528
+    second: Female Mining Helmet_1
+  - first:
+      213: 7630174885556451368
+    second: Female Mining Helmet_2
+  - first:
+      213: -6692223624219593205
+    second: Female Mining Helmet_3
+  - first:
+      213: -8317322546316859358
+    second: Female Mining Helmet_4
+  - first:
+      213: -4622058273108028325
+    second: Female Mining Helmet_5
+  - first:
+      213: 1012758500089857436
+    second: Female Mining Helmet_6
+  - first:
+      213: 3021816875493988311
+    second: Female Mining Helmet_7
+  - first:
+      213: -4966825559913302013
+    second: Female Mining Helmet_8
+  - first:
+      213: 4775137253830008580
+    second: Female Mining Helmet_9
+  - first:
+      213: 1309730608790413099
+    second: Female Mining Helmet_10
+  - first:
+      213: -1222306397456042856
+    second: Female Mining Helmet_11
+  - first:
+      213: -867665187646755010
+    second: Female Mining Helmet_12
+  - first:
+      213: -579453447333558128
+    second: Female Mining Helmet_13
+  - first:
+      213: -7704468288828596786
+    second: Female Mining Helmet_14
+  - first:
+      213: 4558434918326149628
+    second: Female Mining Helmet_15
+  - first:
+      213: 7229882759247005012
+    second: Female Mining Helmet_16
+  - first:
+      213: 6115414361826795345
+    second: Female Mining Helmet_17
+  - first:
+      213: -598667954354167367
+    second: Female Mining Helmet_18
+  - first:
+      213: 3680344107456248606
+    second: Female Mining Helmet_19
+  - first:
+      213: -1770206850910278786
+    second: Female Mining Helmet_20
+  - first:
+      213: 7131938165078849918
+    second: Female Mining Helmet_21
+  - first:
+      213: -8901563395170127118
+    second: Female Mining Helmet_22
+  - first:
+      213: 7080505618051893466
+    second: Female Mining Helmet_23
+  - first:
+      213: 7001016737493188199
+    second: Female Mining Helmet_24
+  - first:
+      213: -8303954003367572351
+    second: Female Mining Helmet_25
+  - first:
+      213: 7025483971386931604
+    second: Female Mining Helmet_26
+  - first:
+      213: -6382740451582026441
+    second: Female Mining Helmet_27
+  - first:
+      213: 1602969742823920615
+    second: Female Mining Helmet_28
+  - first:
+      213: 746409697419991355
+    second: Female Mining Helmet_29
+  - first:
+      213: 7688257211933005298
+    second: Female Mining Helmet_30
+  - first:
+      213: 1079846125000551705
+    second: Female Mining Helmet_31
+  - first:
+      213: -7191508514035454744
+    second: Female Mining Helmet_32
+  - first:
+      213: -7662197346441276123
+    second: Female Mining Helmet_33
+  - first:
+      213: -906200330726384247
+    second: Female Mining Helmet_34
+  - first:
+      213: 7463774373335099346
+    second: Female Mining Helmet_35
+  - first:
+      213: 5869638926289716390
+    second: Female Mining Helmet_36
+  - first:
+      213: -2118244099512854275
+    second: Female Mining Helmet_37
+  - first:
+      213: 1785001300981637106
+    second: Female Mining Helmet_38
+  - first:
+      213: -2912715378270493694
+    second: Female Mining Helmet_39
+  - first:
+      213: -3949788015917191197
+    second: Female Mining Helmet_40
+  - first:
+      213: 4008704799002551513
+    second: Female Mining Helmet_41
+  - first:
+      213: 1425697045290650833
+    second: Female Mining Helmet_42
+  - first:
+      213: -6831739287759121720
+    second: Female Mining Helmet_43
+  - first:
+      213: 29930103823244451
+    second: Female Mining Helmet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Mining Helmet_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 419
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb98fac4e6e6e840800000000000000
+      internalID: 5253139885706484706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 419
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8776414da98fd5800800000000000000
+      internalID: 602911269004273528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 420
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828f2bbc1a3d3e960800000000000000
+      internalID: 7630174885556451368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 420
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06f9e812127023a0800000000000000
+      internalID: -6692223624219593205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 420
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228af60163fe29c80800000000000000
+      internalID: -8317322546316859358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b549d344d762bdfb0800000000000000
+      internalID: -4622058273108028325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c950d117d7a0e0e00800000000000000
+      internalID: 1012758500089857436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d799102076afe920800000000000000
+      internalID: 3021816875493988311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3087908f77a421bb0800000000000000
+      internalID: -4966825559913302013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f95485802b44240800000000000000
+      internalID: 4775137253830008580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 355
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f9868ac091d2210800000000000000
+      internalID: 1309730608790413099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894f1fcbece790fe0800000000000000
+      internalID: -1222306397456042856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 356
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fa752eb1f65f3f0800000000000000
+      internalID: -867665187646755010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098cec3e82e55f7f0800000000000000
+      internalID: -579453447333558128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 291
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd1c1d49ea341590800000000000000
+      internalID: -7704468288828596786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf121961860d24f30800000000000000
+      internalID: 4558434918326149628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45583a06014b55460800000000000000
+      internalID: 7229882759247005012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f120316f05ed450800000000000000
+      internalID: 6115414361826795345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 291
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b16f4adaaa11b7f0800000000000000
+      internalID: -598667954354167367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bb1286775331330800000000000000
+      internalID: 3680344107456248606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 292
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ba7808f36fe67e0800000000000000
+      internalID: -1770206850910278786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79739979fbb9f260800000000000000
+      internalID: 7131938165078849918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2b34d214b477480800000000000000
+      internalID: -8901563395170127118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad804227852034260800000000000000
+      internalID: 7080505618051893466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 231
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e78d831ab982160800000000000000
+      internalID: 7001016737493188199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 164
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cc71684dd62cc80800000000000000
+      internalID: -8303954003367572351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 164
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499f7b903788f7160800000000000000
+      internalID: 7025483971386931604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 164
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ddfe16063fb67a0800000000000000
+      internalID: -6382740451582026441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 164
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e318bafc74ee3610800000000000000
+      internalID: 1602969742823920615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 99
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3910a74aa7cb5a00800000000000000
+      internalID: 746409697419991355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 99
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f51a1b333d22ba60800000000000000
+      internalID: 7688257211933005298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 100
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d6db454526cfe00800000000000000
+      internalID: 1079846125000551705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 100
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec28b5db11a23c90800000000000000
+      internalID: -7191508514035454744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 98
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5255d660c186aa590800000000000000
+      internalID: -7662197346441276123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 99
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d56b7b9978c63f0800000000000000
+      internalID: -906200330726384247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 35
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d76d4e6f37a49760800000000000000
+      internalID: 7463774373335099346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 33
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4cd493185257150800000000000000
+      internalID: 5869638926289716390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 27
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df818f4e63c7a92e0800000000000000
+      internalID: -2118244099512854275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 26
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffde94d93995c810800000000000000
+      internalID: 1785001300981637106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 27
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204ae52bbc4f397d0800000000000000
+      internalID: -2912715378270493694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 26
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef2925f9b88f29c0800000000000000
+      internalID: -3949788015917191197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_41
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 26
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d463f196c7c1a730800000000000000
+      internalID: 4008704799002551513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc8fd5b8e719c310800000000000000
+      internalID: 1425697045290650833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2990b5059c031a0800000000000000
+      internalID: -6831739287759121720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mining Helmet_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac997655455a6000800000000000000
+      internalID: 29930103823244451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Mining Helmet_0: 5253139885706484706
+      Female Mining Helmet_1: 602911269004273528
+      Female Mining Helmet_10: 1309730608790413099
+      Female Mining Helmet_11: -1222306397456042856
+      Female Mining Helmet_12: -867665187646755010
+      Female Mining Helmet_13: -579453447333558128
+      Female Mining Helmet_14: -7704468288828596786
+      Female Mining Helmet_15: 4558434918326149628
+      Female Mining Helmet_16: 7229882759247005012
+      Female Mining Helmet_17: 6115414361826795345
+      Female Mining Helmet_18: -598667954354167367
+      Female Mining Helmet_19: 3680344107456248606
+      Female Mining Helmet_2: 7630174885556451368
+      Female Mining Helmet_20: -1770206850910278786
+      Female Mining Helmet_21: 7131938165078849918
+      Female Mining Helmet_22: -8901563395170127118
+      Female Mining Helmet_23: 7080505618051893466
+      Female Mining Helmet_24: 7001016737493188199
+      Female Mining Helmet_25: -8303954003367572351
+      Female Mining Helmet_26: 7025483971386931604
+      Female Mining Helmet_27: -6382740451582026441
+      Female Mining Helmet_28: 1602969742823920615
+      Female Mining Helmet_29: 746409697419991355
+      Female Mining Helmet_3: -6692223624219593205
+      Female Mining Helmet_30: 7688257211933005298
+      Female Mining Helmet_31: 1079846125000551705
+      Female Mining Helmet_32: -7191508514035454744
+      Female Mining Helmet_33: -7662197346441276123
+      Female Mining Helmet_34: -906200330726384247
+      Female Mining Helmet_35: 7463774373335099346
+      Female Mining Helmet_36: 5869638926289716390
+      Female Mining Helmet_37: -2118244099512854275
+      Female Mining Helmet_38: 1785001300981637106
+      Female Mining Helmet_39: -2912715378270493694
+      Female Mining Helmet_4: -8317322546316859358
+      Female Mining Helmet_40: -3949788015917191197
+      Female Mining Helmet_41: 4008704799002551513
+      Female Mining Helmet_42: 1425697045290650833
+      Female Mining Helmet_43: -6831739287759121720
+      Female Mining Helmet_44: 29930103823244451
+      Female Mining Helmet_5: -4622058273108028325
+      Female Mining Helmet_6: 1012758500089857436
+      Female Mining Helmet_7: 3021816875493988311
+      Female Mining Helmet_8: -4966825559913302013
+      Female Mining Helmet_9: 4775137253830008580
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: aaa10ae8edc85434899effeed86f5f1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1967896789813234508
+    second: Farming Hat F_0
+  - first:
+      213: -3860592006399903864
+    second: Farming Hat F_1
+  - first:
+      213: 2236955755536422895
+    second: Farming Hat F_2
+  - first:
+      213: -3177977415666124391
+    second: Farming Hat F_3
+  - first:
+      213: -2643797116137353147
+    second: Farming Hat F_4
+  - first:
+      213: -6211357691724514576
+    second: Farming Hat F_5
+  - first:
+      213: 3843669176869033262
+    second: Farming Hat F_6
+  - first:
+      213: 4811618243423420813
+    second: Farming Hat F_7
+  - first:
+      213: 1066848839194607857
+    second: Farming Hat F_8
+  - first:
+      213: 3646839251287695292
+    second: Farming Hat F_9
+  - first:
+      213: -2718545240472760892
+    second: Farming Hat F_10
+  - first:
+      213: 3865895242300248403
+    second: Farming Hat F_11
+  - first:
+      213: -793122734130237663
+    second: Farming Hat F_12
+  - first:
+      213: 8110950997130324989
+    second: Farming Hat F_13
+  - first:
+      213: -4253092621518409988
+    second: Farming Hat F_14
+  - first:
+      213: -5260131740075802600
+    second: Farming Hat F_15
+  - first:
+      213: -2223757555264160657
+    second: Farming Hat F_16
+  - first:
+      213: 5967349516273652389
+    second: Farming Hat F_17
+  - first:
+      213: -5082090303364374142
+    second: Farming Hat F_18
+  - first:
+      213: -6167255550588641813
+    second: Farming Hat F_19
+  - first:
+      213: -2633324675952437825
+    second: Farming Hat F_20
+  - first:
+      213: 8559925612180820394
+    second: Farming Hat F_21
+  - first:
+      213: 3218056126621312053
+    second: Farming Hat F_22
+  - first:
+      213: -5233652869053589026
+    second: Farming Hat F_23
+  - first:
+      213: -8348331457792662409
+    second: Farming Hat F_24
+  - first:
+      213: -4009690318264225825
+    second: Farming Hat F_25
+  - first:
+      213: -6991976808472067970
+    second: Farming Hat F_26
+  - first:
+      213: -4409584408964780559
+    second: Farming Hat F_27
+  - first:
+      213: 6154348347096042784
+    second: Farming Hat F_28
+  - first:
+      213: 3465877792885805192
+    second: Farming Hat F_29
+  - first:
+      213: -457567642514223344
+    second: Farming Hat F_30
+  - first:
+      213: 8095672677974078618
+    second: Farming Hat F_31
+  - first:
+      213: -6318988132103201881
+    second: Farming Hat F_32
+  - first:
+      213: -7131400214566789519
+    second: Farming Hat F_33
+  - first:
+      213: -2582551028269890876
+    second: Farming Hat F_34
+  - first:
+      213: 6195922632407544773
+    second: Farming Hat F_35
+  - first:
+      213: -2728633304803623328
+    second: Farming Hat F_36
+  - first:
+      213: 6691963097094177440
+    second: Farming Hat F_37
+  - first:
+      213: 6490347768679969141
+    second: Farming Hat F_38
+  - first:
+      213: 2584989212484869186
+    second: Farming Hat F_39
+  - first:
+      213: -7298426684579900116
+    second: Farming Hat F_40
+  - first:
+      213: 9191555247716977017
+    second: Farming Hat F_41
+  - first:
+      213: -5640625257396047101
+    second: Farming Hat F_42
+  - first:
+      213: -153799051107886334
+    second: Farming Hat F_43
+  - first:
+      213: -4178145236186695349
+    second: Farming Hat F_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Farming Hat F_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 421
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b037734bf5f4b10800000000000000
+      internalID: 1967896789813234508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 421
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88732d3460c6c6ac0800000000000000
+      internalID: -3860592006399903864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 422
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7930368634b0f10800000000000000
+      internalID: 2236955755536422895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 422
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999b10bc06e85e3d0800000000000000
+      internalID: -3177977415666124391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 422
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5405e62c7885f4bd0800000000000000
+      internalID: -2643797116137353147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 357
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fabedba613dcc9a0800000000000000
+      internalID: -6211357691724514576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 357
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25956170c4775530800000000000000
+      internalID: 3843669176869033262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 358
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81ca02ac4d46c240800000000000000
+      internalID: 4811618243423420813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 358
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f08b39ed553ece00800000000000000
+      internalID: 1066848839194607857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 357
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf54fd2afc2c9230800000000000000
+      internalID: 3646839251287695292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 357
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdcacbd189c54ad0800000000000000
+      internalID: -2718545240472760892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 358
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351dd209d3b66a530800000000000000
+      internalID: 3865895242300248403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 358
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f61e053134ef4f0800000000000000
+      internalID: -793122734130237663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 294
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbad8e45f2ef8070800000000000000
+      internalID: 8110950997130324989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 293
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe6f896bcaf9f4c0800000000000000
+      internalID: -4253092621518409988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 294
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81046014d024007b0800000000000000
+      internalID: -5260131740075802600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 294
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c73e31940a321e0800000000000000
+      internalID: -2223757555264160657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 294
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a21718c4c840d250800000000000000
+      internalID: 5967349516273652389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 293
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281628f8bc9c879b0800000000000000
+      internalID: -5082090303364374142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 294
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed9b1490c1896aa0800000000000000
+      internalID: -6167255550588641813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 294
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5959fb82d847bd0800000000000000
+      internalID: -2633324675952437825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 233
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa15ec9edf6fac670800000000000000
+      internalID: 8559925612180820394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 233
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53468864ff4d8ac20800000000000000
+      internalID: 3218056126621312053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed95b56d1745e57b0800000000000000
+      internalID: -5233652869053589026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 233
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774ac0f35c4c42c80800000000000000
+      internalID: -8348331457792662409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 166
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfa98856e7ba58c0800000000000000
+      internalID: -4009690318264225825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 166
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70c045432287fe90800000000000000
+      internalID: -6991976808472067970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 166
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdad80d7520ec2c0800000000000000
+      internalID: -4409584408964780559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 166
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d0cace633a86550800000000000000
+      internalID: 6154348347096042784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 101
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8809fd75d75491030800000000000000
+      internalID: 3465877792885805192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 101
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f0a3747a466a9f0800000000000000
+      internalID: -457567642514223344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 102
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94fa7c686b995070800000000000000
+      internalID: 8095672677974078618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 102
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab5416f5c17e48a0800000000000000
+      internalID: -6318988132103201881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 100
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e1a93e94d280d90800000000000000
+      internalID: -7131400214566789519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 101
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c247a1d58fe82cd0800000000000000
+      internalID: -2582551028269890876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 37
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c374788ec65cf550800000000000000
+      internalID: 6195922632407544773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 35
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e31e85772f12ad0800000000000000
+      internalID: -2728633304803623328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 29
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a242543bf0aedc50800000000000000
+      internalID: 6691963097094177440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 27
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5713be488e8521a50800000000000000
+      internalID: 6490347768679969141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 29
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c906e2ef9bfd320800000000000000
+      internalID: 2584989212484869186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 28
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25126e5997c6ba90800000000000000
+      internalID: -7298426684579900116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_41
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 28
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9794c818cc6fe8f70800000000000000
+      internalID: 9191555247716977017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_42
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 0
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303ffc5b63978b1b0800000000000000
+      internalID: -5640625257396047101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_43
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 0
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b1cefe3989dddf0800000000000000
+      internalID: -153799051107886334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Farming Hat F_44
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 0
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49f9116b0f3406c0800000000000000
+      internalID: -4178145236186695349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Farming Hat F_0: 1967896789813234508
+      Farming Hat F_1: -3860592006399903864
+      Farming Hat F_10: -2718545240472760892
+      Farming Hat F_11: 3865895242300248403
+      Farming Hat F_12: -793122734130237663
+      Farming Hat F_13: 8110950997130324989
+      Farming Hat F_14: -4253092621518409988
+      Farming Hat F_15: -5260131740075802600
+      Farming Hat F_16: -2223757555264160657
+      Farming Hat F_17: 5967349516273652389
+      Farming Hat F_18: -5082090303364374142
+      Farming Hat F_19: -6167255550588641813
+      Farming Hat F_2: 2236955755536422895
+      Farming Hat F_20: -2633324675952437825
+      Farming Hat F_21: 8559925612180820394
+      Farming Hat F_22: 3218056126621312053
+      Farming Hat F_23: -5233652869053589026
+      Farming Hat F_24: -8348331457792662409
+      Farming Hat F_25: -4009690318264225825
+      Farming Hat F_26: -6991976808472067970
+      Farming Hat F_27: -4409584408964780559
+      Farming Hat F_28: 6154348347096042784
+      Farming Hat F_29: 3465877792885805192
+      Farming Hat F_3: -3177977415666124391
+      Farming Hat F_30: -457567642514223344
+      Farming Hat F_31: 8095672677974078618
+      Farming Hat F_32: -6318988132103201881
+      Farming Hat F_33: -7131400214566789519
+      Farming Hat F_34: -2582551028269890876
+      Farming Hat F_35: 6195922632407544773
+      Farming Hat F_36: -2728633304803623328
+      Farming Hat F_37: 6691963097094177440
+      Farming Hat F_38: 6490347768679969141
+      Farming Hat F_39: 2584989212484869186
+      Farming Hat F_4: -2643797116137353147
+      Farming Hat F_40: -7298426684579900116
+      Farming Hat F_41: 9191555247716977017
+      Farming Hat F_42: -5640625257396047101
+      Farming Hat F_43: -153799051107886334
+      Farming Hat F_44: -4178145236186695349
+      Farming Hat F_5: -6211357691724514576
+      Farming Hat F_6: 3843669176869033262
+      Farming Hat F_7: 4811618243423420813
+      Farming Hat F_8: 1066848839194607857
+      Farming Hat F_9: 3646839251287695292
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

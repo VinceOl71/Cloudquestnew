@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 1abd90cbb6cda474cb54a7a0ee70d177
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5182855072899503036
+    second: Male Orc skin_0
+  - first:
+      213: 3465943629267295056
+    second: Male Orc skin_1
+  - first:
+      213: -8584792831209173615
+    second: Male Orc skin_2
+  - first:
+      213: 5167451023937586292
+    second: Male Orc skin_3
+  - first:
+      213: -3286508485461778016
+    second: Male Orc skin_4
+  - first:
+      213: 2113394899744807086
+    second: Male Orc skin_5
+  - first:
+      213: 4585775897372459944
+    second: Male Orc skin_6
+  - first:
+      213: -7533287771530975823
+    second: Male Orc skin_7
+  - first:
+      213: -1006012433699310423
+    second: Male Orc skin_8
+  - first:
+      213: -2962158071951309737
+    second: Male Orc skin_9
+  - first:
+      213: 2421689494805467491
+    second: Male Orc skin_10
+  - first:
+      213: -157115811044580607
+    second: Male Orc skin_11
+  - first:
+      213: 789868203859142663
+    second: Male Orc skin_12
+  - first:
+      213: -1282712050827070928
+    second: Male Orc skin_13
+  - first:
+      213: -6689446531098802716
+    second: Male Orc skin_14
+  - first:
+      213: -121034138540797235
+    second: Male Orc skin_15
+  - first:
+      213: 3968104956048037323
+    second: Male Orc skin_16
+  - first:
+      213: -7662809071314375177
+    second: Male Orc skin_17
+  - first:
+      213: 4798158354005785441
+    second: Male Orc skin_18
+  - first:
+      213: -26653538766802640
+    second: Male Orc skin_19
+  - first:
+      213: 9001505366621113355
+    second: Male Orc skin_20
+  - first:
+      213: 2159327684832732103
+    second: Male Orc skin_21
+  - first:
+      213: 7713445979937415851
+    second: Male Orc skin_22
+  - first:
+      213: 7287926290994844593
+    second: Male Orc skin_23
+  - first:
+      213: -5466110355722643936
+    second: Male Orc skin_24
+  - first:
+      213: -4848079001228075814
+    second: Male Orc skin_25
+  - first:
+      213: 2204197276719260547
+    second: Male Orc skin_26
+  - first:
+      213: -1445166941608021255
+    second: Male Orc skin_27
+  - first:
+      213: -2815431583892585389
+    second: Male Orc skin_28
+  - first:
+      213: -852182151177825208
+    second: Male Orc skin_29
+  - first:
+      213: -6580539651776211780
+    second: Male Orc skin_30
+  - first:
+      213: -1435215222318113282
+    second: Male Orc skin_31
+  - first:
+      213: 2015504893641608180
+    second: Male Orc skin_32
+  - first:
+      213: 2892872476259544383
+    second: Male Orc skin_33
+  - first:
+      213: -7389858956134719823
+    second: Male Orc skin_34
+  - first:
+      213: 247588024641698901
+    second: Male Orc skin_35
+  - first:
+      213: 603560319127315261
+    second: Male Orc skin_36
+  - first:
+      213: -8349592082491509508
+    second: Male Orc skin_37
+  - first:
+      213: 4363590896532601354
+    second: Male Orc skin_38
+  - first:
+      213: 1275728902886010531
+    second: Male Orc skin_39
+  - first:
+      213: 6439407327947330522
+    second: Male Orc skin_40
+  - first:
+      213: -2646091084683777521
+    second: Male Orc skin_41
+  - first:
+      213: 4916855724102425269
+    second: Male Orc skin_42
+  - first:
+      213: 2107867263700836091
+    second: Male Orc skin_43
+  - first:
+      213: 8899197747812307957
+    second: Male Orc skin_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Orc skin_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 383
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c6e7965ccc218b0800000000000000
+      internalID: -5182855072899503036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 383
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b51021e51891030800000000000000
+      internalID: 3465943629267295056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d05797760bcd880800000000000000
+      internalID: -8584792831209173615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4744704f35976b740800000000000000
+      internalID: 5167451023937586292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_4
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 383
+        width: 19
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a16eb4f1f9f362d0800000000000000
+      internalID: -3286508485461778016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8596dc679445d10800000000000000
+      internalID: 2113394899744807086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a30f66d1e2f3af30800000000000000
+      internalID: 4585775897372459944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 319
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b52a135fa2647790800000000000000
+      internalID: -7533287771530975823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4f9b9850de902f0800000000000000
+      internalID: -1006012433699310423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75449c08dec44e6d0800000000000000
+      internalID: -2962158071951309737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 319
+        width: 18
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361dc2ec3c19b9120800000000000000
+      internalID: 2421689494805467491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10327169000d1ddf0800000000000000
+      internalID: -157115811044580607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 319
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708666e42fc26fa00800000000000000
+      internalID: 789868203859142663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 255
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032f6559f24e23ee0800000000000000
+      internalID: -1282712050827070928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 255
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e503e972df4a23a0800000000000000
+      internalID: -6689446531098802716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 255
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2949e9710025ef0800000000000000
+      internalID: -121034138540797235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 255
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5d5b00f6a811730800000000000000
+      internalID: 3968104956048037323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 255
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd6aaabfbb38a590800000000000000
+      internalID: -7662809071314375177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_18
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 255
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b769ae99b769240800000000000000
+      internalID: 4798158354005785441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 255
+        width: 20
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0313cc96fbe41aff0800000000000000
+      internalID: -26653538766802640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_20
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 256
+        width: 22
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c493d5075cbec70800000000000000
+      internalID: 9001505366621113355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c32f18b61977fd10800000000000000
+      internalID: 2159327684832732103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2a55c404aab0b60800000000000000
+      internalID: 7713445979937415851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b35afb395ae32560800000000000000
+      internalID: 7287926290994844593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 192
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026511897997424b0800000000000000
+      internalID: -5466110355722643936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc15c8a5d928bcb0800000000000000
+      internalID: -4848079001228075814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3832cbdaeb1e69e10800000000000000
+      internalID: 2204197276719260547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_27
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2f05cc25cb1fbe0800000000000000
+      internalID: -1445166941608021255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_28
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 128
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354caa824e39de8d0800000000000000
+      internalID: -2815431583892585389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 63
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8441e1b39d07c24f0800000000000000
+      internalID: -852182151177825208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_30
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 63
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb491894d0a3da4a0800000000000000
+      internalID: -6580539651776211780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_31
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 63
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdde710c57151ce0800000000000000
+      internalID: -1435215222318113282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_32
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 63
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbc19ca50388fb10800000000000000
+      internalID: 2015504893641608180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 63
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d64f7a03c852820800000000000000
+      internalID: 2892872476259544383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bed95bbe62f17990800000000000000
+      internalID: -7389858956134719823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_35
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cb8632ffb9f6300800000000000000
+      internalID: 247588024641698901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_36
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 0
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33ea1699e6406800800000000000000
+      internalID: 603560319127315261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_37
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4fdaf2d3a402c80800000000000000
+      internalID: -8349592082491509508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_38
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a34f41dc69e8c30800000000000000
+      internalID: 4363590896532601354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_39
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 24
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae28369dac44b110800000000000000
+      internalID: 1275728902886010531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3195ae8de5d5950800000000000000
+      internalID: 6439407327947330522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a68169d22374bd0800000000000000
+      internalID: -2646091084683777521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_42
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba98fefa3e2c3440800000000000000
+      internalID: 4916855724102425269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 48
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe109ebb16a04d10800000000000000
+      internalID: 2107867263700836091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Orc skin_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 48
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f31f40a33d408b70800000000000000
+      internalID: 8899197747812307957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Orc skin_0: -5182855072899503036
+      Male Orc skin_1: 3465943629267295056
+      Male Orc skin_10: 2421689494805467491
+      Male Orc skin_11: -157115811044580607
+      Male Orc skin_12: 789868203859142663
+      Male Orc skin_13: -1282712050827070928
+      Male Orc skin_14: -6689446531098802716
+      Male Orc skin_15: -121034138540797235
+      Male Orc skin_16: 3968104956048037323
+      Male Orc skin_17: -7662809071314375177
+      Male Orc skin_18: 4798158354005785441
+      Male Orc skin_19: -26653538766802640
+      Male Orc skin_2: -8584792831209173615
+      Male Orc skin_20: 9001505366621113355
+      Male Orc skin_21: 2159327684832732103
+      Male Orc skin_22: 7713445979937415851
+      Male Orc skin_23: 7287926290994844593
+      Male Orc skin_24: -5466110355722643936
+      Male Orc skin_25: -4848079001228075814
+      Male Orc skin_26: 2204197276719260547
+      Male Orc skin_27: -1445166941608021255
+      Male Orc skin_28: -2815431583892585389
+      Male Orc skin_29: -852182151177825208
+      Male Orc skin_3: 5167451023937586292
+      Male Orc skin_30: -6580539651776211780
+      Male Orc skin_31: -1435215222318113282
+      Male Orc skin_32: 2015504893641608180
+      Male Orc skin_33: 2892872476259544383
+      Male Orc skin_34: -7389858956134719823
+      Male Orc skin_35: 247588024641698901
+      Male Orc skin_36: 603560319127315261
+      Male Orc skin_37: -8349592082491509508
+      Male Orc skin_38: 4363590896532601354
+      Male Orc skin_39: 1275728902886010531
+      Male Orc skin_4: -3286508485461778016
+      Male Orc skin_40: 6439407327947330522
+      Male Orc skin_41: -2646091084683777521
+      Male Orc skin_42: 4916855724102425269
+      Male Orc skin_43: 2107867263700836091
+      Male Orc skin_44: 8899197747812307957
+      Male Orc skin_5: 2113394899744807086
+      Male Orc skin_6: 4585775897372459944
+      Male Orc skin_7: -7533287771530975823
+      Male Orc skin_8: -1006012433699310423
+      Male Orc skin_9: -2962158071951309737
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

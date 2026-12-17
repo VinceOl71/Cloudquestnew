@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 9fe671401a7705a4ea244b8195c879f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7363768464301285936
+    second: Elven Ears2_0
+  - first:
+      213: -4210341284983431788
+    second: Elven Ears2_1
+  - first:
+      213: 3797372010772398069
+    second: Elven Ears2_2
+  - first:
+      213: -8683266142145628
+    second: Elven Ears2_3
+  - first:
+      213: 6440199153570505263
+    second: Elven Ears2_4
+  - first:
+      213: 8178733907551146234
+    second: Elven Ears2_5
+  - first:
+      213: -4807220757974832178
+    second: Elven Ears2_6
+  - first:
+      213: -700751458479958816
+    second: Elven Ears2_7
+  - first:
+      213: 8045248354729822127
+    second: Elven Ears2_8
+  - first:
+      213: 7450606439698054319
+    second: Elven Ears2_9
+  - first:
+      213: -4720218673178213237
+    second: Elven Ears2_10
+  - first:
+      213: -6488842148831463985
+    second: Elven Ears2_11
+  - first:
+      213: 4907963695758176145
+    second: Elven Ears2_12
+  - first:
+      213: -889272516536042887
+    second: Elven Ears2_13
+  - first:
+      213: 9164487914241410270
+    second: Elven Ears2_14
+  - first:
+      213: -659104379576795936
+    second: Elven Ears2_15
+  - first:
+      213: 4446354309754179593
+    second: Elven Ears2_16
+  - first:
+      213: -5802009469601756536
+    second: Elven Ears2_17
+  - first:
+      213: -6030656826703269018
+    second: Elven Ears2_18
+  - first:
+      213: 4877822930214619905
+    second: Elven Ears2_19
+  - first:
+      213: 7338041760083504011
+    second: Elven Ears2_20
+  - first:
+      213: -57794824255653467
+    second: Elven Ears2_21
+  - first:
+      213: 8807639884004543626
+    second: Elven Ears2_22
+  - first:
+      213: 5473073666994995115
+    second: Elven Ears2_23
+  - first:
+      213: 8008382386268928766
+    second: Elven Ears2_24
+  - first:
+      213: -2448596861659716608
+    second: Elven Ears2_25
+  - first:
+      213: 249986228052527189
+    second: Elven Ears2_26
+  - first:
+      213: -9219943586370966431
+    second: Elven Ears2_27
+  - first:
+      213: 8280853887333565776
+    second: Elven Ears2_28
+  - first:
+      213: -4785047564668114771
+    second: Elven Ears2_29
+  - first:
+      213: -2812195711503507038
+    second: Elven Ears2_30
+  - first:
+      213: -3677763976070128454
+    second: Elven Ears2_31
+  - first:
+      213: -3846973537851152450
+    second: Elven Ears2_32
+  - first:
+      213: -8260610902305652239
+    second: Elven Ears2_33
+  - first:
+      213: -117107462587315403
+    second: Elven Ears2_34
+  - first:
+      213: 8452032294237468436
+    second: Elven Ears2_35
+  - first:
+      213: 5295558566533059906
+    second: Elven Ears2_36
+  - first:
+      213: -5454688947301652016
+    second: Elven Ears2_37
+  - first:
+      213: 4074065759753840851
+    second: Elven Ears2_38
+  - first:
+      213: -940725384912538708
+    second: Elven Ears2_39
+  - first:
+      213: 382909660589035074
+    second: Elven Ears2_40
+  - first:
+      213: -2278586288065263482
+    second: Elven Ears2_41
+  - first:
+      213: 1669805130339058282
+    second: Elven Ears2_42
+  - first:
+      213: 2780537962767558579
+    second: Elven Ears2_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elven Ears2_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 416
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032e6e2476c513660800000000000000
+      internalID: 7363768464301285936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 416
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d966d98ecd195c0800000000000000
+      internalID: -4210341284983431788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 417
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff791679b9f2b430800000000000000
+      internalID: 3797372010772398069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_3
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 417
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a37b1e8d9621eff0800000000000000
+      internalID: -8683266142145628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_4
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 417
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22675f220f206950800000000000000
+      internalID: 6440199153570505263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_5
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 352
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af05708f723b08170800000000000000
+      internalID: 8178733907551146234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_6
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 352
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecba60cb032594db0800000000000000
+      internalID: -4807220757974832178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 353
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e41771e24e6646f0800000000000000
+      internalID: -700751458479958816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_8
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 353
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa78779c0c676af60800000000000000
+      internalID: 8045248354729822127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_9
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 352
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facb077f41fd56760800000000000000
+      internalID: 7450606439698054319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_10
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 352
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b840c03202a6e7eb0800000000000000
+      internalID: -4720218673178213237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_11
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 353
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5715be17003f5a0800000000000000
+      internalID: -6488842148831463985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_12
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 353
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fed205af69c1440800000000000000
+      internalID: 4907963695758176145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_13
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 289
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97af9579b5ba8a3f0800000000000000
+      internalID: -889272516536042887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_14
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 288
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed448b4d33dce2f70800000000000000
+      internalID: 9164487914241410270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 289
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ecbb611f046ad6f0800000000000000
+      internalID: -659104379576795936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_16
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 289
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900dc6adfaf94bd30800000000000000
+      internalID: 4446354309754179593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_17
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 289
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a4fe4b02f1b7fa0800000000000000
+      internalID: -5802009469601756536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_18
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 288
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6633112619dce4ca0800000000000000
+      internalID: -6030656826703269018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_19
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 289
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b82b87c1281b340800000000000000
+      internalID: 4877822930214619905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_20
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 289
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b62c82a16f5d560800000000000000
+      internalID: 7338041760083504011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 228
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a9b26ed9eba23ff0800000000000000
+      internalID: -57794824255653467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_22
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 228
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c47a34fc50b3a70800000000000000
+      internalID: 8807639884004543626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_23
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 228
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baff7c6a08344fb40800000000000000
+      internalID: 5473073666994995115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_24
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 228
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efafd0f995d732f60800000000000000
+      internalID: 8008382386268928766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_25
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 161
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004e2a6a026d40ed0800000000000000
+      internalID: -2448596861659716608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_26
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 161
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5588fc16621287300800000000000000
+      internalID: 249986228052527189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_27
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 161
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ca735582e2c0080800000000000000
+      internalID: -9219943586370966431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_28
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 161
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0550e679cb08be270800000000000000
+      internalID: 8280853887333565776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_29
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8eb9a9798189db0800000000000000
+      internalID: -4785047564668114771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_30
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1e4f866e219f8d0800000000000000
+      internalID: -2812195711503507038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_31
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc9c9e3625f5fcc0800000000000000
+      internalID: -3677763976070128454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_32
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7ed0013fdcc9ac0800000000000000
+      internalID: -3846973537851152450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_33
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 95
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f14a54a62a6c5d80800000000000000
+      internalID: -8260610902305652239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_34
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b8feb1263ff5ef0800000000000000
+      internalID: -117107462587315403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_35
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 32
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41777204796ab4570800000000000000
+      internalID: 8452032294237468436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_36
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 30
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245da7d857a9d7940800000000000000
+      internalID: 5295558566533059906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_37
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9e5d77d4d0d44b0800000000000000
+      internalID: -5454688947301652016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_38
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8a5b1293df98830800000000000000
+      internalID: 4074065759753840851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_39
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca378112f3fd1f2f0800000000000000
+      internalID: -940725384912538708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_40
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e897cbe4e505500800000000000000
+      internalID: 382909660589035074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_41
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6884bcde7d5d060e0800000000000000
+      internalID: -2278586288065263482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a620cf54be65c2710800000000000000
+      internalID: 1669805130339058282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elven Ears2_43
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 7
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7af339b84769620800000000000000
+      internalID: 2780537962767558579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Elven Ears2_0: 7363768464301285936
+      Elven Ears2_1: -4210341284983431788
+      Elven Ears2_10: -4720218673178213237
+      Elven Ears2_11: -6488842148831463985
+      Elven Ears2_12: 4907963695758176145
+      Elven Ears2_13: -889272516536042887
+      Elven Ears2_14: 9164487914241410270
+      Elven Ears2_15: -659104379576795936
+      Elven Ears2_16: 4446354309754179593
+      Elven Ears2_17: -5802009469601756536
+      Elven Ears2_18: -6030656826703269018
+      Elven Ears2_19: 4877822930214619905
+      Elven Ears2_2: 3797372010772398069
+      Elven Ears2_20: 7338041760083504011
+      Elven Ears2_21: -57794824255653467
+      Elven Ears2_22: 8807639884004543626
+      Elven Ears2_23: 5473073666994995115
+      Elven Ears2_24: 8008382386268928766
+      Elven Ears2_25: -2448596861659716608
+      Elven Ears2_26: 249986228052527189
+      Elven Ears2_27: -9219943586370966431
+      Elven Ears2_28: 8280853887333565776
+      Elven Ears2_29: -4785047564668114771
+      Elven Ears2_3: -8683266142145628
+      Elven Ears2_30: -2812195711503507038
+      Elven Ears2_31: -3677763976070128454
+      Elven Ears2_32: -3846973537851152450
+      Elven Ears2_33: -8260610902305652239
+      Elven Ears2_34: -117107462587315403
+      Elven Ears2_35: 8452032294237468436
+      Elven Ears2_36: 5295558566533059906
+      Elven Ears2_37: -5454688947301652016
+      Elven Ears2_38: 4074065759753840851
+      Elven Ears2_39: -940725384912538708
+      Elven Ears2_4: 6440199153570505263
+      Elven Ears2_40: 382909660589035074
+      Elven Ears2_41: -2278586288065263482
+      Elven Ears2_42: 1669805130339058282
+      Elven Ears2_43: 2780537962767558579
+      Elven Ears2_5: 8178733907551146234
+      Elven Ears2_6: -4807220757974832178
+      Elven Ears2_7: -700751458479958816
+      Elven Ears2_8: 8045248354729822127
+      Elven Ears2_9: 7450606439698054319
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

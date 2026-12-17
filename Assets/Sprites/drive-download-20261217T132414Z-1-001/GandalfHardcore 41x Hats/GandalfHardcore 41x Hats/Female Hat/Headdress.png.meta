@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: f2c6fa2db53296340ae2a73b5074e7af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8784865957831208059
+    second: Headdress_0
+  - first:
+      213: 755298405161124724
+    second: Headdress_1
+  - first:
+      213: 5121958889311807976
+    second: Headdress_2
+  - first:
+      213: -5733585269336206541
+    second: Headdress_3
+  - first:
+      213: 8149685677230949424
+    second: Headdress_4
+  - first:
+      213: 6344660755306939778
+    second: Headdress_5
+  - first:
+      213: -7652498480584875605
+    second: Headdress_6
+  - first:
+      213: -5967184889114088140
+    second: Headdress_7
+  - first:
+      213: -4436538492707210281
+    second: Headdress_8
+  - first:
+      213: -8769867041597053434
+    second: Headdress_9
+  - first:
+      213: 7285299720084041561
+    second: Headdress_10
+  - first:
+      213: -8362932804325371336
+    second: Headdress_11
+  - first:
+      213: 4693402560349539312
+    second: Headdress_12
+  - first:
+      213: -6533748503903550434
+    second: Headdress_13
+  - first:
+      213: -4404769455069466323
+    second: Headdress_14
+  - first:
+      213: 6928786065133306969
+    second: Headdress_15
+  - first:
+      213: -7979960011928096024
+    second: Headdress_16
+  - first:
+      213: 8844654581542104304
+    second: Headdress_17
+  - first:
+      213: -1082487731014895307
+    second: Headdress_18
+  - first:
+      213: -1192516441894423053
+    second: Headdress_19
+  - first:
+      213: 3620546794297934451
+    second: Headdress_20
+  - first:
+      213: 4143305257714179241
+    second: Headdress_21
+  - first:
+      213: 3274057409011830724
+    second: Headdress_22
+  - first:
+      213: 3816764654393227929
+    second: Headdress_23
+  - first:
+      213: 314369252254382259
+    second: Headdress_24
+  - first:
+      213: -5653145494896645815
+    second: Headdress_25
+  - first:
+      213: 4137309357797483210
+    second: Headdress_26
+  - first:
+      213: -322213711383580892
+    second: Headdress_27
+  - first:
+      213: -4966521996805447482
+    second: Headdress_28
+  - first:
+      213: 145105655942436166
+    second: Headdress_29
+  - first:
+      213: -729989528788679298
+    second: Headdress_30
+  - first:
+      213: -3196707053676911985
+    second: Headdress_31
+  - first:
+      213: 7556056086530586214
+    second: Headdress_32
+  - first:
+      213: 445425439502810496
+    second: Headdress_33
+  - first:
+      213: -5602583410915425694
+    second: Headdress_34
+  - first:
+      213: -1097479822462091403
+    second: Headdress_35
+  - first:
+      213: 4465307669099736964
+    second: Headdress_36
+  - first:
+      213: 5125948433971824598
+    second: Headdress_37
+  - first:
+      213: 6087267796751203806
+    second: Headdress_38
+  - first:
+      213: 1145282605985481293
+    second: Headdress_39
+  - first:
+      213: 4507893482190086022
+    second: Headdress_40
+  - first:
+      213: -3402184004951492802
+    second: Headdress_41
+  - first:
+      213: 932288140234223078
+    second: Headdress_42
+  - first:
+      213: -4879277281804215692
+    second: Headdress_43
+  - first:
+      213: 9105795173783086591
+    second: Headdress_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Headdress_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 409
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c63ff5b0d1ae970800000000000000
+      internalID: 8784865957831208059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 409
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4734c03d5eb5b7a00800000000000000
+      internalID: 755298405161124724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 410
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9a597f87ad41740800000000000000
+      internalID: 5121958889311807976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 410
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3339dcb43963e60b0800000000000000
+      internalID: -5733585269336206541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 410
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034807ec1ff791170800000000000000
+      internalID: 8149685677230949424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 345
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2858e6c6753cc0850800000000000000
+      internalID: 6344660755306939778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 345
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1a5843d2ddcc590800000000000000
+      internalID: -7652498480584875605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 346
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43da64775fc403da0800000000000000
+      internalID: -5967184889114088140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 346
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbf6d52fbf3e62c0800000000000000
+      internalID: -4436538492707210281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 345
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606a332f36c2b4680800000000000000
+      internalID: -8769867041597053434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 345
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95facd90f759a1560800000000000000
+      internalID: 7285299720084041561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 346
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83299b55ce4e0fb80800000000000000
+      internalID: -8362932804325371336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 346
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb0b8d03c0522140800000000000000
+      internalID: 4693402560349539312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 282
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14c61d5a567355a0800000000000000
+      internalID: -6533748503903550434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_14
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 281
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21f711a48d1fd2c0800000000000000
+      internalID: -4404769455069466323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 282
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95482f8473ef72060800000000000000
+      internalID: 6928786065133306969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 282
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2343716ac714190800000000000000
+      internalID: -7979960011928096024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_17
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 282
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc29dd1b768eba70800000000000000
+      internalID: 8844654581542104304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 281
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5397327d42b3af0f0800000000000000
+      internalID: -1082487731014895307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 282
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5f1144d94537fe0800000000000000
+      internalID: -1192516441894423053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_20
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 282
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372cece7024ce3230800000000000000
+      internalID: 3620546794297934451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 221
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acdf020e2aff7930800000000000000
+      internalID: 4143305257714179241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 221
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfc266edd9cf6d20800000000000000
+      internalID: 3274057409011830724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 221
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99aff582b3fd7f430800000000000000
+      internalID: 3816764654393227929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 221
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b87de85b2ddc5400800000000000000
+      internalID: 314369252254382259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 155
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949e511cf1efb81b0800000000000000
+      internalID: -5653145494896645815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_26
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 155
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac22b65c0fcaa6930800000000000000
+      internalID: 4137309357797483210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_27
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 155
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fa83f2654478bf0800000000000000
+      internalID: -322213711383580892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_28
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 155
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c06f33ce8e531bb0800000000000000
+      internalID: -4966521996805447482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_29
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 89
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645595543d4830200800000000000000
+      internalID: 145105655942436166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_30
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 90
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75cbc6246e8ed5f0800000000000000
+      internalID: -729989528788679298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 91
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f822a9e1fd303a3d0800000000000000
+      internalID: -3196707053676911985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 91
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666759c1af08cd860800000000000000
+      internalID: 7556056086530586214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_33
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 88
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dbc77c3187e2600800000000000000
+      internalID: 445425439502810496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_34
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 89
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262c3ef4210af32b0800000000000000
+      internalID: -5602583410915425694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_35
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 24
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ffcf98ae7f4c0f0800000000000000
+      internalID: -1097479822462091403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 22
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f6485baa5f7fd30800000000000000
+      internalID: 4465307669099736964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_37
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 17
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d74cd731f6032740800000000000000
+      internalID: 5125948433971824598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_38
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 15
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddb7063fc15a7450800000000000000
+      internalID: 6087267796751203806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_39
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 16
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42c231567cd4ef00800000000000000
+      internalID: 1145282605985481293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 15
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f1d3bfc314f8e30800000000000000
+      internalID: 4507893482190086022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 15
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37b95c4ca309c0d0800000000000000
+      internalID: -3402184004951492802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_42
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed68f2cf1720fc00800000000000000
+      internalID: 932288140234223078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_43
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a1d69e923594cb0800000000000000
+      internalID: -4879277281804215692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Headdress_44
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 0
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5aeca47784e5e70800000000000000
+      internalID: 9105795173783086591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Headdress_0: 8784865957831208059
+      Headdress_1: 755298405161124724
+      Headdress_10: 7285299720084041561
+      Headdress_11: -8362932804325371336
+      Headdress_12: 4693402560349539312
+      Headdress_13: -6533748503903550434
+      Headdress_14: -4404769455069466323
+      Headdress_15: 6928786065133306969
+      Headdress_16: -7979960011928096024
+      Headdress_17: 8844654581542104304
+      Headdress_18: -1082487731014895307
+      Headdress_19: -1192516441894423053
+      Headdress_2: 5121958889311807976
+      Headdress_20: 3620546794297934451
+      Headdress_21: 4143305257714179241
+      Headdress_22: 3274057409011830724
+      Headdress_23: 3816764654393227929
+      Headdress_24: 314369252254382259
+      Headdress_25: -5653145494896645815
+      Headdress_26: 4137309357797483210
+      Headdress_27: -322213711383580892
+      Headdress_28: -4966521996805447482
+      Headdress_29: 145105655942436166
+      Headdress_3: -5733585269336206541
+      Headdress_30: -729989528788679298
+      Headdress_31: -3196707053676911985
+      Headdress_32: 7556056086530586214
+      Headdress_33: 445425439502810496
+      Headdress_34: -5602583410915425694
+      Headdress_35: -1097479822462091403
+      Headdress_36: 4465307669099736964
+      Headdress_37: 5125948433971824598
+      Headdress_38: 6087267796751203806
+      Headdress_39: 1145282605985481293
+      Headdress_4: 8149685677230949424
+      Headdress_40: 4507893482190086022
+      Headdress_41: -3402184004951492802
+      Headdress_42: 932288140234223078
+      Headdress_43: -4879277281804215692
+      Headdress_44: 9105795173783086591
+      Headdress_5: 6344660755306939778
+      Headdress_6: -7652498480584875605
+      Headdress_7: -5967184889114088140
+      Headdress_8: -4436538492707210281
+      Headdress_9: -8769867041597053434
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

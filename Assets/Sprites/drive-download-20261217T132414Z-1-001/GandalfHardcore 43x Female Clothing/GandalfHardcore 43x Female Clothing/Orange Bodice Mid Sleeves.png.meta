@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: d3b80ef71b35ea44faf896f3cd689ad1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1663324628349559167
+    second: Orange Bodice Mid Sleeves_0
+  - first:
+      213: 7910645580011235832
+    second: Orange Bodice Mid Sleeves_1
+  - first:
+      213: -7198348509011933832
+    second: Orange Bodice Mid Sleeves_2
+  - first:
+      213: -8617106627199177137
+    second: Orange Bodice Mid Sleeves_3
+  - first:
+      213: 3673783691915651343
+    second: Orange Bodice Mid Sleeves_4
+  - first:
+      213: -451694274411902942
+    second: Orange Bodice Mid Sleeves_5
+  - first:
+      213: 3871987587882080189
+    second: Orange Bodice Mid Sleeves_6
+  - first:
+      213: 7173466160557429561
+    second: Orange Bodice Mid Sleeves_7
+  - first:
+      213: -2754873878851784135
+    second: Orange Bodice Mid Sleeves_8
+  - first:
+      213: 4691567394327078216
+    second: Orange Bodice Mid Sleeves_9
+  - first:
+      213: 5043619204184790700
+    second: Orange Bodice Mid Sleeves_10
+  - first:
+      213: 5511486389754997498
+    second: Orange Bodice Mid Sleeves_11
+  - first:
+      213: 463457698562722530
+    second: Orange Bodice Mid Sleeves_12
+  - first:
+      213: 8037544691788868322
+    second: Orange Bodice Mid Sleeves_13
+  - first:
+      213: 3288359793738647706
+    second: Orange Bodice Mid Sleeves_14
+  - first:
+      213: -8588618552369354946
+    second: Orange Bodice Mid Sleeves_15
+  - first:
+      213: 6005902292940619828
+    second: Orange Bodice Mid Sleeves_16
+  - first:
+      213: 1218036359099384753
+    second: Orange Bodice Mid Sleeves_17
+  - first:
+      213: -2327988717003033399
+    second: Orange Bodice Mid Sleeves_18
+  - first:
+      213: -1739739892985798310
+    second: Orange Bodice Mid Sleeves_19
+  - first:
+      213: 1383835294203249940
+    second: Orange Bodice Mid Sleeves_20
+  - first:
+      213: 3471767044996584527
+    second: Orange Bodice Mid Sleeves_21
+  - first:
+      213: -8695829543947529950
+    second: Orange Bodice Mid Sleeves_22
+  - first:
+      213: 6986426428999641938
+    second: Orange Bodice Mid Sleeves_23
+  - first:
+      213: 1447295748570998138
+    second: Orange Bodice Mid Sleeves_24
+  - first:
+      213: 7219430785028789109
+    second: Orange Bodice Mid Sleeves_25
+  - first:
+      213: 3410092480352432045
+    second: Orange Bodice Mid Sleeves_26
+  - first:
+      213: 7117208963429144278
+    second: Orange Bodice Mid Sleeves_27
+  - first:
+      213: -1875718798005565544
+    second: Orange Bodice Mid Sleeves_28
+  - first:
+      213: -5264943112896505191
+    second: Orange Bodice Mid Sleeves_29
+  - first:
+      213: 3130006888412245216
+    second: Orange Bodice Mid Sleeves_30
+  - first:
+      213: 6196740374753944009
+    second: Orange Bodice Mid Sleeves_31
+  - first:
+      213: -2735633465256939982
+    second: Orange Bodice Mid Sleeves_32
+  - first:
+      213: 8324146746969458753
+    second: Orange Bodice Mid Sleeves_33
+  - first:
+      213: -253156821909120918
+    second: Orange Bodice Mid Sleeves_34
+  - first:
+      213: -2078193210290463973
+    second: Orange Bodice Mid Sleeves_35
+  - first:
+      213: -6463499305879378741
+    second: Orange Bodice Mid Sleeves_36
+  - first:
+      213: -7405725062790048680
+    second: Orange Bodice Mid Sleeves_37
+  - first:
+      213: 7465868770641867369
+    second: Orange Bodice Mid Sleeves_38
+  - first:
+      213: -8536181511956050713
+    second: Orange Bodice Mid Sleeves_39
+  - first:
+      213: 2006225723524701993
+    second: Orange Bodice Mid Sleeves_40
+  - first:
+      213: 8789478501865027392
+    second: Orange Bodice Mid Sleeves_41
+  - first:
+      213: -3380461642978123586
+    second: Orange Bodice Mid Sleeves_42
+  - first:
+      213: -4442299802160570937
+    second: Orange Bodice Mid Sleeves_43
+  - first:
+      213: 9195488997575727314
+    second: Orange Bodice Mid Sleeves_44
+  - first:
+      213: -2757928121389222244
+    second: Orange Bodice Mid Sleeves_45
+  - first:
+      213: 997023142009271181
+    second: Orange Bodice Mid Sleeves_46
+  - first:
+      213: -5917733780968935745
+    second: Orange Bodice Mid Sleeves_47
+  - first:
+      213: 3935160488683463196
+    second: Orange Bodice Mid Sleeves_48
+  - first:
+      213: -814664838733449504
+    second: Orange Bodice Mid Sleeves_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ed01d201faae8e0800000000000000
+      internalID: -1663324628349559167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9659c1e3248cd60800000000000000
+      internalID: 7910645580011235832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87581e66b245a1c90800000000000000
+      internalID: -7198348509011933832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ee02e8d23e96880800000000000000
+      internalID: -8617106627199177137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f096142adc6ebf230800000000000000
+      internalID: 3673783691915651343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228c99a53724bb9f0800000000000000
+      internalID: -451694274411902942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7de6e42301cb530800000000000000
+      internalID: 3871987587882080189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 335
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9339f4467754d8360800000000000000
+      internalID: 7173466160557429561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932790a9dc8b4c9d0800000000000000
+      internalID: -2754873878851784135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845abaa20bbcb1140800000000000000
+      internalID: 4691567394327078216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6d5c7a1f88ef540800000000000000
+      internalID: 5043619204184790700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 335
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa2fbd9babbc7c40800000000000000
+      internalID: 5511486389754997498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea404342588e6600800000000000000
+      internalID: 463457698562722530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eae66cff481b8f60800000000000000
+      internalID: 8037544691788868322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 271
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9808775fc992ad20800000000000000
+      internalID: 3288359793738647706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37e1ba5ee81fc880800000000000000
+      internalID: -8588618552369354946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4300e669050495350800000000000000
+      internalID: 6005902292940619828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_17
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b301ab7d9557e010800000000000000
+      internalID: 1218036359099384753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_18
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4bae9989251bfd0800000000000000
+      internalID: -2327988717003033399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51610de8c33bd7e0800000000000000
+      internalID: -1739739892985798310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41502a24ede543310800000000000000
+      internalID: 1383835294203249940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_21
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44dde3bbb13e2030800000000000000
+      internalID: 3471767044996584527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 209
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22119ad2a15325780800000000000000
+      internalID: -8695829543947529950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 209
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25baced42d5c4f060800000000000000
+      internalID: 6986426428999641938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_24
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 209
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75e182b0d3d51410800000000000000
+      internalID: 1447295748570998138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_25
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 209
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573192e7c02903460800000000000000
+      internalID: 7219430785028789109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_26
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 143
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf23ae1b05135f20800000000000000
+      internalID: 3410092480352432045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_27
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 143
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d69b69f7d765c260800000000000000
+      internalID: 7117208963429144278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_28
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 143
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8970b52f0bb18f5e0800000000000000
+      internalID: -1875718798005565544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_29
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 143
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a1a29322a2fe6b0800000000000000
+      internalID: -5264943112896505191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_30
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec66587ea4007b20800000000000000
+      internalID: 3130006888412245216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_31
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 78
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1a7820a8e3ff550800000000000000
+      internalID: 6196740374753944009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_32
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 79
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e60bb7bd3190ad0800000000000000
+      internalID: -2735633465256939982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 79
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1488657fc5f458370800000000000000
+      internalID: 8324146746969458753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 78
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68d3a5363b9c7cf0800000000000000
+      internalID: -253156821909120918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_35
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 84
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b12063946c823e0800000000000000
+      internalID: -2078193210290463973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_36
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 78
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4631b50a90d46a0800000000000000
+      internalID: -6463499305879378741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_37
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8541138ea44993990800000000000000
+      internalID: -7405725062790048680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_38
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9627acd47181c9760800000000000000
+      internalID: 7465868770641867369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_39
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec4a993424698980800000000000000
+      internalID: -8536181511956050713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_40
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fd0f58aab87db10800000000000000
+      internalID: 2006225723524701993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_41
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047f898f0208af970800000000000000
+      internalID: 8789478501865027392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_42
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0a471db003611d0800000000000000
+      internalID: -3380461642978123586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_43
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 5
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd5e62cdd7c952c0800000000000000
+      internalID: -4442299802160570937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_44
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d893840680fc9f70800000000000000
+      internalID: 9195488997575727314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_45
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96f8885cfed9b9d0800000000000000
+      internalID: -2757928121389222244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_46
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d837e44e34326dd00800000000000000
+      internalID: 997023142009271181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_47
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe640eca7cffdda0800000000000000
+      internalID: -5917733780968935745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_48
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1261267d9f7c9630800000000000000
+      internalID: 3935160488683463196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orange Bodice Mid Sleeves_49
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6ba4c35aab1b4f0800000000000000
+      internalID: -814664838733449504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Orange Bodice Mid Sleeves_0: -1663324628349559167
+      Orange Bodice Mid Sleeves_1: 7910645580011235832
+      Orange Bodice Mid Sleeves_10: 5043619204184790700
+      Orange Bodice Mid Sleeves_11: 5511486389754997498
+      Orange Bodice Mid Sleeves_12: 463457698562722530
+      Orange Bodice Mid Sleeves_13: 8037544691788868322
+      Orange Bodice Mid Sleeves_14: 3288359793738647706
+      Orange Bodice Mid Sleeves_15: -8588618552369354946
+      Orange Bodice Mid Sleeves_16: 6005902292940619828
+      Orange Bodice Mid Sleeves_17: 1218036359099384753
+      Orange Bodice Mid Sleeves_18: -2327988717003033399
+      Orange Bodice Mid Sleeves_19: -1739739892985798310
+      Orange Bodice Mid Sleeves_2: -7198348509011933832
+      Orange Bodice Mid Sleeves_20: 1383835294203249940
+      Orange Bodice Mid Sleeves_21: 3471767044996584527
+      Orange Bodice Mid Sleeves_22: -8695829543947529950
+      Orange Bodice Mid Sleeves_23: 6986426428999641938
+      Orange Bodice Mid Sleeves_24: 1447295748570998138
+      Orange Bodice Mid Sleeves_25: 7219430785028789109
+      Orange Bodice Mid Sleeves_26: 3410092480352432045
+      Orange Bodice Mid Sleeves_27: 7117208963429144278
+      Orange Bodice Mid Sleeves_28: -1875718798005565544
+      Orange Bodice Mid Sleeves_29: -5264943112896505191
+      Orange Bodice Mid Sleeves_3: -8617106627199177137
+      Orange Bodice Mid Sleeves_30: 3130006888412245216
+      Orange Bodice Mid Sleeves_31: 6196740374753944009
+      Orange Bodice Mid Sleeves_32: -2735633465256939982
+      Orange Bodice Mid Sleeves_33: 8324146746969458753
+      Orange Bodice Mid Sleeves_34: -253156821909120918
+      Orange Bodice Mid Sleeves_35: -2078193210290463973
+      Orange Bodice Mid Sleeves_36: -6463499305879378741
+      Orange Bodice Mid Sleeves_37: -7405725062790048680
+      Orange Bodice Mid Sleeves_38: 7465868770641867369
+      Orange Bodice Mid Sleeves_39: -8536181511956050713
+      Orange Bodice Mid Sleeves_4: 3673783691915651343
+      Orange Bodice Mid Sleeves_40: 2006225723524701993
+      Orange Bodice Mid Sleeves_41: 8789478501865027392
+      Orange Bodice Mid Sleeves_42: -3380461642978123586
+      Orange Bodice Mid Sleeves_43: -4442299802160570937
+      Orange Bodice Mid Sleeves_44: 9195488997575727314
+      Orange Bodice Mid Sleeves_45: -2757928121389222244
+      Orange Bodice Mid Sleeves_46: 997023142009271181
+      Orange Bodice Mid Sleeves_47: -5917733780968935745
+      Orange Bodice Mid Sleeves_48: 3935160488683463196
+      Orange Bodice Mid Sleeves_49: -814664838733449504
+      Orange Bodice Mid Sleeves_5: -451694274411902942
+      Orange Bodice Mid Sleeves_6: 3871987587882080189
+      Orange Bodice Mid Sleeves_7: 7173466160557429561
+      Orange Bodice Mid Sleeves_8: -2754873878851784135
+      Orange Bodice Mid Sleeves_9: 4691567394327078216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

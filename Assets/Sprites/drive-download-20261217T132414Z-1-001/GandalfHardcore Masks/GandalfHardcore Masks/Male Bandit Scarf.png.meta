@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: bf9812f9a93a2094ca8747d6a1ed3cf5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5013831223775755751
+    second: Male Bandit Scarf_0
+  - first:
+      213: 9188797227381921972
+    second: Male Bandit Scarf_1
+  - first:
+      213: -4986313863583804214
+    second: Male Bandit Scarf_2
+  - first:
+      213: 6057673948842497064
+    second: Male Bandit Scarf_3
+  - first:
+      213: 3592669434767935325
+    second: Male Bandit Scarf_4
+  - first:
+      213: 2099625240088305051
+    second: Male Bandit Scarf_5
+  - first:
+      213: -6141945920153748385
+    second: Male Bandit Scarf_6
+  - first:
+      213: -8212101805884156739
+    second: Male Bandit Scarf_7
+  - first:
+      213: 8652797132003952562
+    second: Male Bandit Scarf_8
+  - first:
+      213: -2993683213505985284
+    second: Male Bandit Scarf_9
+  - first:
+      213: 4701849351539888376
+    second: Male Bandit Scarf_10
+  - first:
+      213: -6187106673032625010
+    second: Male Bandit Scarf_11
+  - first:
+      213: 2041382787601408426
+    second: Male Bandit Scarf_12
+  - first:
+      213: 1969201211984094118
+    second: Male Bandit Scarf_13
+  - first:
+      213: 1336827402915149250
+    second: Male Bandit Scarf_14
+  - first:
+      213: -1902682047133564855
+    second: Male Bandit Scarf_15
+  - first:
+      213: -5533346636203348091
+    second: Male Bandit Scarf_16
+  - first:
+      213: 1187007638899307767
+    second: Male Bandit Scarf_17
+  - first:
+      213: -2734799261299064745
+    second: Male Bandit Scarf_18
+  - first:
+      213: 1291069955666757358
+    second: Male Bandit Scarf_19
+  - first:
+      213: -7302156337009744268
+    second: Male Bandit Scarf_20
+  - first:
+      213: -3040557855102356531
+    second: Male Bandit Scarf_21
+  - first:
+      213: -8285761179395269124
+    second: Male Bandit Scarf_22
+  - first:
+      213: -439716018599773572
+    second: Male Bandit Scarf_23
+  - first:
+      213: 6779002657367734760
+    second: Male Bandit Scarf_24
+  - first:
+      213: -9038992016251551899
+    second: Male Bandit Scarf_25
+  - first:
+      213: -3575675799196026729
+    second: Male Bandit Scarf_26
+  - first:
+      213: -8524993780660123130
+    second: Male Bandit Scarf_27
+  - first:
+      213: -4000288041883391776
+    second: Male Bandit Scarf_28
+  - first:
+      213: 5439983259020967281
+    second: Male Bandit Scarf_29
+  - first:
+      213: 1417385505225216916
+    second: Male Bandit Scarf_30
+  - first:
+      213: 7599672416650519277
+    second: Male Bandit Scarf_31
+  - first:
+      213: -922920216662787016
+    second: Male Bandit Scarf_32
+  - first:
+      213: 3314428100269787228
+    second: Male Bandit Scarf_33
+  - first:
+      213: 8955147848773106576
+    second: Male Bandit Scarf_34
+  - first:
+      213: 5065298689666065350
+    second: Male Bandit Scarf_35
+  - first:
+      213: -2276938280801056944
+    second: Male Bandit Scarf_36
+  - first:
+      213: -1723233636536095291
+    second: Male Bandit Scarf_37
+  - first:
+      213: 5895943398831890486
+    second: Male Bandit Scarf_38
+  - first:
+      213: -7431870583827485339
+    second: Male Bandit Scarf_39
+  - first:
+      213: 4432729883572966118
+    second: Male Bandit Scarf_40
+  - first:
+      213: -2308478322024120916
+    second: Male Bandit Scarf_41
+  - first:
+      213: 2146383440320137521
+    second: Male Bandit Scarf_42
+  - first:
+      213: 4646271023158482851
+    second: Male Bandit Scarf_43
+  - first:
+      213: 230505831678829045
+    second: Male Bandit Scarf_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Bandit Scarf_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 411
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912851ff01b4b6ab0800000000000000
+      internalID: -5013831223775755751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 411
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8913bd46a258f70800000000000000
+      internalID: 9188797227381921972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 412
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac45b7ea5fd0dcab0800000000000000
+      internalID: -4986313863583804214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 412
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82415ed8c5e211450800000000000000
+      internalID: 6057673948842497064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 412
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d570fbee0d9bbd130800000000000000
+      internalID: 3592669434767935325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 347
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d58e4180e532d10800000000000000
+      internalID: 2099625240088305051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 347
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c739f1abc63caa0800000000000000
+      internalID: -6141945920153748385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 348
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db45ee8cae0c80e80800000000000000
+      internalID: -8212101805884156739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 348
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b74d96a529e41870800000000000000
+      internalID: 8652797132003952562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 347
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf40de08afc4476d0800000000000000
+      internalID: -2993683213505985284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 347
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f09fe1e213504140800000000000000
+      internalID: 4701849351539888376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_11
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 348
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e840176f24bf22aa0800000000000000
+      internalID: -6187106673032625010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_12
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 348
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1249164d2745c10800000000000000
+      internalID: 2041382787601408426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 284
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3a49ba112045b10800000000000000
+      internalID: 1969201211984094118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 283
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5f3cca07d5d8210800000000000000
+      internalID: 1336827402915149250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 284
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940471c42c05895e0800000000000000
+      internalID: -1902682047133564855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 284
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f2ff12d8a9533b0800000000000000
+      internalID: -5533346636203348091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 284
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4b4469829197010800000000000000
+      internalID: 1187007638899307767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 283
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750c44abf8a0c0ad0800000000000000
+      internalID: -2734799261299064745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 284
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee642b7c84dcae110800000000000000
+      internalID: 1291069955666757358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 284
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 476aa2eff7789aa90800000000000000
+      internalID: -7302156337009744268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 223
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3b9978db4cdc5d0800000000000000
+      internalID: -3040557855102356531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 223
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd5c607b10130d80800000000000000
+      internalID: -8285761179395269124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 223
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7abf4d5c90d5e9f0800000000000000
+      internalID: -439716018599773572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_24
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 223
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e935db000bd31e50800000000000000
+      internalID: 6779002657367734760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_25
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 157
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ffbbfd6ac0f8280800000000000000
+      internalID: -9038992016251551899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_26
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 157
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798b5fc2ec5a06ec0800000000000000
+      internalID: -3575675799196026729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 157
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ac657e25321b980800000000000000
+      internalID: -8524993780660123130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 157
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e82c48683f1c78c0800000000000000
+      internalID: -4000288041883391776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 91
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d340aa3f3be7b40800000000000000
+      internalID: 5439983259020967281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_30
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 91
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4939cbc7b909ba310800000000000000
+      internalID: 1417385505225216916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 92
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2e9c35cc5777960800000000000000
+      internalID: 7599672416650519277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 92
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cb9c9e3f02133f0800000000000000
+      internalID: -922920216662787016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 89
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58472eebc63ffd20800000000000000
+      internalID: 3314428100269787228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 91
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b7935a583174c70800000000000000
+      internalID: 8955147848773106576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 27
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c32cc6325e8b4640800000000000000
+      internalID: 5065298689666065350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 25
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0574d5582b0b660e0800000000000000
+      internalID: -2276938280801056944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 20
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cde24d3328d518e0800000000000000
+      internalID: -1723233636536095291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 19
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6302f2f784992d150800000000000000
+      internalID: 5895943398831890486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 20
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56da94a6411bcd890800000000000000
+      internalID: -7431870583827485339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 19
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e210afe758348d30800000000000000
+      internalID: 4432729883572966118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_41
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 19
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadff0c6233a6ffd0800000000000000
+      internalID: -2308478322024120916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_42
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 0
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1390010fd5c79cd10800000000000000
+      internalID: 2146383440320137521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_43
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a75d89e0eeda7040800000000000000
+      internalID: 4646271023158482851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Bandit Scarf_44
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 0
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f16fd725dbe23300800000000000000
+      internalID: 230505831678829045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Bandit Scarf_0: -5013831223775755751
+      Male Bandit Scarf_1: 9188797227381921972
+      Male Bandit Scarf_10: 4701849351539888376
+      Male Bandit Scarf_11: -6187106673032625010
+      Male Bandit Scarf_12: 2041382787601408426
+      Male Bandit Scarf_13: 1969201211984094118
+      Male Bandit Scarf_14: 1336827402915149250
+      Male Bandit Scarf_15: -1902682047133564855
+      Male Bandit Scarf_16: -5533346636203348091
+      Male Bandit Scarf_17: 1187007638899307767
+      Male Bandit Scarf_18: -2734799261299064745
+      Male Bandit Scarf_19: 1291069955666757358
+      Male Bandit Scarf_2: -4986313863583804214
+      Male Bandit Scarf_20: -7302156337009744268
+      Male Bandit Scarf_21: -3040557855102356531
+      Male Bandit Scarf_22: -8285761179395269124
+      Male Bandit Scarf_23: -439716018599773572
+      Male Bandit Scarf_24: 6779002657367734760
+      Male Bandit Scarf_25: -9038992016251551899
+      Male Bandit Scarf_26: -3575675799196026729
+      Male Bandit Scarf_27: -8524993780660123130
+      Male Bandit Scarf_28: -4000288041883391776
+      Male Bandit Scarf_29: 5439983259020967281
+      Male Bandit Scarf_3: 6057673948842497064
+      Male Bandit Scarf_30: 1417385505225216916
+      Male Bandit Scarf_31: 7599672416650519277
+      Male Bandit Scarf_32: -922920216662787016
+      Male Bandit Scarf_33: 3314428100269787228
+      Male Bandit Scarf_34: 8955147848773106576
+      Male Bandit Scarf_35: 5065298689666065350
+      Male Bandit Scarf_36: -2276938280801056944
+      Male Bandit Scarf_37: -1723233636536095291
+      Male Bandit Scarf_38: 5895943398831890486
+      Male Bandit Scarf_39: -7431870583827485339
+      Male Bandit Scarf_4: 3592669434767935325
+      Male Bandit Scarf_40: 4432729883572966118
+      Male Bandit Scarf_41: -2308478322024120916
+      Male Bandit Scarf_42: 2146383440320137521
+      Male Bandit Scarf_43: 4646271023158482851
+      Male Bandit Scarf_44: 230505831678829045
+      Male Bandit Scarf_5: 2099625240088305051
+      Male Bandit Scarf_6: -6141945920153748385
+      Male Bandit Scarf_7: -8212101805884156739
+      Male Bandit Scarf_8: 8652797132003952562
+      Male Bandit Scarf_9: -2993683213505985284
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 743434c7f0aecc943afb8d86fb6f2e6e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5571133819550005760
+    second: Blue Bodice Long Sleeves_0
+  - first:
+      213: -7079231405604299301
+    second: Blue Bodice Long Sleeves_1
+  - first:
+      213: 1460014457847295034
+    second: Blue Bodice Long Sleeves_2
+  - first:
+      213: -3220650977930227698
+    second: Blue Bodice Long Sleeves_3
+  - first:
+      213: 5061141852124595740
+    second: Blue Bodice Long Sleeves_4
+  - first:
+      213: -9082564653134872219
+    second: Blue Bodice Long Sleeves_5
+  - first:
+      213: 7799303743604040799
+    second: Blue Bodice Long Sleeves_6
+  - first:
+      213: -338499470972433062
+    second: Blue Bodice Long Sleeves_7
+  - first:
+      213: 1734282443465527925
+    second: Blue Bodice Long Sleeves_8
+  - first:
+      213: 2168094908871930426
+    second: Blue Bodice Long Sleeves_9
+  - first:
+      213: 3501397619467623781
+    second: Blue Bodice Long Sleeves_10
+  - first:
+      213: 4466469057978921583
+    second: Blue Bodice Long Sleeves_11
+  - first:
+      213: -3109173824689031780
+    second: Blue Bodice Long Sleeves_12
+  - first:
+      213: -1563881437960885753
+    second: Blue Bodice Long Sleeves_13
+  - first:
+      213: -1801602951823209301
+    second: Blue Bodice Long Sleeves_14
+  - first:
+      213: 9160749734021728317
+    second: Blue Bodice Long Sleeves_15
+  - first:
+      213: -6246470081335306417
+    second: Blue Bodice Long Sleeves_16
+  - first:
+      213: -5818122771234359874
+    second: Blue Bodice Long Sleeves_17
+  - first:
+      213: -6865072846372107877
+    second: Blue Bodice Long Sleeves_18
+  - first:
+      213: -5221603609664245819
+    second: Blue Bodice Long Sleeves_19
+  - first:
+      213: 6668433669959440323
+    second: Blue Bodice Long Sleeves_20
+  - first:
+      213: -9046332744631511077
+    second: Blue Bodice Long Sleeves_21
+  - first:
+      213: 3504303730729163009
+    second: Blue Bodice Long Sleeves_22
+  - first:
+      213: 1319402647844895189
+    second: Blue Bodice Long Sleeves_23
+  - first:
+      213: 6934669506635938779
+    second: Blue Bodice Long Sleeves_24
+  - first:
+      213: 7745227465148228799
+    second: Blue Bodice Long Sleeves_25
+  - first:
+      213: 8509890853129148433
+    second: Blue Bodice Long Sleeves_26
+  - first:
+      213: -8616015646314927257
+    second: Blue Bodice Long Sleeves_27
+  - first:
+      213: -3391283264956875264
+    second: Blue Bodice Long Sleeves_28
+  - first:
+      213: 2620680093950286849
+    second: Blue Bodice Long Sleeves_29
+  - first:
+      213: -1992628892195401190
+    second: Blue Bodice Long Sleeves_30
+  - first:
+      213: 3082003393815169032
+    second: Blue Bodice Long Sleeves_31
+  - first:
+      213: 3253016375225579213
+    second: Blue Bodice Long Sleeves_32
+  - first:
+      213: 810089948157713082
+    second: Blue Bodice Long Sleeves_33
+  - first:
+      213: -8742477440463302408
+    second: Blue Bodice Long Sleeves_34
+  - first:
+      213: -6694459787036318778
+    second: Blue Bodice Long Sleeves_35
+  - first:
+      213: -5211296022068697510
+    second: Blue Bodice Long Sleeves_36
+  - first:
+      213: -2391978694509472050
+    second: Blue Bodice Long Sleeves_37
+  - first:
+      213: 397663874379466749
+    second: Blue Bodice Long Sleeves_38
+  - first:
+      213: 7833834587874948921
+    second: Blue Bodice Long Sleeves_39
+  - first:
+      213: 9191421317427052334
+    second: Blue Bodice Long Sleeves_40
+  - first:
+      213: 4921009105438258754
+    second: Blue Bodice Long Sleeves_41
+  - first:
+      213: 4294098340696049128
+    second: Blue Bodice Long Sleeves_42
+  - first:
+      213: 7074479121448179638
+    second: Blue Bodice Long Sleeves_43
+  - first:
+      213: -1545873234446738863
+    second: Blue Bodice Long Sleeves_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0068e89ee4b5fa2b0800000000000000
+      internalID: -5571133819550005760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd9a224b8481cd90800000000000000
+      internalID: -7079231405604299301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c2ce6f963034410800000000000000
+      internalID: 1460014457847295034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0054f2dff2fd43d0800000000000000
+      internalID: -3220650977930227698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16cfbd03b9cc3640800000000000000
+      internalID: 5061141852124595740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5618068c19f34f180800000000000000
+      internalID: -9082564653134872219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54a4ecae61bc3c60800000000000000
+      internalID: 7799303743604040799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 335
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5dc70c46886d4bf0800000000000000
+      internalID: -338499470972433062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57295f691b8611810800000000000000
+      internalID: 1734282443465527925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32f4a225de961e10800000000000000
+      internalID: 2168094908871930426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d14cd6596779030800000000000000
+      internalID: 3501397619467623781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 335
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f627b11a1f51cfd30800000000000000
+      internalID: 4466469057978921583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95b77a21eef9d4d0800000000000000
+      internalID: -3109173824689031780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70aa3833e1afb4ae0800000000000000
+      internalID: -1563881437960885753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac484e19ab6ff6e0800000000000000
+      internalID: -1801602951823209301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d388e9ce855812f70800000000000000
+      internalID: 9160749734021728317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4757e56e841059a0800000000000000
+      internalID: -6246470081335306417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5f6f05a20e14fa0800000000000000
+      internalID: -5818122771234359874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b998fc27e9c5ab0a0800000000000000
+      internalID: -6865072846372107877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfa018ae232987b0800000000000000
+      internalID: -5221603609664245819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7df2a87190b8c50800000000000000
+      internalID: 6668433669959440323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 209
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7114c5c48f47280800000000000000
+      internalID: -9046332744631511077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 209
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109103f2da9c1a030800000000000000
+      internalID: 3504303730729163009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 209
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9318cb7b57f4210800000000000000
+      internalID: 1319402647844895189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 209
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbb4c1cc25ec3060800000000000000
+      internalID: 6934669506635938779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_25
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 143
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb462c4f7539c7b60800000000000000
+      internalID: 7745227465148228799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_26
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 143
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118db12c4a4391670800000000000000
+      internalID: 8509890853129148433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_27
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 143
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76be0365b63cd6880800000000000000
+      internalID: -8616015646314927257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_28
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 143
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00eb48b96ddbfe0d0800000000000000
+      internalID: -3391283264956875264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c18d519a68e5420800000000000000
+      internalID: 2620680093950286849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 78
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1253877492c854e0800000000000000
+      internalID: -1992628892195401190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808c6ece1c975ca20800000000000000
+      internalID: 3082003393815169032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 79
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc679d57829052d20800000000000000
+      internalID: 3253016375225579213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 78
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba1e0c04840e3b00800000000000000
+      internalID: 810089948157713082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_34
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 78
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f09158661b7ca680800000000000000
+      internalID: -8742477440463302408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3209eda408813a0800000000000000
+      internalID: -6694459787036318778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a566039e0e1cda7b0800000000000000
+      internalID: -5211296022068697510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6d573fc0cfdced0800000000000000
+      internalID: -2391978694509472050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7c464df29c48500800000000000000
+      internalID: 397663874379466749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937747f5d0f57bc60800000000000000
+      internalID: 7833834587874948921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_40
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f313e6dfc7e8f70800000000000000
+      internalID: 9191421317427052334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_41
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 5
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2463c1275bfea4440800000000000000
+      internalID: 4921009105438258754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e548c390b3b79b30800000000000000
+      internalID: 4294098340696049128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_43
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b716dc57499d2260800000000000000
+      internalID: 7074479121448179638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice Long Sleeves_44
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a9401db74fb8ae0800000000000000
+      internalID: -1545873234446738863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue Bodice Long Sleeves_0: -5571133819550005760
+      Blue Bodice Long Sleeves_1: -7079231405604299301
+      Blue Bodice Long Sleeves_10: 3501397619467623781
+      Blue Bodice Long Sleeves_11: 4466469057978921583
+      Blue Bodice Long Sleeves_12: -3109173824689031780
+      Blue Bodice Long Sleeves_13: -1563881437960885753
+      Blue Bodice Long Sleeves_14: -1801602951823209301
+      Blue Bodice Long Sleeves_15: 9160749734021728317
+      Blue Bodice Long Sleeves_16: -6246470081335306417
+      Blue Bodice Long Sleeves_17: -5818122771234359874
+      Blue Bodice Long Sleeves_18: -6865072846372107877
+      Blue Bodice Long Sleeves_19: -5221603609664245819
+      Blue Bodice Long Sleeves_2: 1460014457847295034
+      Blue Bodice Long Sleeves_20: 6668433669959440323
+      Blue Bodice Long Sleeves_21: -9046332744631511077
+      Blue Bodice Long Sleeves_22: 3504303730729163009
+      Blue Bodice Long Sleeves_23: 1319402647844895189
+      Blue Bodice Long Sleeves_24: 6934669506635938779
+      Blue Bodice Long Sleeves_25: 7745227465148228799
+      Blue Bodice Long Sleeves_26: 8509890853129148433
+      Blue Bodice Long Sleeves_27: -8616015646314927257
+      Blue Bodice Long Sleeves_28: -3391283264956875264
+      Blue Bodice Long Sleeves_29: 2620680093950286849
+      Blue Bodice Long Sleeves_3: -3220650977930227698
+      Blue Bodice Long Sleeves_30: -1992628892195401190
+      Blue Bodice Long Sleeves_31: 3082003393815169032
+      Blue Bodice Long Sleeves_32: 3253016375225579213
+      Blue Bodice Long Sleeves_33: 810089948157713082
+      Blue Bodice Long Sleeves_34: -8742477440463302408
+      Blue Bodice Long Sleeves_35: -6694459787036318778
+      Blue Bodice Long Sleeves_36: -5211296022068697510
+      Blue Bodice Long Sleeves_37: -2391978694509472050
+      Blue Bodice Long Sleeves_38: 397663874379466749
+      Blue Bodice Long Sleeves_39: 7833834587874948921
+      Blue Bodice Long Sleeves_4: 5061141852124595740
+      Blue Bodice Long Sleeves_40: 9191421317427052334
+      Blue Bodice Long Sleeves_41: 4921009105438258754
+      Blue Bodice Long Sleeves_42: 4294098340696049128
+      Blue Bodice Long Sleeves_43: 7074479121448179638
+      Blue Bodice Long Sleeves_44: -1545873234446738863
+      Blue Bodice Long Sleeves_5: -9082564653134872219
+      Blue Bodice Long Sleeves_6: 7799303743604040799
+      Blue Bodice Long Sleeves_7: -338499470972433062
+      Blue Bodice Long Sleeves_8: 1734282443465527925
+      Blue Bodice Long Sleeves_9: 2168094908871930426
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

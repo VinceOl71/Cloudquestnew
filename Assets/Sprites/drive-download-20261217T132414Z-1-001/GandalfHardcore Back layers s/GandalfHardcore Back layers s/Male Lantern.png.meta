@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 7875aaff03e6aec46afeb65c785ba6d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4437546758198222016
+    second: Male Lantern_0
+  - first:
+      213: 7470793010947985448
+    second: Male Lantern_1
+  - first:
+      213: -5948169719879477657
+    second: Male Lantern_2
+  - first:
+      213: 600896112522716360
+    second: Male Lantern_3
+  - first:
+      213: 3589691891685637612
+    second: Male Lantern_4
+  - first:
+      213: 8373793123074670811
+    second: Male Lantern_5
+  - first:
+      213: -8078472422343079884
+    second: Male Lantern_6
+  - first:
+      213: -8628872799813057994
+    second: Male Lantern_7
+  - first:
+      213: 1234259766683526895
+    second: Male Lantern_8
+  - first:
+      213: -8020798736456894950
+    second: Male Lantern_9
+  - first:
+      213: -1635274159066032376
+    second: Male Lantern_10
+  - first:
+      213: -6165564596480022697
+    second: Male Lantern_11
+  - first:
+      213: 2531801678007261014
+    second: Male Lantern_12
+  - first:
+      213: 5881167553745982935
+    second: Male Lantern_13
+  - first:
+      213: -8053315918281218045
+    second: Male Lantern_14
+  - first:
+      213: -2335662388073639580
+    second: Male Lantern_15
+  - first:
+      213: 2341293536314548473
+    second: Male Lantern_16
+  - first:
+      213: -1924928205578386758
+    second: Male Lantern_17
+  - first:
+      213: -3048400631448166201
+    second: Male Lantern_18
+  - first:
+      213: 3254052173280430331
+    second: Male Lantern_19
+  - first:
+      213: 4691563111073077347
+    second: Male Lantern_20
+  - first:
+      213: -522428305121921061
+    second: Male Lantern_21
+  - first:
+      213: -2285227382924128856
+    second: Male Lantern_22
+  - first:
+      213: -6647271817897051866
+    second: Male Lantern_23
+  - first:
+      213: -7298527655988937707
+    second: Male Lantern_24
+  - first:
+      213: 7226538038369735888
+    second: Male Lantern_25
+  - first:
+      213: -3623016274545312540
+    second: Male Lantern_26
+  - first:
+      213: -6075535306231201581
+    second: Male Lantern_27
+  - first:
+      213: 4842095344384948704
+    second: Male Lantern_28
+  - first:
+      213: 5483183614102762698
+    second: Male Lantern_29
+  - first:
+      213: 8949691565590442418
+    second: Male Lantern_30
+  - first:
+      213: 8705843432766208190
+    second: Male Lantern_31
+  - first:
+      213: 4196507770435291459
+    second: Male Lantern_32
+  - first:
+      213: 375291079364668398
+    second: Male Lantern_33
+  - first:
+      213: 5915810410450753256
+    second: Male Lantern_34
+  - first:
+      213: 3913508573005912267
+    second: Male Lantern_35
+  - first:
+      213: -2093748193385548684
+    second: Male Lantern_36
+  - first:
+      213: 3825846408793046475
+    second: Male Lantern_37
+  - first:
+      213: -2311237152762394597
+    second: Male Lantern_38
+  - first:
+      213: -8520015772862487468
+    second: Male Lantern_39
+  - first:
+      213: 8930515404728156384
+    second: Male Lantern_40
+  - first:
+      213: -6996611496344069596
+    second: Male Lantern_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Lantern_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 386
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043a86b0cbaaa62c0800000000000000
+      internalID: -4437546758198222016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 387
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820960859a69da760800000000000000
+      internalID: 7470793010947985448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_2
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 388
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76659de872bd37da0800000000000000
+      internalID: -5948169719879477657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_3
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 387
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c464d5a4dfc65800800000000000000
+      internalID: 600896112522716360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_4
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 387
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedb509a1c521d130800000000000000
+      internalID: 3589691891685637612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 322
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0897baa70b53470800000000000000
+      internalID: 8373793123074670811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 322
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438837a222083ef80800000000000000
+      internalID: -8078472422343079884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_7
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632cc1308e5104880800000000000000
+      internalID: -8628872799813057994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_8
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe66ab9e7b8f02110800000000000000
+      internalID: 1234259766683526895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_9
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 322
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16b5929b0660b090800000000000000
+      internalID: -8020798736456894950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_10
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 322
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8075e7ef0d65e49e0800000000000000
+      internalID: -1635274159066032376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75765138aa38f6aa0800000000000000
+      internalID: -6165564596480022697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6575c5b4634c22320800000000000000
+      internalID: 2531801678007261014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d51599faba1e9150800000000000000
+      internalID: 5881167553745982935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 258
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30869d237dfdc3090800000000000000
+      internalID: -8053315918281218045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46151a3de6f069fd0800000000000000
+      internalID: -2335662388073639580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_16
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 260
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f062fa0112fd7020800000000000000
+      internalID: 2341293536314548473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_17
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 261
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2ce58eef74945e0800000000000000
+      internalID: -1924928205578386758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_18
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 259
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0a47dd6c7e1b5d0800000000000000
+      internalID: -3048400631448166201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8c7fcf537b82d20800000000000000
+      internalID: 3254052173280430331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_20
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36856d4eac7cb1140800000000000000
+      internalID: 4691563111073077347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 200
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd739947936ffb8f0800000000000000
+      internalID: -522428305121921061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_22
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 200
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adcfc98dcd3940e0800000000000000
+      internalID: -2285227382924128856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_23
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 200
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629f7c8108520c3a0800000000000000
+      internalID: -6647271817897051866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 200
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c3a6124cb66ba90800000000000000
+      internalID: -7298527655988937707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 170
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d450ecde02d94460800000000000000
+      internalID: 7226538038369735888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_26
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 170
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec7444d4e578bdc0800000000000000
+      internalID: -3623016274545312540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_27
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 170
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0cebb14dc5faba0800000000000000
+      internalID: -6075535306231201581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_28
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 170
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e933aaaf04923340800000000000000
+      internalID: 4842095344384948704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_29
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 66
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac476d4227e281c40800000000000000
+      internalID: 5483183614102762698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_30
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 72
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1f358bf01b33c70800000000000000
+      internalID: 8949691565590442418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_31
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 73
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb872300a7e51d870800000000000000
+      internalID: 8705843432766208190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_32
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 74
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34946f9459dfc3a30800000000000000
+      internalID: 4196507770435291459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_33
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 66
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb67e09f3d453500800000000000000
+      internalID: 375291079364668398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 66
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e69979993e291250800000000000000
+      internalID: 5915810410450753256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_35
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8967fff439f4630800000000000000
+      internalID: 3913508573005912267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_36
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 0
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474732c7c1381f2e0800000000000000
+      internalID: -2093748193385548684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_37
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd3051e903281530800000000000000
+      internalID: 3825846408793046475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_38
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1889e51e06dcefd0800000000000000
+      internalID: -2311237152762394597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_39
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4546ec9abc2d2c980800000000000000
+      internalID: -8520015772862487468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_40
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0c9f7d1709feb70800000000000000
+      internalID: 8930515404728156384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Lantern_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a5ff8e9ea07ee90800000000000000
+      internalID: -6996611496344069596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Lantern_0: -4437546758198222016
+      Male Lantern_1: 7470793010947985448
+      Male Lantern_10: -1635274159066032376
+      Male Lantern_11: -6165564596480022697
+      Male Lantern_12: 2531801678007261014
+      Male Lantern_13: 5881167553745982935
+      Male Lantern_14: -8053315918281218045
+      Male Lantern_15: -2335662388073639580
+      Male Lantern_16: 2341293536314548473
+      Male Lantern_17: -1924928205578386758
+      Male Lantern_18: -3048400631448166201
+      Male Lantern_19: 3254052173280430331
+      Male Lantern_2: -5948169719879477657
+      Male Lantern_20: 4691563111073077347
+      Male Lantern_21: -522428305121921061
+      Male Lantern_22: -2285227382924128856
+      Male Lantern_23: -6647271817897051866
+      Male Lantern_24: -7298527655988937707
+      Male Lantern_25: 7226538038369735888
+      Male Lantern_26: -3623016274545312540
+      Male Lantern_27: -6075535306231201581
+      Male Lantern_28: 4842095344384948704
+      Male Lantern_29: 5483183614102762698
+      Male Lantern_3: 600896112522716360
+      Male Lantern_30: 8949691565590442418
+      Male Lantern_31: 8705843432766208190
+      Male Lantern_32: 4196507770435291459
+      Male Lantern_33: 375291079364668398
+      Male Lantern_34: 5915810410450753256
+      Male Lantern_35: 3913508573005912267
+      Male Lantern_36: -2093748193385548684
+      Male Lantern_37: 3825846408793046475
+      Male Lantern_38: -2311237152762394597
+      Male Lantern_39: -8520015772862487468
+      Male Lantern_4: 3589691891685637612
+      Male Lantern_40: 8930515404728156384
+      Male Lantern_41: -6996611496344069596
+      Male Lantern_5: 8373793123074670811
+      Male Lantern_6: -8078472422343079884
+      Male Lantern_7: -8628872799813057994
+      Male Lantern_8: 1234259766683526895
+      Male Lantern_9: -8020798736456894950
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: b0204410c871b184b8e2875ea5411085
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5027488322509756585
+    second: Queen Dress_0
+  - first:
+      213: 3502060282712836344
+    second: Queen Dress_1
+  - first:
+      213: 339118659649322345
+    second: Queen Dress_2
+  - first:
+      213: 8743282116996833007
+    second: Queen Dress_3
+  - first:
+      213: 2536093621726309850
+    second: Queen Dress_4
+  - first:
+      213: -2220673596123751244
+    second: Queen Dress_5
+  - first:
+      213: 5457395692364394222
+    second: Queen Dress_6
+  - first:
+      213: 5357680849108422001
+    second: Queen Dress_7
+  - first:
+      213: 3604288748515444536
+    second: Queen Dress_8
+  - first:
+      213: -8912446840476643071
+    second: Queen Dress_9
+  - first:
+      213: 5669792371727240401
+    second: Queen Dress_10
+  - first:
+      213: 3576870467421236957
+    second: Queen Dress_11
+  - first:
+      213: 2341675338502242769
+    second: Queen Dress_12
+  - first:
+      213: 4547499016520643315
+    second: Queen Dress_13
+  - first:
+      213: 6608484961872088898
+    second: Queen Dress_14
+  - first:
+      213: 7722320419970901568
+    second: Queen Dress_15
+  - first:
+      213: 9082797280086399557
+    second: Queen Dress_16
+  - first:
+      213: -6560971847359923106
+    second: Queen Dress_17
+  - first:
+      213: -5605790885018168567
+    second: Queen Dress_18
+  - first:
+      213: -3189383468445108640
+    second: Queen Dress_19
+  - first:
+      213: 4383721979993210641
+    second: Queen Dress_20
+  - first:
+      213: 9217206445717144680
+    second: Queen Dress_21
+  - first:
+      213: 7375016020252749410
+    second: Queen Dress_22
+  - first:
+      213: -1857293863255721263
+    second: Queen Dress_23
+  - first:
+      213: 1967020548750330067
+    second: Queen Dress_24
+  - first:
+      213: -2477527756141325141
+    second: Queen Dress_25
+  - first:
+      213: -8951305769713627402
+    second: Queen Dress_26
+  - first:
+      213: 2002245582688122087
+    second: Queen Dress_27
+  - first:
+      213: 3193826860168252239
+    second: Queen Dress_28
+  - first:
+      213: 3139208646950601579
+    second: Queen Dress_29
+  - first:
+      213: -376936691399677013
+    second: Queen Dress_30
+  - first:
+      213: -4620912007724759472
+    second: Queen Dress_31
+  - first:
+      213: -7610218970969882544
+    second: Queen Dress_32
+  - first:
+      213: -6597766352358370679
+    second: Queen Dress_33
+  - first:
+      213: 6407543183359381031
+    second: Queen Dress_34
+  - first:
+      213: 4104212325630140010
+    second: Queen Dress_35
+  - first:
+      213: -7630376196366490393
+    second: Queen Dress_36
+  - first:
+      213: 3695225289909871392
+    second: Queen Dress_37
+  - first:
+      213: -5090343734401372603
+    second: Queen Dress_38
+  - first:
+      213: -5866043232944649455
+    second: Queen Dress_39
+  - first:
+      213: -2638653873795200965
+    second: Queen Dress_40
+  - first:
+      213: -394919466960254306
+    second: Queen Dress_41
+  - first:
+      213: -8105627180996618513
+    second: Queen Dress_42
+  - first:
+      213: 7684251211084020293
+    second: Queen Dress_43
+  - first:
+      213: -93444883567176320
+    second: Queen Dress_44
+  - first:
+      213: -5700899672354383388
+    second: Queen Dress_45
+  - first:
+      213: 170283082688325015
+    second: Queen Dress_46
+  - first:
+      213: -3485033177534013086
+    second: Queen Dress_47
+  - first:
+      213: 7438523118581906432
+    second: Queen Dress_48
+  - first:
+      213: 3414843940076451841
+    second: Queen Dress_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Queen Dress_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757a168e106ca3ab0800000000000000
+      internalID: -5027488322509756585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f84a1db541d99030800000000000000
+      internalID: 3502060282712836344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dba1dcf9ac4b400800000000000000
+      internalID: 339118659649322345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee1f92f2c0665970800000000000000
+      internalID: 8743282116996833007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add612056b3023320800000000000000
+      internalID: 2536093621726309850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc54f441259e21e0800000000000000
+      internalID: -2220673596123751244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee602ab7709cbb40800000000000000
+      internalID: 5457395692364394222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d4507985e4a5a40800000000000000
+      internalID: 5357680849108422001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837433b3581050230800000000000000
+      internalID: 3604288748515444536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10156d991d0a05480800000000000000
+      internalID: -8912446840476643071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 319
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc850b4f162fae40800000000000000
+      internalID: 5669792371727240401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde6a323db893a130800000000000000
+      internalID: 3576870467421236957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_12
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d108ba405d4f7020800000000000000
+      internalID: 2341675338502242769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 256
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2b6280346fb1f30800000000000000
+      internalID: 4547499016520643315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f85ef3f0e06bb50800000000000000
+      internalID: 6608484961872088898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_15
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0466c12e1813b2b60800000000000000
+      internalID: 7722320419970901568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a1f66e0049c0e70800000000000000
+      internalID: 9082797280086399557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cf5c8cddeb2f4a0800000000000000
+      internalID: -6560971847359923106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 256
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9039e5d04ea3432b0800000000000000
+      internalID: -5605790885018168567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06673de22a80db3d0800000000000000
+      internalID: -3189383468445108640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_20
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f31933aeb16dc30800000000000000
+      internalID: 4383721979993210641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_21
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86449627d681aef70800000000000000
+      internalID: 9217206445717144680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26eeaf3fef1595660800000000000000
+      internalID: 7375016020252749410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_23
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 194
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da312d52119936e0800000000000000
+      internalID: -1857293863255721263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_24
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8482274c24c4b10800000000000000
+      internalID: 1967020548750330067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_25
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4960ed1ad0e9dd0800000000000000
+      internalID: -2477527756141325141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_26
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 136
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe805814d296c380800000000000000
+      internalID: -8951305769713627402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 136
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e47835cfb769cb10800000000000000
+      internalID: 2002245582688122087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_28
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 136
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b0e629b90c25c20800000000000000
+      internalID: 3193826860168252239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_29
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 136
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b634355d1a5b09b20800000000000000
+      internalID: 3139208646950601579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babaf46831ad4caf0800000000000000
+      internalID: -376936691399677013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 63
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0568a39f2093fdfb0800000000000000
+      internalID: -4620912007724759472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_32
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 63
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050c664aa22136690800000000000000
+      internalID: -7610218970969882544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_33
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 63
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98297a085760074a0800000000000000
+      internalID: -6597766352358370679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_34
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e8c1f939a2ce850800000000000000
+      internalID: 6407543183359381031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_35
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ed6f77d5715f830800000000000000
+      internalID: 4104212325630140010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 84
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4aaf0e6457b1690800000000000000
+      internalID: -7630376196366490393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_37
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0232e12b2d3184330800000000000000
+      internalID: 3695225289909871392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_38
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54eee56e7577b59b0800000000000000
+      internalID: -5090343734401372603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_39
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b004f52c0a79ea0800000000000000
+      internalID: -5866043232944649455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_40
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b388a3f284e916bd0800000000000000
+      internalID: -2638653873795200965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_41
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a82f056d6f48af0800000000000000
+      internalID: -394919466960254306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_42
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe612fa3607038f80800000000000000
+      internalID: -8105627180996618513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_43
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a378973c1f3aa60800000000000000
+      internalID: 7684251211084020293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_44
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 0
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08596ec9f5404bef0800000000000000
+      internalID: -93444883567176320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_45
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e91d21e3f552e0b0800000000000000
+      internalID: -5700899672354383388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_46
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 0
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79565eebf87fc5200800000000000000
+      internalID: 170283082688325015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_47
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26162ae1acca2afc0800000000000000
+      internalID: -3485033177534013086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_48
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cfa988d51fa3760800000000000000
+      internalID: 7438523118581906432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Queen Dress_49
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108f6ab8876f36f20800000000000000
+      internalID: 3414843940076451841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Queen Dress_0: -5027488322509756585
+      Queen Dress_1: 3502060282712836344
+      Queen Dress_10: 5669792371727240401
+      Queen Dress_11: 3576870467421236957
+      Queen Dress_12: 2341675338502242769
+      Queen Dress_13: 4547499016520643315
+      Queen Dress_14: 6608484961872088898
+      Queen Dress_15: 7722320419970901568
+      Queen Dress_16: 9082797280086399557
+      Queen Dress_17: -6560971847359923106
+      Queen Dress_18: -5605790885018168567
+      Queen Dress_19: -3189383468445108640
+      Queen Dress_2: 339118659649322345
+      Queen Dress_20: 4383721979993210641
+      Queen Dress_21: 9217206445717144680
+      Queen Dress_22: 7375016020252749410
+      Queen Dress_23: -1857293863255721263
+      Queen Dress_24: 1967020548750330067
+      Queen Dress_25: -2477527756141325141
+      Queen Dress_26: -8951305769713627402
+      Queen Dress_27: 2002245582688122087
+      Queen Dress_28: 3193826860168252239
+      Queen Dress_29: 3139208646950601579
+      Queen Dress_3: 8743282116996833007
+      Queen Dress_30: -376936691399677013
+      Queen Dress_31: -4620912007724759472
+      Queen Dress_32: -7610218970969882544
+      Queen Dress_33: -6597766352358370679
+      Queen Dress_34: 6407543183359381031
+      Queen Dress_35: 4104212325630140010
+      Queen Dress_36: -7630376196366490393
+      Queen Dress_37: 3695225289909871392
+      Queen Dress_38: -5090343734401372603
+      Queen Dress_39: -5866043232944649455
+      Queen Dress_4: 2536093621726309850
+      Queen Dress_40: -2638653873795200965
+      Queen Dress_41: -394919466960254306
+      Queen Dress_42: -8105627180996618513
+      Queen Dress_43: 7684251211084020293
+      Queen Dress_44: -93444883567176320
+      Queen Dress_45: -5700899672354383388
+      Queen Dress_46: 170283082688325015
+      Queen Dress_47: -3485033177534013086
+      Queen Dress_48: 7438523118581906432
+      Queen Dress_49: 3414843940076451841
+      Queen Dress_5: -2220673596123751244
+      Queen Dress_6: 5457395692364394222
+      Queen Dress_7: 5357680849108422001
+      Queen Dress_8: 3604288748515444536
+      Queen Dress_9: -8912446840476643071
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

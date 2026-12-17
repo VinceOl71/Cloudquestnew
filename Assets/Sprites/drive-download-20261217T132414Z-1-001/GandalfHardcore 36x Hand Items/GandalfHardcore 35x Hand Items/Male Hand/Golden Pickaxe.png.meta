@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: b8d2db1f98548a14393c2ab164667c5b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -577418085591929928
+    second: Golden Pickaxe_0
+  - first:
+      213: 7071203735144527539
+    second: Golden Pickaxe_1
+  - first:
+      213: -1722501469840455561
+    second: Golden Pickaxe_2
+  - first:
+      213: 7985799667518652774
+    second: Golden Pickaxe_3
+  - first:
+      213: 2740456582574912196
+    second: Golden Pickaxe_4
+  - first:
+      213: 3907780175938746560
+    second: Golden Pickaxe_5
+  - first:
+      213: -1611771596775788589
+    second: Golden Pickaxe_6
+  - first:
+      213: 4291048737876716646
+    second: Golden Pickaxe_7
+  - first:
+      213: 1968362420172151816
+    second: Golden Pickaxe_8
+  - first:
+      213: -6042192400271808807
+    second: Golden Pickaxe_9
+  - first:
+      213: 5822453621241280345
+    second: Golden Pickaxe_10
+  - first:
+      213: -744125469539045177
+    second: Golden Pickaxe_11
+  - first:
+      213: -4041028929277563163
+    second: Golden Pickaxe_12
+  - first:
+      213: 1858037703547736877
+    second: Golden Pickaxe_13
+  - first:
+      213: -4283582341817131662
+    second: Golden Pickaxe_14
+  - first:
+      213: -4705283758249256182
+    second: Golden Pickaxe_15
+  - first:
+      213: -7062736057011001231
+    second: Golden Pickaxe_16
+  - first:
+      213: 353684406419299805
+    second: Golden Pickaxe_17
+  - first:
+      213: 6171833548061135586
+    second: Golden Pickaxe_18
+  - first:
+      213: 8822762384316722543
+    second: Golden Pickaxe_19
+  - first:
+      213: -4055519236459587046
+    second: Golden Pickaxe_20
+  - first:
+      213: -7072204241843123991
+    second: Golden Pickaxe_21
+  - first:
+      213: -5239776866777027840
+    second: Golden Pickaxe_22
+  - first:
+      213: -73106343869891558
+    second: Golden Pickaxe_23
+  - first:
+      213: 4622604627373117508
+    second: Golden Pickaxe_24
+  - first:
+      213: -4074195442393592805
+    second: Golden Pickaxe_25
+  - first:
+      213: 4931819951625550720
+    second: Golden Pickaxe_26
+  - first:
+      213: -671842314199097494
+    second: Golden Pickaxe_27
+  - first:
+      213: 899865539744128821
+    second: Golden Pickaxe_28
+  - first:
+      213: -3491570902309802044
+    second: Golden Pickaxe_29
+  - first:
+      213: 9047516708536300024
+    second: Golden Pickaxe_30
+  - first:
+      213: 7450733838726055887
+    second: Golden Pickaxe_31
+  - first:
+      213: -8773528441250959996
+    second: Golden Pickaxe_32
+  - first:
+      213: 3815455265075771501
+    second: Golden Pickaxe_33
+  - first:
+      213: -2415502854139173317
+    second: Golden Pickaxe_34
+  - first:
+      213: 4713240911275603281
+    second: Golden Pickaxe_35
+  - first:
+      213: -1190415722003592248
+    second: Golden Pickaxe_36
+  - first:
+      213: -8217033741630871957
+    second: Golden Pickaxe_37
+  - first:
+      213: -4664190912230592786
+    second: Golden Pickaxe_38
+  - first:
+      213: 406267572383243444
+    second: Golden Pickaxe_39
+  - first:
+      213: 6334371592915804966
+    second: Golden Pickaxe_40
+  - first:
+      213: -6011912317707414384
+    second: Golden Pickaxe_41
+  - first:
+      213: -5791941733907074684
+    second: Golden Pickaxe_42
+  - first:
+      213: -1612702841148184769
+    second: Golden Pickaxe_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golden Pickaxe_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 383
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb28697f499cf7f0800000000000000
+      internalID: -577418085591929928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_1
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b674bf0556f12260800000000000000
+      internalID: 7071203735144527539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_2
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 385
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77842151a027818e0800000000000000
+      internalID: -1722501469840455561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_3
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661c1edac7243de60800000000000000
+      internalID: 7985799667518652774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_4
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 384
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c232c60ebe080620800000000000000
+      internalID: 2740456582574912196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 332
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8742f9d593b3630800000000000000
+      internalID: 3907780175938746560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 330
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df6d13b546d1a9e0800000000000000
+      internalID: -1611771596775788589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_7
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 330
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ca707971edc8b30800000000000000
+      internalID: 4291048737876716646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_8
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 331
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cd69b3137015b10800000000000000
+      internalID: 1968362420172151816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_9
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 332
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6eb3d5602d52ca0800000000000000
+      internalID: -6042192400271808807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_10
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 332
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957f54748b28dc050800000000000000
+      internalID: 5822453621241280345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_11
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 335
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0fdc7f3d55ca5f0800000000000000
+      internalID: -744125469539045177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_12
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 334
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee655f59916be7c0800000000000000
+      internalID: -4041028929277563163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 273
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23de33727319c910800000000000000
+      internalID: 1858037703547736877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_14
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 267
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d9ad53e88ad84c0800000000000000
+      internalID: -4283582341817131662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_15
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 266
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b532ef95973beb0800000000000000
+      internalID: -4705283758249256182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_16
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 267
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1782483e9fe1cfd90800000000000000
+      internalID: -7062736057011001231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_17
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 270
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd973ff71a88e400800000000000000
+      internalID: 353684406419299805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_18
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 269
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2d50589e1c6a550800000000000000
+      internalID: 6171833548061135586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_19
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 271
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d60eeb4afb07a70800000000000000
+      internalID: 8822762384316722543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_20
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 273
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a1013ddb6e7b7c0800000000000000
+      internalID: -4055519236459587046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_21
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 195
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e80ee156bb7add90800000000000000
+      internalID: -7072204241843123991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_22
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 195
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b227183b29847b0800000000000000
+      internalID: -5239776866777027840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_23
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 195
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cbec6ea264cfef0800000000000000
+      internalID: -73106343869891558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_24
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 195
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440d6afba6ac62040800000000000000
+      internalID: 4622604627373117508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_25
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c4d96c4dc8577c0800000000000000
+      internalID: -4074195442393592805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_26
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b33d8bd18517440800000000000000
+      internalID: 4931819951625550720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_27
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f161d89f22da6f0800000000000000
+      internalID: -671842314199097494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_28
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 173
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f5012d0f6fc7c00800000000000000
+      internalID: 899865539744128821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_29
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 105
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfebb373c27b8fc0800000000000000
+      internalID: -3491570902309802044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 104
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1b7b7b28c3f8d70800000000000000
+      internalID: 9047516708536300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_31
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 102
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7cf3d53f2566760800000000000000
+      internalID: 7450733838726055887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_32
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 76
+        width: 53
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d2378ed5a2e3680800000000000000
+      internalID: -8773528441250959996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_33
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d683c33395833f430800000000000000
+      internalID: 3815455265075771501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_34
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 63
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36a719b3f86a7ed0800000000000000
+      internalID: -2415502854139173317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_35
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 68
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155bb6113abc86140800000000000000
+      internalID: 4713240911275603281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_36
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 0
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb8fea353bca7fe0800000000000000
+      internalID: -1190415722003592248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_37
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 6
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6661b2095b37fd80800000000000000
+      internalID: -8217033741630871957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_38
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeee3e7c317754fb0800000000000000
+      internalID: -4664190912230592786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_39
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcd9af543a53a500800000000000000
+      internalID: 406267572383243444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_40
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 0
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623621f176538e750800000000000000
+      internalID: 6334371592915804966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_41
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094114a7995619ca0800000000000000
+      internalID: -6011912317707414384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_42
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48175b61ea3ee9fa0800000000000000
+      internalID: -5791941733907074684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden Pickaxe_43
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 0
+        width: 187
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3769197f478e99e0800000000000000
+      internalID: -1612702841148184769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Golden Pickaxe_0: -577418085591929928
+      Golden Pickaxe_1: 7071203735144527539
+      Golden Pickaxe_10: 5822453621241280345
+      Golden Pickaxe_11: -744125469539045177
+      Golden Pickaxe_12: -4041028929277563163
+      Golden Pickaxe_13: 1858037703547736877
+      Golden Pickaxe_14: -4283582341817131662
+      Golden Pickaxe_15: -4705283758249256182
+      Golden Pickaxe_16: -7062736057011001231
+      Golden Pickaxe_17: 353684406419299805
+      Golden Pickaxe_18: 6171833548061135586
+      Golden Pickaxe_19: 8822762384316722543
+      Golden Pickaxe_2: -1722501469840455561
+      Golden Pickaxe_20: -4055519236459587046
+      Golden Pickaxe_21: -7072204241843123991
+      Golden Pickaxe_22: -5239776866777027840
+      Golden Pickaxe_23: -73106343869891558
+      Golden Pickaxe_24: 4622604627373117508
+      Golden Pickaxe_25: -4074195442393592805
+      Golden Pickaxe_26: 4931819951625550720
+      Golden Pickaxe_27: -671842314199097494
+      Golden Pickaxe_28: 899865539744128821
+      Golden Pickaxe_29: -3491570902309802044
+      Golden Pickaxe_3: 7985799667518652774
+      Golden Pickaxe_30: 9047516708536300024
+      Golden Pickaxe_31: 7450733838726055887
+      Golden Pickaxe_32: -8773528441250959996
+      Golden Pickaxe_33: 3815455265075771501
+      Golden Pickaxe_34: -2415502854139173317
+      Golden Pickaxe_35: 4713240911275603281
+      Golden Pickaxe_36: -1190415722003592248
+      Golden Pickaxe_37: -8217033741630871957
+      Golden Pickaxe_38: -4664190912230592786
+      Golden Pickaxe_39: 406267572383243444
+      Golden Pickaxe_4: 2740456582574912196
+      Golden Pickaxe_40: 6334371592915804966
+      Golden Pickaxe_41: -6011912317707414384
+      Golden Pickaxe_42: -5791941733907074684
+      Golden Pickaxe_43: -1612702841148184769
+      Golden Pickaxe_5: 3907780175938746560
+      Golden Pickaxe_6: -1611771596775788589
+      Golden Pickaxe_7: 4291048737876716646
+      Golden Pickaxe_8: 1968362420172151816
+      Golden Pickaxe_9: -6042192400271808807
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

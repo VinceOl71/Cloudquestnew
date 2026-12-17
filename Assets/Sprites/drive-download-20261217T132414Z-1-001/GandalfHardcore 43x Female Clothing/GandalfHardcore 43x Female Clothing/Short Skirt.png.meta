@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: ea8a538d6f4ea6241beef3f96543931e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3725627876854875849
+    second: Short Skirt_0
+  - first:
+      213: 8282506200285690737
+    second: Short Skirt_1
+  - first:
+      213: -4374327597911553885
+    second: Short Skirt_2
+  - first:
+      213: 630675441141210989
+    second: Short Skirt_3
+  - first:
+      213: -614139148484272532
+    second: Short Skirt_4
+  - first:
+      213: 8336538867446468563
+    second: Short Skirt_5
+  - first:
+      213: 7338437302691004461
+    second: Short Skirt_6
+  - first:
+      213: 8116158742993444637
+    second: Short Skirt_7
+  - first:
+      213: -2879608229610224437
+    second: Short Skirt_8
+  - first:
+      213: -8863664510957976445
+    second: Short Skirt_9
+  - first:
+      213: 5555313181723076293
+    second: Short Skirt_10
+  - first:
+      213: 730454115766670110
+    second: Short Skirt_11
+  - first:
+      213: -8777297131025081770
+    second: Short Skirt_12
+  - first:
+      213: 8650768235798329345
+    second: Short Skirt_13
+  - first:
+      213: 3059465954329184288
+    second: Short Skirt_14
+  - first:
+      213: 4739740466398914507
+    second: Short Skirt_15
+  - first:
+      213: 3790236963741525098
+    second: Short Skirt_16
+  - first:
+      213: 1988493323941621692
+    second: Short Skirt_17
+  - first:
+      213: 6665922613697483452
+    second: Short Skirt_18
+  - first:
+      213: -8994018411633000011
+    second: Short Skirt_19
+  - first:
+      213: 5347969110020076711
+    second: Short Skirt_20
+  - first:
+      213: -7828335866617770892
+    second: Short Skirt_21
+  - first:
+      213: -9065285832647215919
+    second: Short Skirt_22
+  - first:
+      213: 7659917656502181203
+    second: Short Skirt_23
+  - first:
+      213: -1787193905461236568
+    second: Short Skirt_24
+  - first:
+      213: -1218492087013725272
+    second: Short Skirt_25
+  - first:
+      213: 617914219725110163
+    second: Short Skirt_26
+  - first:
+      213: 4723508287019943268
+    second: Short Skirt_27
+  - first:
+      213: -2807714216874304526
+    second: Short Skirt_28
+  - first:
+      213: 2427581760545711315
+    second: Short Skirt_29
+  - first:
+      213: 3811651565848938754
+    second: Short Skirt_30
+  - first:
+      213: 1404873553282365348
+    second: Short Skirt_31
+  - first:
+      213: 6119027993956610693
+    second: Short Skirt_32
+  - first:
+      213: -4369592292199535928
+    second: Short Skirt_33
+  - first:
+      213: -5876799956143189957
+    second: Short Skirt_34
+  - first:
+      213: -6199867797516133210
+    second: Short Skirt_35
+  - first:
+      213: -7930650178337486450
+    second: Short Skirt_36
+  - first:
+      213: 1317827721900204975
+    second: Short Skirt_37
+  - first:
+      213: -5989190525675020793
+    second: Short Skirt_38
+  - first:
+      213: 5638925646088944099
+    second: Short Skirt_39
+  - first:
+      213: -1105599871901551327
+    second: Short Skirt_40
+  - first:
+      213: 152524903843171486
+    second: Short Skirt_41
+  - first:
+      213: 1969902165248338923
+    second: Short Skirt_42
+  - first:
+      213: 3579594687376171640
+    second: Short Skirt_43
+  - first:
+      213: -1559542088496635378
+    second: Short Skirt_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Short Skirt_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 391
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c64a3590d614b330800000000000000
+      internalID: 3725627876854875849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 391
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bbffda18f51f270800000000000000
+      internalID: 8282506200285690737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 391
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a84b43d9344b43c0800000000000000
+      internalID: -4374327597911553885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 391
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fd8c5e8fb90c800800000000000000
+      internalID: 630675441141210989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 391
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e1fe3c2b32a77f0800000000000000
+      internalID: -614139148484272532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 327
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df426a5ee551b370800000000000000
+      internalID: 8336538867446468563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 327
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d208f5998dd57d560800000000000000
+      internalID: 7338437302691004461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 328
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f1ec0206362a070800000000000000
+      internalID: 8116158742993444637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 328
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc48acd62939908d0800000000000000
+      internalID: -2879608229610224437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 327
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3840d18c610fdf480800000000000000
+      internalID: -8863664510957976445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 327
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c626acc7ef681d40800000000000000
+      internalID: 5555313181723076293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 328
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e139efee528132a00800000000000000
+      internalID: 730454115766670110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_12
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 328
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ad13173c6c03680800000000000000
+      internalID: -8777297131025081770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 264
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108fdf070e3bd0870800000000000000
+      internalID: 8650768235798329345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 264
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02841326318657a20800000000000000
+      internalID: 3059465954329184288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 264
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7604b87d0f6c140800000000000000
+      internalID: 4739740466398914507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 264
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a646e5edf60a99430800000000000000
+      internalID: 3790236963741525098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 264
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfa6c3842c889b10800000000000000
+      internalID: 1988493323941621692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 264
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb29ea1bc4d128c50800000000000000
+      internalID: 6665922613697483452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 264
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1ca4f28e3de2380800000000000000
+      internalID: -8994018411633000011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 264
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a43280229dc73a40800000000000000
+      internalID: 5347969110020076711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 201
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c4ccf610a2c5390800000000000000
+      internalID: -7828335866617770892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 201
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d47eada092a13280800000000000000
+      internalID: -9065285832647215919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 201
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d1e8c468e7d4a60800000000000000
+      internalID: 7659917656502181203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_24
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 201
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac6d38ac9c9237e0800000000000000
+      internalID: -1787193905461236568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_25
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 140
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab2ce717eb071fe0800000000000000
+      internalID: -1218492087013725272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_26
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 140
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bb06085b5439800800000000000000
+      internalID: 617914219725110163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_27
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 140
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4650075c2c54d8140800000000000000
+      internalID: 4723508287019943268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_28
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 140
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb9460bbcef809d0800000000000000
+      internalID: -2807714216874304526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 71
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d46b84dfb080b120800000000000000
+      internalID: 2427581760545711315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 71
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209ccf577e4b5e430800000000000000
+      internalID: 3811651565848938754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_31
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 71
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a77cb9ad0d1f7310800000000000000
+      internalID: 1404873553282365348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_32
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 71
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582747e5a872be450800000000000000
+      internalID: 6119027993956610693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_33
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 71
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca692a16f61c53c0800000000000000
+      internalID: -4369592292199535928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 71
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30dd069399617ea0800000000000000
+      internalID: -5876799956143189957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 7
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acdaa22615a5f9a0800000000000000
+      internalID: -6199867797516133210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 5
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e894e426eaba0f190800000000000000
+      internalID: -7930650178337486450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_37
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa32607b45dd94210800000000000000
+      internalID: 1317827721900204975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e5101f2fe12eca0800000000000000
+      internalID: -5989190525675020793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9b8f1bffc714e40800000000000000
+      internalID: 5638925646088944099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_40
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 0
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125379336ce18a0f0800000000000000
+      internalID: -1105599871901551327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_41
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 0
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c09f88790ed1200800000000000000
+      internalID: 152524903843171486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_42
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb66e1159f765b10800000000000000
+      internalID: 1969902165248338923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_43
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872aee417664da130800000000000000
+      internalID: 3579594687376171640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Short Skirt_44
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0223eabbb46b5ae0800000000000000
+      internalID: -1559542088496635378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Short Skirt_0: 3725627876854875849
+      Short Skirt_1: 8282506200285690737
+      Short Skirt_10: 5555313181723076293
+      Short Skirt_11: 730454115766670110
+      Short Skirt_12: -8777297131025081770
+      Short Skirt_13: 8650768235798329345
+      Short Skirt_14: 3059465954329184288
+      Short Skirt_15: 4739740466398914507
+      Short Skirt_16: 3790236963741525098
+      Short Skirt_17: 1988493323941621692
+      Short Skirt_18: 6665922613697483452
+      Short Skirt_19: -8994018411633000011
+      Short Skirt_2: -4374327597911553885
+      Short Skirt_20: 5347969110020076711
+      Short Skirt_21: -7828335866617770892
+      Short Skirt_22: -9065285832647215919
+      Short Skirt_23: 7659917656502181203
+      Short Skirt_24: -1787193905461236568
+      Short Skirt_25: -1218492087013725272
+      Short Skirt_26: 617914219725110163
+      Short Skirt_27: 4723508287019943268
+      Short Skirt_28: -2807714216874304526
+      Short Skirt_29: 2427581760545711315
+      Short Skirt_3: 630675441141210989
+      Short Skirt_30: 3811651565848938754
+      Short Skirt_31: 1404873553282365348
+      Short Skirt_32: 6119027993956610693
+      Short Skirt_33: -4369592292199535928
+      Short Skirt_34: -5876799956143189957
+      Short Skirt_35: -6199867797516133210
+      Short Skirt_36: -7930650178337486450
+      Short Skirt_37: 1317827721900204975
+      Short Skirt_38: -5989190525675020793
+      Short Skirt_39: 5638925646088944099
+      Short Skirt_4: -614139148484272532
+      Short Skirt_40: -1105599871901551327
+      Short Skirt_41: 152524903843171486
+      Short Skirt_42: 1969902165248338923
+      Short Skirt_43: 3579594687376171640
+      Short Skirt_44: -1559542088496635378
+      Short Skirt_5: 8336538867446468563
+      Short Skirt_6: 7338437302691004461
+      Short Skirt_7: 8116158742993444637
+      Short Skirt_8: -2879608229610224437
+      Short Skirt_9: -8863664510957976445
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

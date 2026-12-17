@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 72405f89fa9bf554890735cdf88d31f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7836707046938889290
+    second: Shield Maiden hair_0
+  - first:
+      213: 5672997040028040015
+    second: Shield Maiden hair_1
+  - first:
+      213: 6669419982918455457
+    second: Shield Maiden hair_2
+  - first:
+      213: -9077199287570158360
+    second: Shield Maiden hair_3
+  - first:
+      213: 1771417056717236713
+    second: Shield Maiden hair_4
+  - first:
+      213: -5311778725662643170
+    second: Shield Maiden hair_5
+  - first:
+      213: 4971337678942608813
+    second: Shield Maiden hair_6
+  - first:
+      213: 2987584724300021910
+    second: Shield Maiden hair_7
+  - first:
+      213: 4277813318063990872
+    second: Shield Maiden hair_8
+  - first:
+      213: -4946177142142112990
+    second: Shield Maiden hair_9
+  - first:
+      213: 2674375999065534460
+    second: Shield Maiden hair_10
+  - first:
+      213: -7467591232224654009
+    second: Shield Maiden hair_11
+  - first:
+      213: -4700037217928984331
+    second: Shield Maiden hair_12
+  - first:
+      213: 2274459960550655097
+    second: Shield Maiden hair_13
+  - first:
+      213: 8124058292947209204
+    second: Shield Maiden hair_14
+  - first:
+      213: 5684563009947067160
+    second: Shield Maiden hair_15
+  - first:
+      213: 7281842977710152280
+    second: Shield Maiden hair_16
+  - first:
+      213: 8014846080368568730
+    second: Shield Maiden hair_17
+  - first:
+      213: -4428175949375930660
+    second: Shield Maiden hair_18
+  - first:
+      213: 5468353990101377921
+    second: Shield Maiden hair_19
+  - first:
+      213: 1786271953439319606
+    second: Shield Maiden hair_20
+  - first:
+      213: -8595899193678021503
+    second: Shield Maiden hair_21
+  - first:
+      213: 8564793545745115229
+    second: Shield Maiden hair_22
+  - first:
+      213: 7023270430974881693
+    second: Shield Maiden hair_23
+  - first:
+      213: -8650964212112845414
+    second: Shield Maiden hair_24
+  - first:
+      213: -5669548844583023713
+    second: Shield Maiden hair_25
+  - first:
+      213: 9021892873042518385
+    second: Shield Maiden hair_26
+  - first:
+      213: 4118171070349479839
+    second: Shield Maiden hair_27
+  - first:
+      213: -2041086207214873380
+    second: Shield Maiden hair_28
+  - first:
+      213: -2229249176961000829
+    second: Shield Maiden hair_29
+  - first:
+      213: 3297857214120244288
+    second: Shield Maiden hair_30
+  - first:
+      213: 7015416386200869218
+    second: Shield Maiden hair_31
+  - first:
+      213: 3704052907918964063
+    second: Shield Maiden hair_32
+  - first:
+      213: 2996992251042592619
+    second: Shield Maiden hair_33
+  - first:
+      213: -4010044553991442833
+    second: Shield Maiden hair_34
+  - first:
+      213: 2521520287228090145
+    second: Shield Maiden hair_35
+  - first:
+      213: -4123053836187282232
+    second: Shield Maiden hair_36
+  - first:
+      213: 2936839929716922487
+    second: Shield Maiden hair_37
+  - first:
+      213: -104429273215417534
+    second: Shield Maiden hair_38
+  - first:
+      213: 7198649365962457478
+    second: Shield Maiden hair_39
+  - first:
+      213: -3998018197043391446
+    second: Shield Maiden hair_40
+  - first:
+      213: -7046131824289816042
+    second: Shield Maiden hair_41
+  - first:
+      213: 1085859780823824073
+    second: Shield Maiden hair_42
+  - first:
+      213: -2061197822201804270
+    second: Shield Maiden hair_43
+  - first:
+      213: 2494618214892916399
+    second: Shield Maiden hair_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shield Maiden hair_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 412
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cc79dd98391cc60800000000000000
+      internalID: 7836707046938889290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 412
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bb6b640c88abe40800000000000000
+      internalID: 5672997040028040015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 413
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a01fbb632a8e8c50800000000000000
+      internalID: 6669419982918455457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 413
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eca3fc475f470280800000000000000
+      internalID: -9077199287570158360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 413
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9e2be7d66559810800000000000000
+      internalID: 1771417056717236713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ca66b5465c846b0800000000000000
+      internalID: -5311778725662643170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad93eb974dbdf440800000000000000
+      internalID: 4971337678942608813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 349
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69049445a78067920800000000000000
+      internalID: 2987584724300021910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 349
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858a3a64c88dd5b30800000000000000
+      internalID: 4277813318063990872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b667e5816ab5bb0800000000000000
+      internalID: -4946177142142112990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffa12c3dca4d1520800000000000000
+      internalID: 2674375999065534460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_11
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 349
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d8d6bd659cd5890800000000000000
+      internalID: -7467591232224654009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_12
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 349
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f84a3a5d0d16ceb0800000000000000
+      internalID: -4700037217928984331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 285
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97488749841809f10800000000000000
+      internalID: 2274459960550655097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_14
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb4fad69f37eb070800000000000000
+      internalID: 8124058292947209204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 285
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813683f70ff93ee40800000000000000
+      internalID: 5684563009947067160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 285
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a169c7b9d4e0560800000000000000
+      internalID: 7281842977710152280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_17
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 285
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99eccdab047a3f60800000000000000
+      internalID: 8014846080368568730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdef48e7f65fb82c0800000000000000
+      internalID: -4428175949375930660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 285
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183251e3bfe73eb40800000000000000
+      internalID: 5468353990101377921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_20
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 285
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6366ef8a0ec1ac810800000000000000
+      internalID: 1786271953439319606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 224
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c31c3f93b35b880800000000000000
+      internalID: -8595899193678021503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 224
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5822b40a524cd670800000000000000
+      internalID: 8564793545745115229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f23cffe3ba77160800000000000000
+      internalID: 7023270430974881693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_24
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 224
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95956442e991f780800000000000000
+      internalID: -8650964212112845414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 157
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b07e94d57b151b0800000000000000
+      internalID: -5669548844583023713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_26
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 157
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171e35b94c3343d70800000000000000
+      internalID: 9021892873042518385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 157
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f887cf4cea62930800000000000000
+      internalID: 4118171070349479839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_28
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 157
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4120f98ea9ca3e0800000000000000
+      internalID: -2041086207214873380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 92
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a58634fad1011e0800000000000000
+      internalID: -2229249176961000829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_30
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 92
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044b897d9a754cd20800000000000000
+      internalID: 3297857214120244288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 93
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26915f2b804cb5160800000000000000
+      internalID: 7015416386200869218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_32
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 93
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5533cdae70776330800000000000000
+      internalID: 3704052907918964063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_33
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 91
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67fdf5d294779920800000000000000
+      internalID: 2996992251042592619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_34
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 92
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ea9d969b57958c0800000000000000
+      internalID: -4010044553991442833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 28
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127db26775d3ef220800000000000000
+      internalID: 2521520287228090145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_36
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 26
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4de308168f7c6c0800000000000000
+      internalID: -4123053836187282232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_37
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 20
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778d5f42b50c1c820800000000000000
+      internalID: 2936839929716922487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 19
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243c7d9112efc8ef0800000000000000
+      internalID: -104429273215417534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_39
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 20
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68188c0557db6e360800000000000000
+      internalID: 7198649365962457478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 19
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a245ea7d1af2488c0800000000000000
+      internalID: -3998018197043391446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_41
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 19
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61261a4107c173e90800000000000000
+      internalID: -7046131824289816042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_42
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 0
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c633efa7bfb11f00800000000000000
+      internalID: 1085859780823824073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_43
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a4adb50872563e0800000000000000
+      internalID: -2061197822201804270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shield Maiden hair_44
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae49e4ac0aae9220800000000000000
+      internalID: 2494618214892916399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shield Maiden hair_0: 7836707046938889290
+      Shield Maiden hair_1: 5672997040028040015
+      Shield Maiden hair_10: 2674375999065534460
+      Shield Maiden hair_11: -7467591232224654009
+      Shield Maiden hair_12: -4700037217928984331
+      Shield Maiden hair_13: 2274459960550655097
+      Shield Maiden hair_14: 8124058292947209204
+      Shield Maiden hair_15: 5684563009947067160
+      Shield Maiden hair_16: 7281842977710152280
+      Shield Maiden hair_17: 8014846080368568730
+      Shield Maiden hair_18: -4428175949375930660
+      Shield Maiden hair_19: 5468353990101377921
+      Shield Maiden hair_2: 6669419982918455457
+      Shield Maiden hair_20: 1786271953439319606
+      Shield Maiden hair_21: -8595899193678021503
+      Shield Maiden hair_22: 8564793545745115229
+      Shield Maiden hair_23: 7023270430974881693
+      Shield Maiden hair_24: -8650964212112845414
+      Shield Maiden hair_25: -5669548844583023713
+      Shield Maiden hair_26: 9021892873042518385
+      Shield Maiden hair_27: 4118171070349479839
+      Shield Maiden hair_28: -2041086207214873380
+      Shield Maiden hair_29: -2229249176961000829
+      Shield Maiden hair_3: -9077199287570158360
+      Shield Maiden hair_30: 3297857214120244288
+      Shield Maiden hair_31: 7015416386200869218
+      Shield Maiden hair_32: 3704052907918964063
+      Shield Maiden hair_33: 2996992251042592619
+      Shield Maiden hair_34: -4010044553991442833
+      Shield Maiden hair_35: 2521520287228090145
+      Shield Maiden hair_36: -4123053836187282232
+      Shield Maiden hair_37: 2936839929716922487
+      Shield Maiden hair_38: -104429273215417534
+      Shield Maiden hair_39: 7198649365962457478
+      Shield Maiden hair_4: 1771417056717236713
+      Shield Maiden hair_40: -3998018197043391446
+      Shield Maiden hair_41: -7046131824289816042
+      Shield Maiden hair_42: 1085859780823824073
+      Shield Maiden hair_43: -2061197822201804270
+      Shield Maiden hair_44: 2494618214892916399
+      Shield Maiden hair_5: -5311778725662643170
+      Shield Maiden hair_6: 4971337678942608813
+      Shield Maiden hair_7: 2987584724300021910
+      Shield Maiden hair_8: 4277813318063990872
+      Shield Maiden hair_9: -4946177142142112990
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

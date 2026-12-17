@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: cca83950618b11c49aea3c41aab13089
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6767209536864370137
+    second: Female Lantern_0
+  - first:
+      213: -5310386686944750082
+    second: Female Lantern_1
+  - first:
+      213: 4595862924778891810
+    second: Female Lantern_2
+  - first:
+      213: -7905130656427251673
+    second: Female Lantern_3
+  - first:
+      213: 2036259990148387431
+    second: Female Lantern_4
+  - first:
+      213: -2535944816766850448
+    second: Female Lantern_5
+  - first:
+      213: -7153920631858728018
+    second: Female Lantern_6
+  - first:
+      213: 8529516837053224853
+    second: Female Lantern_7
+  - first:
+      213: -3257959960367968773
+    second: Female Lantern_8
+  - first:
+      213: 6654508474524238904
+    second: Female Lantern_9
+  - first:
+      213: -5620700985945656635
+    second: Female Lantern_10
+  - first:
+      213: 6411068491670043762
+    second: Female Lantern_11
+  - first:
+      213: -3710263232116625296
+    second: Female Lantern_12
+  - first:
+      213: -6434652844213507895
+    second: Female Lantern_13
+  - first:
+      213: -1790555286098171856
+    second: Female Lantern_14
+  - first:
+      213: -3788460794379486243
+    second: Female Lantern_15
+  - first:
+      213: 3981286594414447678
+    second: Female Lantern_16
+  - first:
+      213: -9133314263983702668
+    second: Female Lantern_17
+  - first:
+      213: -8727411843000876287
+    second: Female Lantern_18
+  - first:
+      213: 5636387207201428908
+    second: Female Lantern_19
+  - first:
+      213: -4942439067608844304
+    second: Female Lantern_20
+  - first:
+      213: 3492762858148984450
+    second: Female Lantern_21
+  - first:
+      213: 8435315101597930993
+    second: Female Lantern_22
+  - first:
+      213: 2789886330594297747
+    second: Female Lantern_23
+  - first:
+      213: -8070245738897326883
+    second: Female Lantern_24
+  - first:
+      213: -2148470183706241787
+    second: Female Lantern_25
+  - first:
+      213: -4664319887413210035
+    second: Female Lantern_26
+  - first:
+      213: 2992653803735429901
+    second: Female Lantern_27
+  - first:
+      213: -1877844234273013477
+    second: Female Lantern_28
+  - first:
+      213: -7140650566580820945
+    second: Female Lantern_29
+  - first:
+      213: 4139685600572360203
+    second: Female Lantern_30
+  - first:
+      213: 959211255705351653
+    second: Female Lantern_31
+  - first:
+      213: 2456282660959493195
+    second: Female Lantern_32
+  - first:
+      213: -6083914360336517853
+    second: Female Lantern_33
+  - first:
+      213: 3136223709563056349
+    second: Female Lantern_34
+  - first:
+      213: -2617247515988953528
+    second: Female Lantern_35
+  - first:
+      213: 770464973794314027
+    second: Female Lantern_36
+  - first:
+      213: 2554429800606024868
+    second: Female Lantern_37
+  - first:
+      213: 7812296216471595695
+    second: Female Lantern_38
+  - first:
+      213: 8794558673874440904
+    second: Female Lantern_39
+  - first:
+      213: -1752846685569711032
+    second: Female Lantern_40
+  - first:
+      213: 194099754250062778
+    second: Female Lantern_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Lantern_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 386
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722409ac7ca0612a0800000000000000
+      internalID: -6767209536864370137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 387
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5d1b0a177bd46b0800000000000000
+      internalID: -5310386686944750082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 388
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a65dbeaf8c7cf30800000000000000
+      internalID: 4595862924778891810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 387
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7286a981d855b4290800000000000000
+      internalID: -7905130656427251673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_4
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 387
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76292272caf324c10800000000000000
+      internalID: 2036259990148387431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 322
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a6e9a00a38eccd0800000000000000
+      internalID: -2535944816766850448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 322
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3f8b2a61b28bc90800000000000000
+      internalID: -7153920631858728018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597554a3f5eee5670800000000000000
+      internalID: 8529516837053224853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd42dd6da669c2d0800000000000000
+      internalID: -3257959960367968773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_9
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 322
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83408d25330995c50800000000000000
+      internalID: 6654508474524238904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 322
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c27508ab324ff1b0800000000000000
+      internalID: -5620700985945656635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c31bc63d0b8f850800000000000000
+      internalID: 6411068491670043762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_12
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 323
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070fe7a8f3f728cc0800000000000000
+      internalID: -3710263232116625296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_13
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c862b7945583b6a0800000000000000
+      internalID: -6434652844213507895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 258
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038ab6d347ba627e0800000000000000
+      internalID: -1790555286098171856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb3489cafeac6bc0800000000000000
+      internalID: -3788460794379486243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 260
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c0919501f504730800000000000000
+      internalID: 3981286594414447678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 261
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d3e393113ff3180800000000000000
+      internalID: -9133314263983702668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 259
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10345692b2102e680800000000000000
+      internalID: -8727411843000876287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca51cc55d48783e40800000000000000
+      internalID: 5636387207201428908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_20
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 259
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7792baadde86bb0800000000000000
+      internalID: -4942439067608844304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_21
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 202
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286f5a46059c87030800000000000000
+      internalID: 3492762858148984450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_22
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 202
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f59b378462401570800000000000000
+      internalID: 8435315101597930993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_23
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 202
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3978ac216daa7b620800000000000000
+      internalID: 2789886330594297747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_24
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 202
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc3aea224ab00090800000000000000
+      internalID: -8070245738897326883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 167
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505dba140c91f22e0800000000000000
+      internalID: -2148470183706241787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 167
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4412f766c1054fb0800000000000000
+      internalID: -4664319887413210035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 167
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d033f5b57ca088920800000000000000
+      internalID: 2992653803735429901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_28
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 167
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1144a04e9e80f5e0800000000000000
+      internalID: -1877844234273013477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_29
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 66
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2422c9742057ec90800000000000000
+      internalID: -7140650566580820945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_30
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 71
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b064ae7ee1e137930800000000000000
+      internalID: 4139685600572360203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_31
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 72
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5bfd01e8dcf4d00800000000000000
+      internalID: 959211255705351653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_32
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 73
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c1172f018761220800000000000000
+      internalID: 2456282660959493195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_33
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 70
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3257e3c8f18919ba0800000000000000
+      internalID: -6083914360336517853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_34
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 68
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0f9a0f8da168b20800000000000000
+      internalID: 3136223709563056349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_35
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 2
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8467430404badabd0800000000000000
+      internalID: -2617247515988953528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2704e2cfcd31ba00800000000000000
+      internalID: 770464973794314027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_37
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a44bc4ae58237320800000000000000
+      internalID: 2554429800606024868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faaeaee740ada6c60800000000000000
+      internalID: 7812296216471595695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_39
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2dd90b48c8c0a70800000000000000
+      internalID: 8794558673874440904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_40
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84485e8f933aca7e0800000000000000
+      internalID: -1752846685569711032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Lantern_41
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbc017b2b491b200800000000000000
+      internalID: 194099754250062778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Lantern_0: -6767209536864370137
+      Female Lantern_1: -5310386686944750082
+      Female Lantern_10: -5620700985945656635
+      Female Lantern_11: 6411068491670043762
+      Female Lantern_12: -3710263232116625296
+      Female Lantern_13: -6434652844213507895
+      Female Lantern_14: -1790555286098171856
+      Female Lantern_15: -3788460794379486243
+      Female Lantern_16: 3981286594414447678
+      Female Lantern_17: -9133314263983702668
+      Female Lantern_18: -8727411843000876287
+      Female Lantern_19: 5636387207201428908
+      Female Lantern_2: 4595862924778891810
+      Female Lantern_20: -4942439067608844304
+      Female Lantern_21: 3492762858148984450
+      Female Lantern_22: 8435315101597930993
+      Female Lantern_23: 2789886330594297747
+      Female Lantern_24: -8070245738897326883
+      Female Lantern_25: -2148470183706241787
+      Female Lantern_26: -4664319887413210035
+      Female Lantern_27: 2992653803735429901
+      Female Lantern_28: -1877844234273013477
+      Female Lantern_29: -7140650566580820945
+      Female Lantern_3: -7905130656427251673
+      Female Lantern_30: 4139685600572360203
+      Female Lantern_31: 959211255705351653
+      Female Lantern_32: 2456282660959493195
+      Female Lantern_33: -6083914360336517853
+      Female Lantern_34: 3136223709563056349
+      Female Lantern_35: -2617247515988953528
+      Female Lantern_36: 770464973794314027
+      Female Lantern_37: 2554429800606024868
+      Female Lantern_38: 7812296216471595695
+      Female Lantern_39: 8794558673874440904
+      Female Lantern_4: 2036259990148387431
+      Female Lantern_40: -1752846685569711032
+      Female Lantern_41: 194099754250062778
+      Female Lantern_5: -2535944816766850448
+      Female Lantern_6: -7153920631858728018
+      Female Lantern_7: 8529516837053224853
+      Female Lantern_8: -3257959960367968773
+      Female Lantern_9: 6654508474524238904
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

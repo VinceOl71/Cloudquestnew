@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: e11868afd9064ab458a6172146798e0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8666471141821985070
+    second: Fancy Blue Dress_0
+  - first:
+      213: -4337390201967332526
+    second: Fancy Blue Dress_1
+  - first:
+      213: 7629756076450395346
+    second: Fancy Blue Dress_2
+  - first:
+      213: 222794010325266655
+    second: Fancy Blue Dress_3
+  - first:
+      213: -1321271582356169825
+    second: Fancy Blue Dress_4
+  - first:
+      213: 3073956757300409764
+    second: Fancy Blue Dress_5
+  - first:
+      213: -3005227571023157408
+    second: Fancy Blue Dress_6
+  - first:
+      213: 2068325682888732109
+    second: Fancy Blue Dress_7
+  - first:
+      213: -1014327169042099468
+    second: Fancy Blue Dress_8
+  - first:
+      213: 4656685115773036194
+    second: Fancy Blue Dress_9
+  - first:
+      213: 6029311261936374316
+    second: Fancy Blue Dress_10
+  - first:
+      213: 6796918735197406350
+    second: Fancy Blue Dress_11
+  - first:
+      213: -4622216825121056588
+    second: Fancy Blue Dress_12
+  - first:
+      213: -378106269967042401
+    second: Fancy Blue Dress_13
+  - first:
+      213: 8340662085376259071
+    second: Fancy Blue Dress_14
+  - first:
+      213: 1818843909376789733
+    second: Fancy Blue Dress_15
+  - first:
+      213: -8008158332199105123
+    second: Fancy Blue Dress_16
+  - first:
+      213: 649916884461512721
+    second: Fancy Blue Dress_17
+  - first:
+      213: -7146283912453379663
+    second: Fancy Blue Dress_18
+  - first:
+      213: 6859015171552165063
+    second: Fancy Blue Dress_19
+  - first:
+      213: 7851573353201905165
+    second: Fancy Blue Dress_20
+  - first:
+      213: 21975009277638036
+    second: Fancy Blue Dress_21
+  - first:
+      213: 5874175186121228025
+    second: Fancy Blue Dress_22
+  - first:
+      213: -1795859060214891813
+    second: Fancy Blue Dress_23
+  - first:
+      213: 5191043273798430816
+    second: Fancy Blue Dress_24
+  - first:
+      213: -8951269579793061370
+    second: Fancy Blue Dress_25
+  - first:
+      213: 7803056669647075751
+    second: Fancy Blue Dress_26
+  - first:
+      213: -4153612589896456330
+    second: Fancy Blue Dress_27
+  - first:
+      213: -7967039682004238225
+    second: Fancy Blue Dress_28
+  - first:
+      213: -2063733220968422966
+    second: Fancy Blue Dress_29
+  - first:
+      213: 6222069437970241541
+    second: Fancy Blue Dress_30
+  - first:
+      213: -6153938202730627553
+    second: Fancy Blue Dress_31
+  - first:
+      213: 3945804712844319995
+    second: Fancy Blue Dress_32
+  - first:
+      213: 6828114768422563407
+    second: Fancy Blue Dress_33
+  - first:
+      213: 3656645231900297067
+    second: Fancy Blue Dress_34
+  - first:
+      213: 3873776691580695166
+    second: Fancy Blue Dress_35
+  - first:
+      213: 8916347949465990998
+    second: Fancy Blue Dress_36
+  - first:
+      213: -3583992921076313257
+    second: Fancy Blue Dress_37
+  - first:
+      213: 4828126237874195034
+    second: Fancy Blue Dress_38
+  - first:
+      213: -6801258414088051345
+    second: Fancy Blue Dress_39
+  - first:
+      213: 4055812137896764625
+    second: Fancy Blue Dress_40
+  - first:
+      213: 8982868096391100145
+    second: Fancy Blue Dress_41
+  - first:
+      213: -8457541298806146038
+    second: Fancy Blue Dress_42
+  - first:
+      213: 4751354952751499843
+    second: Fancy Blue Dress_43
+  - first:
+      213: 6770701679573616019
+    second: Fancy Blue Dress_44
+  - first:
+      213: -294294951800750068
+    second: Fancy Blue Dress_45
+  - first:
+      213: 7252235411183048348
+    second: Fancy Blue Dress_46
+  - first:
+      213: 7349758841337601762
+    second: Fancy Blue Dress_47
+  - first:
+      213: -4167899840041118888
+    second: Fancy Blue Dress_48
+  - first:
+      213: 2559359344854878031
+    second: Fancy Blue Dress_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fancy Blue Dress_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e213978269d754870800000000000000
+      internalID: 8666471141821985070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2533a7f779e7ec3c0800000000000000
+      internalID: -4337390201967332526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d434b33ab652e960800000000000000
+      internalID: 7629756076450395346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0b583d8f5871300800000000000000
+      internalID: 222794010325266655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b97d90f76e9ade0800000000000000
+      internalID: -1321271582356169825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a57dcd5263e8aa20800000000000000
+      internalID: 3073956757300409764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06764ff42794b46d0800000000000000
+      internalID: -3005227571023157408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd6668004b24bc10800000000000000
+      internalID: 2068325682888732109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2d73b50d26ce1f0800000000000000
+      internalID: -1014327169042099468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6208cc07edf9040800000000000000
+      internalID: 4656685115773036194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 319
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22daf7e5aa6ca350800000000000000
+      internalID: 6029311261936374316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8483aaf391835e50800000000000000
+      internalID: 6796918735197406350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_12
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b853df79469adfb0800000000000000
+      internalID: -4622216825121056588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 256
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98344bc952b0caf0800000000000000
+      internalID: -378106269967042401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_14
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3bb66d9fbffb370800000000000000
+      internalID: 8340662085376259071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_15
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec494026e4dd3910800000000000000
+      internalID: 1818843909376789733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d00380d6e4dd090800000000000000
+      internalID: -8008158332199105123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_17
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1186bd786f7f40900800000000000000
+      internalID: 649916884461512721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_18
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 256
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9a02ee4ac43dc90800000000000000
+      internalID: -7146283912453379663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_19
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccb16935fd103f50800000000000000
+      internalID: 6859015171552165063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_20
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ea5858d5466fc60800000000000000
+      internalID: 7851573353201905165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_21
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495fded87221e4000800000000000000
+      internalID: 21975009277638036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_22
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe7b258533458150800000000000000
+      internalID: 5874175186121228025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_23
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 194
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda793913b3d317e0800000000000000
+      internalID: -1795859060214891813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_24
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060bf6caa5a4a0840800000000000000
+      internalID: 5191043273798430816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_25
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 195
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60aaca73eb3b6c380800000000000000
+      internalID: -8951269579793061370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_26
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 136
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a97e8cd2b60a4c60800000000000000
+      internalID: 7803056669647075751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 136
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677a1a43b576b56c0800000000000000
+      internalID: -4153612589896456330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_28
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 136
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6042b2de936f6190800000000000000
+      internalID: -7967039682004238225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_29
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 136
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac12105d1952c53e0800000000000000
+      internalID: -2063733220968422966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508d70a103b395650800000000000000
+      internalID: 6222069437970241541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 63
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ef8804fc1d89aa0800000000000000
+      internalID: -6153938202730627553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_32
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 63
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcd5260b7052c630800000000000000
+      internalID: 3945804712844319995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_33
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 63
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4eec69743652ce50800000000000000
+      internalID: 6828114768422563407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_34
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b670b05f6730fb230800000000000000
+      internalID: 3656645231900297067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_35
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72fad8706b62c530800000000000000
+      internalID: 3873776691580695166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 84
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657f3bd183b3dbb70800000000000000
+      internalID: 8916347949465990998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_37
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7535bb55d69134ec0800000000000000
+      internalID: -3583992921076313257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_38
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a0c3b9b33f00340800000000000000
+      internalID: 4828126237874195034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_39
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6525aac1831d91a0800000000000000
+      internalID: -6801258414088051345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_40
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4ed0b96a3294830800000000000000
+      internalID: 4055812137896764625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_41
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6b49db0fe89ac70800000000000000
+      internalID: 8982868096391100145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_42
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 0
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cb67baff6c0aa80800000000000000
+      internalID: -8457541298806146038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_43
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34acb80e72430f140800000000000000
+      internalID: 4751354952751499843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_44
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395402b0e4d56fd50800000000000000
+      internalID: 6770701679573616019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_45
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00c9b2fc447aebf0800000000000000
+      internalID: -294294951800750068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_46
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c961317bead15a460800000000000000
+      internalID: 7252235411183048348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_47
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eed6bab9b69ff560800000000000000
+      internalID: 7349758841337601762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_48
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 2
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85311fe8d25a826c0800000000000000
+      internalID: -4167899840041118888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fancy Blue Dress_49
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47c6aa93cba48320800000000000000
+      internalID: 2559359344854878031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fancy Blue Dress_0: 8666471141821985070
+      Fancy Blue Dress_1: -4337390201967332526
+      Fancy Blue Dress_10: 6029311261936374316
+      Fancy Blue Dress_11: 6796918735197406350
+      Fancy Blue Dress_12: -4622216825121056588
+      Fancy Blue Dress_13: -378106269967042401
+      Fancy Blue Dress_14: 8340662085376259071
+      Fancy Blue Dress_15: 1818843909376789733
+      Fancy Blue Dress_16: -8008158332199105123
+      Fancy Blue Dress_17: 649916884461512721
+      Fancy Blue Dress_18: -7146283912453379663
+      Fancy Blue Dress_19: 6859015171552165063
+      Fancy Blue Dress_2: 7629756076450395346
+      Fancy Blue Dress_20: 7851573353201905165
+      Fancy Blue Dress_21: 21975009277638036
+      Fancy Blue Dress_22: 5874175186121228025
+      Fancy Blue Dress_23: -1795859060214891813
+      Fancy Blue Dress_24: 5191043273798430816
+      Fancy Blue Dress_25: -8951269579793061370
+      Fancy Blue Dress_26: 7803056669647075751
+      Fancy Blue Dress_27: -4153612589896456330
+      Fancy Blue Dress_28: -7967039682004238225
+      Fancy Blue Dress_29: -2063733220968422966
+      Fancy Blue Dress_3: 222794010325266655
+      Fancy Blue Dress_30: 6222069437970241541
+      Fancy Blue Dress_31: -6153938202730627553
+      Fancy Blue Dress_32: 3945804712844319995
+      Fancy Blue Dress_33: 6828114768422563407
+      Fancy Blue Dress_34: 3656645231900297067
+      Fancy Blue Dress_35: 3873776691580695166
+      Fancy Blue Dress_36: 8916347949465990998
+      Fancy Blue Dress_37: -3583992921076313257
+      Fancy Blue Dress_38: 4828126237874195034
+      Fancy Blue Dress_39: -6801258414088051345
+      Fancy Blue Dress_4: -1321271582356169825
+      Fancy Blue Dress_40: 4055812137896764625
+      Fancy Blue Dress_41: 8982868096391100145
+      Fancy Blue Dress_42: -8457541298806146038
+      Fancy Blue Dress_43: 4751354952751499843
+      Fancy Blue Dress_44: 6770701679573616019
+      Fancy Blue Dress_45: -294294951800750068
+      Fancy Blue Dress_46: 7252235411183048348
+      Fancy Blue Dress_47: 7349758841337601762
+      Fancy Blue Dress_48: -4167899840041118888
+      Fancy Blue Dress_49: 2559359344854878031
+      Fancy Blue Dress_5: 3073956757300409764
+      Fancy Blue Dress_6: -3005227571023157408
+      Fancy Blue Dress_7: 2068325682888732109
+      Fancy Blue Dress_8: -1014327169042099468
+      Fancy Blue Dress_9: 4656685115773036194
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

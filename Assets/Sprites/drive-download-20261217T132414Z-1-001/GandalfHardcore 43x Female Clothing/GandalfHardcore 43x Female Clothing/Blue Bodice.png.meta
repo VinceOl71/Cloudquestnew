@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: 82f835ab49bfa61488006c4c1912b8b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6082007644197065496
+    second: Blue Bodice_0
+  - first:
+      213: -2983075864903461171
+    second: Blue Bodice_1
+  - first:
+      213: 1315242011566822435
+    second: Blue Bodice_2
+  - first:
+      213: 6215393473080211540
+    second: Blue Bodice_3
+  - first:
+      213: 3981300559448182243
+    second: Blue Bodice_4
+  - first:
+      213: 431921574986380913
+    second: Blue Bodice_5
+  - first:
+      213: -750711413282754592
+    second: Blue Bodice_6
+  - first:
+      213: 427527763228296448
+    second: Blue Bodice_7
+  - first:
+      213: 8929381037647795034
+    second: Blue Bodice_8
+  - first:
+      213: -7097642156697443322
+    second: Blue Bodice_9
+  - first:
+      213: 1071833333897122926
+    second: Blue Bodice_10
+  - first:
+      213: 7394834181765277582
+    second: Blue Bodice_11
+  - first:
+      213: -7040923768006214660
+    second: Blue Bodice_12
+  - first:
+      213: 9167533814469417063
+    second: Blue Bodice_13
+  - first:
+      213: 7354143842709758193
+    second: Blue Bodice_14
+  - first:
+      213: 1013244666038093670
+    second: Blue Bodice_15
+  - first:
+      213: 6211177031161946605
+    second: Blue Bodice_16
+  - first:
+      213: 475765176088619955
+    second: Blue Bodice_17
+  - first:
+      213: -1005708735262412772
+    second: Blue Bodice_18
+  - first:
+      213: 2099303626399435839
+    second: Blue Bodice_19
+  - first:
+      213: -1406214681073761538
+    second: Blue Bodice_20
+  - first:
+      213: -8889398586489009578
+    second: Blue Bodice_21
+  - first:
+      213: -8050820753167367830
+    second: Blue Bodice_22
+  - first:
+      213: -3591794833606838991
+    second: Blue Bodice_23
+  - first:
+      213: -3879718093750929032
+    second: Blue Bodice_24
+  - first:
+      213: -5647008231712209223
+    second: Blue Bodice_25
+  - first:
+      213: 6911969234387249119
+    second: Blue Bodice_26
+  - first:
+      213: 3443029043911106954
+    second: Blue Bodice_27
+  - first:
+      213: -3467038603679554989
+    second: Blue Bodice_28
+  - first:
+      213: 517567099210725244
+    second: Blue Bodice_29
+  - first:
+      213: 1892534056846219320
+    second: Blue Bodice_30
+  - first:
+      213: -7707180067735312134
+    second: Blue Bodice_31
+  - first:
+      213: -8463540466439136813
+    second: Blue Bodice_32
+  - first:
+      213: -5080876549473309191
+    second: Blue Bodice_33
+  - first:
+      213: -6249117445350368108
+    second: Blue Bodice_34
+  - first:
+      213: -5864417021069827881
+    second: Blue Bodice_35
+  - first:
+      213: -1256629044008335864
+    second: Blue Bodice_36
+  - first:
+      213: -4997008579700858919
+    second: Blue Bodice_37
+  - first:
+      213: -4244130061924876385
+    second: Blue Bodice_38
+  - first:
+      213: 2541005344035387301
+    second: Blue Bodice_39
+  - first:
+      213: -8601802635097931452
+    second: Blue Bodice_40
+  - first:
+      213: 263278768813100940
+    second: Blue Bodice_41
+  - first:
+      213: -6138733631758597729
+    second: Blue Bodice_42
+  - first:
+      213: 4133434267563018586
+    second: Blue Bodice_43
+  - first:
+      213: -8180656647304156582
+    second: Blue Bodice_44
+  - first:
+      213: 4948445005245083012
+    second: Blue Bodice_45
+  - first:
+      213: -8383109262603314597
+    second: Blue Bodice_46
+  - first:
+      213: -3637292144319276258
+    second: Blue Bodice_47
+  - first:
+      213: 412747882087055598
+    second: Blue Bodice_48
+  - first:
+      213: -3456284614193593506
+    second: Blue Bodice_49
+  - first:
+      213: 4015781437855240160
+    second: Blue Bodice_50
+  - first:
+      213: 3508811837415711602
+    second: Blue Bodice_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue Bodice_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec6c6e754e589ba0800000000000000
+      internalID: -6082007644197065496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6536e4e4cf996d0800000000000000
+      internalID: -2983075864903461171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3245c1d14ada04210800000000000000
+      internalID: 1315242011566822435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4583a36ee63814650800000000000000
+      internalID: 6215393473080211540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed09f5d3cb604730800000000000000
+      internalID: 3981300559448182243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176f3ef426e7ef500800000000000000
+      internalID: 431921574986380913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef237272ffe495f0800000000000000
+      internalID: -750711413282754592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00507da4c32eee500800000000000000
+      internalID: 427527763228296448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a531b1d6eb88beb70800000000000000
+      internalID: 8929381037647795034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604263b301c108d90800000000000000
+      internalID: -7097642156697443322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e645c550dbaefde00800000000000000
+      internalID: 1071833333897122926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e872901428abf9660800000000000000
+      internalID: 7394834181765277582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb726d232d994e90800000000000000
+      internalID: -7040923768006214660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768d4ddbe6f993f70800000000000000
+      internalID: 9167533814469417063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 271
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f067db6cda2f0660800000000000000
+      internalID: 7354143842709758193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66782c5c7a4cf0e00800000000000000
+      internalID: 1013244666038093670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de129730a98823650800000000000000
+      internalID: 6211177031161946605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_17
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb634d28e14a9600800000000000000
+      internalID: 475765176088619955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_18
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c103d27db310b02f0800000000000000
+      internalID: -1005708735262412772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c4a3f8689322d10800000000000000
+      internalID: 2099303626399435839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2c8a0b23f1c7ce0800000000000000
+      internalID: -1406214681073761538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_21
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a8679651382a480800000000000000
+      internalID: -8889398586489009578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61cd191e2db54090800000000000000
+      internalID: -8050820753167367830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135f7c401a1672ec0800000000000000
+      internalID: -3591794833606838991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_24
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879f15903f8782ac0800000000000000
+      internalID: -3879718093750929032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_25
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b64611beebc1a1b0800000000000000
+      internalID: -5647008231712209223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7a412c56f3cef50800000000000000
+      internalID: 6911969234387249119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_27
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81aca96ca818cf20800000000000000
+      internalID: 3443029043911106954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_28
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3522d1552ca92efc0800000000000000
+      internalID: -3467038603679554989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_29
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7772e7d884ce2700800000000000000
+      internalID: 517567099210725244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_30
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838d5a792b1a34a10800000000000000
+      internalID: 1892534056846219320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_31
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 78
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af86aa210989a0590800000000000000
+      internalID: -7707180067735312134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_32
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d950cb99c67b8a80800000000000000
+      internalID: -8463540466439136813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fde709a2b91d79b0800000000000000
+      internalID: -5080876549473309191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 87
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cd13eeacca649a0800000000000000
+      internalID: -6249117445350368108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_35
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0e0645ac76d9ea0800000000000000
+      internalID: -5864417021069827881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 85
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806c179da8e8f8ee0800000000000000
+      internalID: -1256629044008335864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_37
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 78
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfd95b0c2f07aab0800000000000000
+      internalID: -4997008579700858919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_38
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 78
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f396ee132d915c0800000000000000
+      internalID: -4244130061924876385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_39
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a73997c5e6734320800000000000000
+      internalID: 2541005344035387301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_40
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44108f2e31240a880800000000000000
+      internalID: -8601802635097931452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_41
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fc10435aa57a300800000000000000
+      internalID: 263278768813100940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_42
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91094c4946decaa0800000000000000
+      internalID: -6138733631758597729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_43
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5945840198ec5930800000000000000
+      internalID: 4133434267563018586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a6ffb4f18787e80800000000000000
+      internalID: -8180656647304156582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 5
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d6038a3886ca440800000000000000
+      internalID: 4948445005245083012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_46
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a1e319a8639ab80800000000000000
+      internalID: -8383109262603314597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_47
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bd781e01eb58dc0800000000000000
+      internalID: -3637292144319276258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_48
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0089d03006ab500800000000000000
+      internalID: 412747882087055598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_49
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53c750a47fc800d0800000000000000
+      internalID: -3456284614193593506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_50
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef08f2f0fbeab730800000000000000
+      internalID: 4015781437855240160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue Bodice_51
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27369d096cdc1b030800000000000000
+      internalID: 3508811837415711602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue Bodice_0: -6082007644197065496
+      Blue Bodice_1: -2983075864903461171
+      Blue Bodice_10: 1071833333897122926
+      Blue Bodice_11: 7394834181765277582
+      Blue Bodice_12: -7040923768006214660
+      Blue Bodice_13: 9167533814469417063
+      Blue Bodice_14: 7354143842709758193
+      Blue Bodice_15: 1013244666038093670
+      Blue Bodice_16: 6211177031161946605
+      Blue Bodice_17: 475765176088619955
+      Blue Bodice_18: -1005708735262412772
+      Blue Bodice_19: 2099303626399435839
+      Blue Bodice_2: 1315242011566822435
+      Blue Bodice_20: -1406214681073761538
+      Blue Bodice_21: -8889398586489009578
+      Blue Bodice_22: -8050820753167367830
+      Blue Bodice_23: -3591794833606838991
+      Blue Bodice_24: -3879718093750929032
+      Blue Bodice_25: -5647008231712209223
+      Blue Bodice_26: 6911969234387249119
+      Blue Bodice_27: 3443029043911106954
+      Blue Bodice_28: -3467038603679554989
+      Blue Bodice_29: 517567099210725244
+      Blue Bodice_3: 6215393473080211540
+      Blue Bodice_30: 1892534056846219320
+      Blue Bodice_31: -7707180067735312134
+      Blue Bodice_32: -8463540466439136813
+      Blue Bodice_33: -5080876549473309191
+      Blue Bodice_34: -6249117445350368108
+      Blue Bodice_35: -5864417021069827881
+      Blue Bodice_36: -1256629044008335864
+      Blue Bodice_37: -4997008579700858919
+      Blue Bodice_38: -4244130061924876385
+      Blue Bodice_39: 2541005344035387301
+      Blue Bodice_4: 3981300559448182243
+      Blue Bodice_40: -8601802635097931452
+      Blue Bodice_41: 263278768813100940
+      Blue Bodice_42: -6138733631758597729
+      Blue Bodice_43: 4133434267563018586
+      Blue Bodice_44: -8180656647304156582
+      Blue Bodice_45: 4948445005245083012
+      Blue Bodice_46: -8383109262603314597
+      Blue Bodice_47: -3637292144319276258
+      Blue Bodice_48: 412747882087055598
+      Blue Bodice_49: -3456284614193593506
+      Blue Bodice_5: 431921574986380913
+      Blue Bodice_50: 4015781437855240160
+      Blue Bodice_51: 3508811837415711602
+      Blue Bodice_6: -750711413282754592
+      Blue Bodice_7: 427527763228296448
+      Blue Bodice_8: 8929381037647795034
+      Blue Bodice_9: -7097642156697443322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

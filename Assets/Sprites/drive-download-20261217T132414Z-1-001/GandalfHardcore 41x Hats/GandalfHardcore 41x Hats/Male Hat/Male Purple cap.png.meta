@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 2c070e050ab14f94898ff30fe809860e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4103076744184954138
+    second: Male Purple cap_0
+  - first:
+      213: -76138573674283007
+    second: Male Purple cap_1
+  - first:
+      213: 2044383951139548070
+    second: Male Purple cap_2
+  - first:
+      213: -7599020855194282625
+    second: Male Purple cap_3
+  - first:
+      213: -7461726978720308354
+    second: Male Purple cap_4
+  - first:
+      213: 3780350855669144669
+    second: Male Purple cap_5
+  - first:
+      213: -3310087942656134522
+    second: Male Purple cap_6
+  - first:
+      213: 7144238427803301953
+    second: Male Purple cap_7
+  - first:
+      213: -8572888319846605119
+    second: Male Purple cap_8
+  - first:
+      213: -2147856845717317938
+    second: Male Purple cap_9
+  - first:
+      213: 1875852750458133053
+    second: Male Purple cap_10
+  - first:
+      213: -6038728977039726276
+    second: Male Purple cap_11
+  - first:
+      213: -3138346743217688599
+    second: Male Purple cap_12
+  - first:
+      213: 3947769131924950557
+    second: Male Purple cap_13
+  - first:
+      213: -3382545077944444653
+    second: Male Purple cap_14
+  - first:
+      213: -4148736821504465553
+    second: Male Purple cap_15
+  - first:
+      213: -1940473984339293030
+    second: Male Purple cap_16
+  - first:
+      213: 6246206514006644537
+    second: Male Purple cap_17
+  - first:
+      213: 8361717555642819765
+    second: Male Purple cap_18
+  - first:
+      213: -1369055361242871640
+    second: Male Purple cap_19
+  - first:
+      213: -8974919417682223700
+    second: Male Purple cap_20
+  - first:
+      213: 3169287764797741642
+    second: Male Purple cap_21
+  - first:
+      213: 3434551898326984912
+    second: Male Purple cap_22
+  - first:
+      213: 9096672267457768069
+    second: Male Purple cap_23
+  - first:
+      213: 4688190660669902231
+    second: Male Purple cap_24
+  - first:
+      213: -7972791633083442011
+    second: Male Purple cap_25
+  - first:
+      213: 2153744687443278125
+    second: Male Purple cap_26
+  - first:
+      213: 8055283156279047881
+    second: Male Purple cap_27
+  - first:
+      213: -7491209422510322034
+    second: Male Purple cap_28
+  - first:
+      213: -1579333178812629073
+    second: Male Purple cap_29
+  - first:
+      213: 666625607106810757
+    second: Male Purple cap_30
+  - first:
+      213: -5326929631805072225
+    second: Male Purple cap_31
+  - first:
+      213: 6780536436438041752
+    second: Male Purple cap_32
+  - first:
+      213: -5212919024380629108
+    second: Male Purple cap_33
+  - first:
+      213: -6093993286479202643
+    second: Male Purple cap_34
+  - first:
+      213: 6202369816180815952
+    second: Male Purple cap_35
+  - first:
+      213: 7138301309194159138
+    second: Male Purple cap_36
+  - first:
+      213: 7065508297318227172
+    second: Male Purple cap_37
+  - first:
+      213: 8884791559494676749
+    second: Male Purple cap_38
+  - first:
+      213: -8315620235556143927
+    second: Male Purple cap_39
+  - first:
+      213: -1606327166853763627
+    second: Male Purple cap_40
+  - first:
+      213: 3126166167248180666
+    second: Male Purple cap_41
+  - first:
+      213: -5098819383860243573
+    second: Male Purple cap_42
+  - first:
+      213: 2344074217671060394
+    second: Male Purple cap_43
+  - first:
+      213: -4469968124239727760
+    second: Male Purple cap_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Purple cap_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e280b0b071fe07c0800000000000000
+      internalID: -4103076744184954138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1008072ee5081fef0800000000000000
+      internalID: -76138573674283007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 422
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abae283f5c1f5c10800000000000000
+      internalID: 2044383951139548070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 422
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f751c552bcada8690800000000000000
+      internalID: -7599020855194282625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 422
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e736d66c8de927890800000000000000
+      internalID: -7461726978720308354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cd086f211867430800000000000000
+      internalID: 3780350855669144669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6827da2cd843012d0800000000000000
+      internalID: -3310087942656134522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 358
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14839ef8ffe652360800000000000000
+      internalID: 7144238427803301953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 358
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce92748e7bf60980800000000000000
+      internalID: -8572888319846605119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6d0a224974132e0800000000000000
+      internalID: -2147856845717317938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a1ff9432e580a10800000000000000
+      internalID: 1875852750458133053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 358
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3960bc6dff123ca0800000000000000
+      internalID: -6038728977039726276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 358
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef6184c34a5274d0800000000000000
+      internalID: -3138346743217688599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 294
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e83abfb1b49c630800000000000000
+      internalID: 3947769131924950557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_14
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31910605c29ce01d0800000000000000
+      internalID: -3382545077944444653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 294
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65a4af77d9bc66c0800000000000000
+      internalID: -4148736821504465553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 294
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cc19b313d0215e0800000000000000
+      internalID: -1940473984339293030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_17
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 294
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937d81d0bbbfea650800000000000000
+      internalID: 6246206514006644537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4ec3880d9ca0470800000000000000
+      internalID: 8361717555642819765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_19
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 294
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8464b0763200de0800000000000000
+      internalID: -1369055361242871640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_20
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 294
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad9b4d375ea27380800000000000000
+      internalID: -8974919417682223700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 233
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ad2c33e629bfb20800000000000000
+      internalID: 3169287764797741642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 233
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d86c6621caf9af20800000000000000
+      internalID: 3434551898326984912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58aa7f32b3fdd3e70800000000000000
+      internalID: 9096672267457768069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 233
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d8888119ccf0140800000000000000
+      internalID: 4688190660669902231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 167
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acdad95044fa5190800000000000000
+      internalID: -7972791633083442011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 167
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29f0f7d163a3ed10800000000000000
+      internalID: 2153744687443278125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 167
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c633371a5d1acf60800000000000000
+      internalID: 8055283156279047881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 167
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e863968b0e90890800000000000000
+      internalID: -7491209422510322034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf72ee67d4151ae0800000000000000
+      internalID: -1579333178812629073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_30
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583d7cd2574504900800000000000000
+      internalID: 666625607106810757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 102
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c91c029b1f216b0800000000000000
+      internalID: -5326929631805072225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 102
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8948b70d6fd491e50800000000000000
+      internalID: 6780536436438041752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_33
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 99
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8faaec34cdf7a7b0800000000000000
+      internalID: -5212919024380629108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_34
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6bacfa469cd6ba0800000000000000
+      internalID: -6093993286479202643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 37
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058ff0b7c7e331650800000000000000
+      internalID: 6202369816180815952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 35
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224493a6837501360800000000000000
+      internalID: 7138301309194159138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_37
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 30
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec5a3b9c5abd0260800000000000000
+      internalID: 7065508297318227172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_38
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 29
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01b11789de1d4b70800000000000000
+      internalID: 8884791559494676749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_39
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 30
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc30ac247bf89c80800000000000000
+      internalID: -8315620235556143927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_40
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 29
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd2f92d3fd25b9e0800000000000000
+      internalID: -1606327166853763627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_41
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 29
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab51ca3e09f526b20800000000000000
+      internalID: 3126166167248180666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83522bf8ca5d39b0800000000000000
+      internalID: -5098819383860243573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab6f6fd413d78020800000000000000
+      internalID: 2344074217671060394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Purple cap_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0733f558cab77f1c0800000000000000
+      internalID: -4469968124239727760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Purple cap_0: -4103076744184954138
+      Male Purple cap_1: -76138573674283007
+      Male Purple cap_10: 1875852750458133053
+      Male Purple cap_11: -6038728977039726276
+      Male Purple cap_12: -3138346743217688599
+      Male Purple cap_13: 3947769131924950557
+      Male Purple cap_14: -3382545077944444653
+      Male Purple cap_15: -4148736821504465553
+      Male Purple cap_16: -1940473984339293030
+      Male Purple cap_17: 6246206514006644537
+      Male Purple cap_18: 8361717555642819765
+      Male Purple cap_19: -1369055361242871640
+      Male Purple cap_2: 2044383951139548070
+      Male Purple cap_20: -8974919417682223700
+      Male Purple cap_21: 3169287764797741642
+      Male Purple cap_22: 3434551898326984912
+      Male Purple cap_23: 9096672267457768069
+      Male Purple cap_24: 4688190660669902231
+      Male Purple cap_25: -7972791633083442011
+      Male Purple cap_26: 2153744687443278125
+      Male Purple cap_27: 8055283156279047881
+      Male Purple cap_28: -7491209422510322034
+      Male Purple cap_29: -1579333178812629073
+      Male Purple cap_3: -7599020855194282625
+      Male Purple cap_30: 666625607106810757
+      Male Purple cap_31: -5326929631805072225
+      Male Purple cap_32: 6780536436438041752
+      Male Purple cap_33: -5212919024380629108
+      Male Purple cap_34: -6093993286479202643
+      Male Purple cap_35: 6202369816180815952
+      Male Purple cap_36: 7138301309194159138
+      Male Purple cap_37: 7065508297318227172
+      Male Purple cap_38: 8884791559494676749
+      Male Purple cap_39: -8315620235556143927
+      Male Purple cap_4: -7461726978720308354
+      Male Purple cap_40: -1606327166853763627
+      Male Purple cap_41: 3126166167248180666
+      Male Purple cap_42: -5098819383860243573
+      Male Purple cap_43: 2344074217671060394
+      Male Purple cap_44: -4469968124239727760
+      Male Purple cap_5: 3780350855669144669
+      Male Purple cap_6: -3310087942656134522
+      Male Purple cap_7: 7144238427803301953
+      Male Purple cap_8: -8572888319846605119
+      Male Purple cap_9: -2147856845717317938
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 7495d899f25cca846b0c30b56c8efbc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2143217583030403831
+    second: Female Mask_0
+  - first:
+      213: 8168168130626214474
+    second: Female Mask_1
+  - first:
+      213: 1420482964286126573
+    second: Female Mask_2
+  - first:
+      213: 9122868538067856700
+    second: Female Mask_3
+  - first:
+      213: 2104541613576797067
+    second: Female Mask_4
+  - first:
+      213: 7630597968002391223
+    second: Female Mask_5
+  - first:
+      213: -6975875248137502362
+    second: Female Mask_6
+  - first:
+      213: 5453770638689106186
+    second: Female Mask_7
+  - first:
+      213: -7593911029678359011
+    second: Female Mask_8
+  - first:
+      213: -7343681379441652430
+    second: Female Mask_9
+  - first:
+      213: 1134093153776410800
+    second: Female Mask_10
+  - first:
+      213: -7770748648666367036
+    second: Female Mask_11
+  - first:
+      213: -1485823654208024476
+    second: Female Mask_12
+  - first:
+      213: 7852892932093490562
+    second: Female Mask_13
+  - first:
+      213: 8796259276072790131
+    second: Female Mask_14
+  - first:
+      213: 2945652052668442761
+    second: Female Mask_15
+  - first:
+      213: -8369848823563381007
+    second: Female Mask_16
+  - first:
+      213: 8918891040878513643
+    second: Female Mask_17
+  - first:
+      213: 4161166835923068452
+    second: Female Mask_18
+  - first:
+      213: -7641396491833693937
+    second: Female Mask_19
+  - first:
+      213: -8254261215212312243
+    second: Female Mask_20
+  - first:
+      213: 8269418157602779955
+    second: Female Mask_21
+  - first:
+      213: -7630618652250206975
+    second: Female Mask_22
+  - first:
+      213: 5271210138096508592
+    second: Female Mask_23
+  - first:
+      213: -6539661914304081626
+    second: Female Mask_24
+  - first:
+      213: -2043690337410106393
+    second: Female Mask_25
+  - first:
+      213: 5728697160630070663
+    second: Female Mask_26
+  - first:
+      213: -3555325368327217034
+    second: Female Mask_27
+  - first:
+      213: -6838555239362607893
+    second: Female Mask_28
+  - first:
+      213: -4846510779532647871
+    second: Female Mask_29
+  - first:
+      213: 4711095817132721003
+    second: Female Mask_30
+  - first:
+      213: 2068809630320903617
+    second: Female Mask_31
+  - first:
+      213: -2280956179790865398
+    second: Female Mask_32
+  - first:
+      213: -5101779753926172511
+    second: Female Mask_33
+  - first:
+      213: 3215884345086074951
+    second: Female Mask_34
+  - first:
+      213: -2436427809585881238
+    second: Female Mask_35
+  - first:
+      213: -8085075720167717239
+    second: Female Mask_36
+  - first:
+      213: 4839896924993583403
+    second: Female Mask_37
+  - first:
+      213: -3996002986381333773
+    second: Female Mask_38
+  - first:
+      213: 8111389687656314023
+    second: Female Mask_39
+  - first:
+      213: 997034464429026594
+    second: Female Mask_40
+  - first:
+      213: -2212374217207349729
+    second: Female Mask_41
+  - first:
+      213: 6323310523949716453
+    second: Female Mask_42
+  - first:
+      213: -6560750452796123836
+    second: Female Mask_43
+  - first:
+      213: 8321665304178187828
+    second: Female Mask_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Mask_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 417
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90df917a6f2c142e0800000000000000
+      internalID: -2143217583030403831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 417
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a54a353a92b5170800000000000000
+      internalID: 8168168130626214474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 418
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9b4cfdab196b310800000000000000
+      internalID: 1420482964286126573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 418
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d2f10b990fa9e70800000000000000
+      internalID: 9122868538067856700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 418
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bb54c7275d43d10800000000000000
+      internalID: 2104541613576797067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 353
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc999a5c6455e960800000000000000
+      internalID: 7630597968002391223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 353
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661035deb66b03f90800000000000000
+      internalID: -6975875248137502362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 354
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09f485208fafab40800000000000000
+      internalID: 5453770638689106186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 354
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1eb91c17220d9690800000000000000
+      internalID: -7593911029678359011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 353
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dcab2a1b0061a90800000000000000
+      internalID: -7343681379441652430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 353
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0ab05f6bb1dbf00800000000000000
+      internalID: 1134093153776410800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_11
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 354
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbf4657641c82490800000000000000
+      internalID: -7770748648666367036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_12
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 354
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460de0c324b416be0800000000000000
+      internalID: -1485823654208024476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 290
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285bb9ce3841bfc60800000000000000
+      internalID: 7852892932093490562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_14
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 289
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378ad8ef437921a70800000000000000
+      internalID: 8796259276072790131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 290
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988e3376fee01e820800000000000000
+      internalID: 2945652052668442761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 290
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f698cf17d258db80800000000000000
+      internalID: -8369848823563381007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_17
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 290
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed4af9b52446cb70800000000000000
+      internalID: 8918891040878513643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 289
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426a452c03f6fb930800000000000000
+      internalID: 4161166835923068452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 290
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f092654606e44f590800000000000000
+      internalID: -7641396491833693937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_20
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 290
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d496cff5829f27d80800000000000000
+      internalID: -8254261215212312243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 230
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33334174000e2c270800000000000000
+      internalID: 8269418157602779955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 230
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d0828b3c89a1690800000000000000
+      internalID: -7630618652250206975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 230
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be1ea941b9172940800000000000000
+      internalID: 5271210138096508592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_24
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 230
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62111c633247e35a0800000000000000
+      internalID: -6539661914304081626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 162
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebb5cf477a53a3e0800000000000000
+      internalID: -2043690337410106393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_26
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 162
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78de42537bb608f40800000000000000
+      internalID: 5728697160630070663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_27
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 162
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670ebe71a62f8aec0800000000000000
+      internalID: -3555325368327217034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_28
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 162
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4c7e4fd329811a0800000000000000
+      internalID: -6838555239362607893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 97
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142ead9bf1cbdbcb0800000000000000
+      internalID: -4846510779532647871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_30
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 97
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63460b6fac216140800000000000000
+      internalID: 4711095817132721003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 98
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c54f23d563e5bc10800000000000000
+      internalID: 2068809630320903617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_32
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 98
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c5553807a6850e0800000000000000
+      internalID: -2280956179790865398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_33
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 96
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a063fc1856d239b0800000000000000
+      internalID: -5101779753926172511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_34
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 97
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740689bf5cd11ac20800000000000000
+      internalID: 3215884345086074951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 33
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f10c0e0d1103ed0800000000000000
+      internalID: -2436427809585881238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_36
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 32
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9868445187a0ccf80800000000000000
+      internalID: -8085075720167717239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_37
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 26
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b297fb34c94ca2340800000000000000
+      internalID: 4839896924993583403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 24
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa2753a4785b88c0800000000000000
+      internalID: -3996002986381333773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_39
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 25
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a47587e1f1719070800000000000000
+      internalID: 8111389687656314023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 24
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d2d19109d26dd00800000000000000
+      internalID: 997034464429026594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_41
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 24
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e7f110f511c41e0800000000000000
+      internalID: -2212374217207349729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e313805b69e0c750800000000000000
+      internalID: 6323310523949716453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_43
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4459a19393883f4a0800000000000000
+      internalID: -6560750452796123836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Mask_44
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43edb3b018e7c7370800000000000000
+      internalID: 8321665304178187828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Mask_0: -2143217583030403831
+      Female Mask_1: 8168168130626214474
+      Female Mask_10: 1134093153776410800
+      Female Mask_11: -7770748648666367036
+      Female Mask_12: -1485823654208024476
+      Female Mask_13: 7852892932093490562
+      Female Mask_14: 8796259276072790131
+      Female Mask_15: 2945652052668442761
+      Female Mask_16: -8369848823563381007
+      Female Mask_17: 8918891040878513643
+      Female Mask_18: 4161166835923068452
+      Female Mask_19: -7641396491833693937
+      Female Mask_2: 1420482964286126573
+      Female Mask_20: -8254261215212312243
+      Female Mask_21: 8269418157602779955
+      Female Mask_22: -7630618652250206975
+      Female Mask_23: 5271210138096508592
+      Female Mask_24: -6539661914304081626
+      Female Mask_25: -2043690337410106393
+      Female Mask_26: 5728697160630070663
+      Female Mask_27: -3555325368327217034
+      Female Mask_28: -6838555239362607893
+      Female Mask_29: -4846510779532647871
+      Female Mask_3: 9122868538067856700
+      Female Mask_30: 4711095817132721003
+      Female Mask_31: 2068809630320903617
+      Female Mask_32: -2280956179790865398
+      Female Mask_33: -5101779753926172511
+      Female Mask_34: 3215884345086074951
+      Female Mask_35: -2436427809585881238
+      Female Mask_36: -8085075720167717239
+      Female Mask_37: 4839896924993583403
+      Female Mask_38: -3996002986381333773
+      Female Mask_39: 8111389687656314023
+      Female Mask_4: 2104541613576797067
+      Female Mask_40: 997034464429026594
+      Female Mask_41: -2212374217207349729
+      Female Mask_42: 6323310523949716453
+      Female Mask_43: -6560750452796123836
+      Female Mask_44: 8321665304178187828
+      Female Mask_5: 7630597968002391223
+      Female Mask_6: -6975875248137502362
+      Female Mask_7: 5453770638689106186
+      Female Mask_8: -7593911029678359011
+      Female Mask_9: -7343681379441652430
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

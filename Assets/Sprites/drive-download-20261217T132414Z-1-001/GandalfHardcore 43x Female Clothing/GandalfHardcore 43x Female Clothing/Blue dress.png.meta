@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 35e569710887ec2479a1d2e419476c33
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1981450633948904695
+    second: Blue dress_0
+  - first:
+      213: 8245156051619766624
+    second: Blue dress_1
+  - first:
+      213: -2803728408787460361
+    second: Blue dress_2
+  - first:
+      213: 1998824519854514528
+    second: Blue dress_3
+  - first:
+      213: -765062632025306224
+    second: Blue dress_4
+  - first:
+      213: -2875372852649129137
+    second: Blue dress_5
+  - first:
+      213: 5237610037412371900
+    second: Blue dress_6
+  - first:
+      213: -3528087416366152973
+    second: Blue dress_7
+  - first:
+      213: -3461724358381847371
+    second: Blue dress_8
+  - first:
+      213: -2780439841734254713
+    second: Blue dress_9
+  - first:
+      213: -9188403016583090313
+    second: Blue dress_10
+  - first:
+      213: 1531724707596861462
+    second: Blue dress_11
+  - first:
+      213: 676870651346574758
+    second: Blue dress_12
+  - first:
+      213: 4562348552394577821
+    second: Blue dress_13
+  - first:
+      213: -4089640522239195062
+    second: Blue dress_14
+  - first:
+      213: -2753808064366907989
+    second: Blue dress_15
+  - first:
+      213: -7579280380135424527
+    second: Blue dress_16
+  - first:
+      213: 8633434327311953296
+    second: Blue dress_17
+  - first:
+      213: 4598384071262658911
+    second: Blue dress_18
+  - first:
+      213: 2555956584526494653
+    second: Blue dress_19
+  - first:
+      213: -1533365692241790985
+    second: Blue dress_20
+  - first:
+      213: -5899118795122646696
+    second: Blue dress_21
+  - first:
+      213: 3564170454432527341
+    second: Blue dress_22
+  - first:
+      213: 1032765743833276429
+    second: Blue dress_23
+  - first:
+      213: 6635062385378389985
+    second: Blue dress_24
+  - first:
+      213: -6199679270446310606
+    second: Blue dress_25
+  - first:
+      213: -6425581768625922315
+    second: Blue dress_26
+  - first:
+      213: 3700963104656609263
+    second: Blue dress_27
+  - first:
+      213: -7040264621320915510
+    second: Blue dress_28
+  - first:
+      213: -2629124423816859011
+    second: Blue dress_29
+  - first:
+      213: 5731850793257591891
+    second: Blue dress_30
+  - first:
+      213: 610363278070557805
+    second: Blue dress_31
+  - first:
+      213: -3771224500177110445
+    second: Blue dress_32
+  - first:
+      213: 8040243640733703287
+    second: Blue dress_33
+  - first:
+      213: -6649965679759537623
+    second: Blue dress_34
+  - first:
+      213: -8571702248733739998
+    second: Blue dress_35
+  - first:
+      213: 1604468490889461168
+    second: Blue dress_36
+  - first:
+      213: 4447266470762132386
+    second: Blue dress_37
+  - first:
+      213: 3247387885933091954
+    second: Blue dress_38
+  - first:
+      213: 545898834500307551
+    second: Blue dress_39
+  - first:
+      213: -6204632045752026611
+    second: Blue dress_40
+  - first:
+      213: -475188420248964143
+    second: Blue dress_41
+  - first:
+      213: -5758520286559433766
+    second: Blue dress_42
+  - first:
+      213: 3774317795547564657
+    second: Blue dress_43
+  - first:
+      213: 6801693478576641812
+    second: Blue dress_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue dress_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903c08785297084e0800000000000000
+      internalID: -1981450633948904695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 383
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06165768ebdac6270800000000000000
+      internalID: 8245156051619766624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe5d83fdd72719d0800000000000000
+      internalID: -2803728408787460361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_3
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061e4428f404dbb10800000000000000
+      internalID: 1998824519854514528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_4
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 383
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bc433f693f165f0800000000000000
+      internalID: -765062632025306224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b0c09ff9f9818d0800000000000000
+      internalID: -2875372852649129137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_6
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 319
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd1cf7349abfa840800000000000000
+      internalID: 5237610037412371900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f248faff27b90fc0800000000000000
+      internalID: -3528087416366152973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc355c790c75ffc0800000000000000
+      internalID: -3461724358381847371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_9
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 319
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f161202b4e969d0800000000000000
+      internalID: -2780439841734254713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 319
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fef6f732c3c7080800000000000000
+      internalID: -9188403016583090313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_11
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 320
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61000029187c14510800000000000000
+      internalID: 1531724707596861462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_12
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 320
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad566c654ab46900800000000000000
+      internalID: 676870651346574758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_13
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 256
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d971ff606d7b05f30800000000000000
+      internalID: 4562348552394577821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_14
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48c3e4ec9dae37c0800000000000000
+      internalID: -4089640522239195062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badedcfd72288c9d0800000000000000
+      internalID: -2753808064366907989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 257
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdb0f8a6acf0d690800000000000000
+      internalID: -7579280380135424527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_17
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 256
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09da71f57ce10d770800000000000000
+      internalID: 8633434327311953296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_18
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 256
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51ec6413fdb0df30800000000000000
+      internalID: 4598384071262658911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbb50ab8f4987320800000000000000
+      internalID: 2555956584526494653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_20
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 257
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7382be60468bae0800000000000000
+      internalID: -1533365692241790985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 195
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85162e0f5be122ea0800000000000000
+      internalID: -5899118795122646696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_22
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 194
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3b46ff42a767130800000000000000
+      internalID: 3564170454432527341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 195
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00ef51e8fe155e00800000000000000
+      internalID: 1032765743833276429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_24
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 195
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efe80fd51a741c50800000000000000
+      internalID: 6635062385378389985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_25
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 136
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bd1b30d8056f9a0800000000000000
+      internalID: -6199679270446310606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_26
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 136
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe53d5fc6fb3d6a0800000000000000
+      internalID: -6425581768625922315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_27
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 136
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef42ebc5567c5330800000000000000
+      internalID: 3700963104656609263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_28
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 136
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5ba69b0a4fb4e90800000000000000
+      internalID: -7040264621320915510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_29
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72b7182449738bd0800000000000000
+      internalID: -2629124423816859011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_30
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 63
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354e8a58def9b8f40800000000000000
+      internalID: 5731850793257591891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_31
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 63
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ca655ea22787800800000000000000
+      internalID: 610363278070557805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_32
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 63
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a71b24c4be9abc0800000000000000
+      internalID: -3771224500177110445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c96810efea49f60800000000000000
+      internalID: 8040243640733703287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 63
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ac461827396b3a0800000000000000
+      internalID: -6649965679759537623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_35
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224fec738323b0980800000000000000
+      internalID: -8571702248733739998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_36
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdf5c47797344610800000000000000
+      internalID: 1604468490889461168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a33843ea4dd7bd30800000000000000
+      internalID: 4447266470762132386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_38
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27cd2fca31a011d20800000000000000
+      internalID: 3247387885933091954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ac0b1091c639700800000000000000
+      internalID: 545898834500307551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0af1f62708b4e9a0800000000000000
+      internalID: -6204632045752026611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d37ea146aac769f0800000000000000
+      internalID: -475188420248964143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb8ebf2f40a510b0800000000000000
+      internalID: -5758520286559433766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_43
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 0
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a4c01b902116430800000000000000
+      internalID: 3774317795547564657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue dress_44
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417d6ad8e28746e50800000000000000
+      internalID: 6801693478576641812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue dress_0: -1981450633948904695
+      Blue dress_1: 8245156051619766624
+      Blue dress_10: -9188403016583090313
+      Blue dress_11: 1531724707596861462
+      Blue dress_12: 676870651346574758
+      Blue dress_13: 4562348552394577821
+      Blue dress_14: -4089640522239195062
+      Blue dress_15: -2753808064366907989
+      Blue dress_16: -7579280380135424527
+      Blue dress_17: 8633434327311953296
+      Blue dress_18: 4598384071262658911
+      Blue dress_19: 2555956584526494653
+      Blue dress_2: -2803728408787460361
+      Blue dress_20: -1533365692241790985
+      Blue dress_21: -5899118795122646696
+      Blue dress_22: 3564170454432527341
+      Blue dress_23: 1032765743833276429
+      Blue dress_24: 6635062385378389985
+      Blue dress_25: -6199679270446310606
+      Blue dress_26: -6425581768625922315
+      Blue dress_27: 3700963104656609263
+      Blue dress_28: -7040264621320915510
+      Blue dress_29: -2629124423816859011
+      Blue dress_3: 1998824519854514528
+      Blue dress_30: 5731850793257591891
+      Blue dress_31: 610363278070557805
+      Blue dress_32: -3771224500177110445
+      Blue dress_33: 8040243640733703287
+      Blue dress_34: -6649965679759537623
+      Blue dress_35: -8571702248733739998
+      Blue dress_36: 1604468490889461168
+      Blue dress_37: 4447266470762132386
+      Blue dress_38: 3247387885933091954
+      Blue dress_39: 545898834500307551
+      Blue dress_4: -765062632025306224
+      Blue dress_40: -6204632045752026611
+      Blue dress_41: -475188420248964143
+      Blue dress_42: -5758520286559433766
+      Blue dress_43: 3774317795547564657
+      Blue dress_44: 6801693478576641812
+      Blue dress_5: -2875372852649129137
+      Blue dress_6: 5237610037412371900
+      Blue dress_7: -3528087416366152973
+      Blue dress_8: -3461724358381847371
+      Blue dress_9: -2780439841734254713
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

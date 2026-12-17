@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 32aefcb142900b64fb59ebd8d97a1049
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3089774447118732253
+    second: Male Blindfold_0
+  - first:
+      213: -1756011710995741425
+    second: Male Blindfold_1
+  - first:
+      213: 4113686040740889814
+    second: Male Blindfold_2
+  - first:
+      213: -5087182876652482890
+    second: Male Blindfold_3
+  - first:
+      213: 662037644693618829
+    second: Male Blindfold_4
+  - first:
+      213: -6878962510303982752
+    second: Male Blindfold_5
+  - first:
+      213: 2910427942561019459
+    second: Male Blindfold_6
+  - first:
+      213: -5021137194764351931
+    second: Male Blindfold_7
+  - first:
+      213: 1360678359367640268
+    second: Male Blindfold_8
+  - first:
+      213: 4060148905166923397
+    second: Male Blindfold_9
+  - first:
+      213: -4759840819138930908
+    second: Male Blindfold_10
+  - first:
+      213: -7257985671109716317
+    second: Male Blindfold_11
+  - first:
+      213: 7335547194169330478
+    second: Male Blindfold_12
+  - first:
+      213: 5121871681244512960
+    second: Male Blindfold_13
+  - first:
+      213: -7867185363377295560
+    second: Male Blindfold_14
+  - first:
+      213: -7535851772150575442
+    second: Male Blindfold_15
+  - first:
+      213: 2222687681120531386
+    second: Male Blindfold_16
+  - first:
+      213: 554408921931343658
+    second: Male Blindfold_17
+  - first:
+      213: 6769028340099839473
+    second: Male Blindfold_18
+  - first:
+      213: -5738608299028844285
+    second: Male Blindfold_19
+  - first:
+      213: 5383197494924118791
+    second: Male Blindfold_20
+  - first:
+      213: 7899126150934384738
+    second: Male Blindfold_21
+  - first:
+      213: -8552210370922136626
+    second: Male Blindfold_22
+  - first:
+      213: -6270347813550853408
+    second: Male Blindfold_23
+  - first:
+      213: 4592504016637491362
+    second: Male Blindfold_24
+  - first:
+      213: -3454952890677528935
+    second: Male Blindfold_25
+  - first:
+      213: 2399132213538543951
+    second: Male Blindfold_26
+  - first:
+      213: -3143371988249522553
+    second: Male Blindfold_27
+  - first:
+      213: 2773068435656141978
+    second: Male Blindfold_28
+  - first:
+      213: 8645407776492647313
+    second: Male Blindfold_29
+  - first:
+      213: 3750490572585564541
+    second: Male Blindfold_30
+  - first:
+      213: 6284239827372964988
+    second: Male Blindfold_31
+  - first:
+      213: -8471742679223336417
+    second: Male Blindfold_32
+  - first:
+      213: -1014410356050323637
+    second: Male Blindfold_33
+  - first:
+      213: 4253424690508553077
+    second: Male Blindfold_34
+  - first:
+      213: -8939732300693064040
+    second: Male Blindfold_35
+  - first:
+      213: 616090084511260168
+    second: Male Blindfold_36
+  - first:
+      213: -4514102257229409858
+    second: Male Blindfold_37
+  - first:
+      213: 2638880152156063665
+    second: Male Blindfold_38
+  - first:
+      213: -4694135274912009948
+    second: Male Blindfold_39
+  - first:
+      213: -6767327748588351329
+    second: Male Blindfold_40
+  - first:
+      213: -2028252840797884961
+    second: Male Blindfold_41
+  - first:
+      213: -9119875994933729436
+    second: Male Blindfold_42
+  - first:
+      213: -5163763408497954952
+    second: Male Blindfold_43
+  - first:
+      213: -6501968697774536862
+    second: Male Blindfold_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Blindfold_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 417
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324b86bb28aee15d0800000000000000
+      internalID: -3089774447118732253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 417
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f054ca017a461a7e0800000000000000
+      internalID: -1756011710995741425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 418
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d408d7a8afb61930800000000000000
+      internalID: 4113686040740889814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 418
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6becda17022b669b0800000000000000
+      internalID: -5087182876652482890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 418
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8046efeab7003900800000000000000
+      internalID: 662037644693618829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b0a1e0b040980a0800000000000000
+      internalID: -6878962510303982752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34678bc2bcae36820800000000000000
+      internalID: 2910427942561019459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 354
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546c1911356515ab0800000000000000
+      internalID: -5021137194764351931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 354
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc46ba732c912e210800000000000000
+      internalID: 1360678359367640268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5866aabeaeb885830800000000000000
+      internalID: 4060148905166923397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 353
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427d1d36ef5a1fdb0800000000000000
+      internalID: -4759840819138930908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_11
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 354
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a651a09c74764b90800000000000000
+      internalID: -7257985671109716317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_12
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 354
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b8395ce491dc560800000000000000
+      internalID: 7335547194169330478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 290
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c246b1482b841740800000000000000
+      internalID: 5121871681244512960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f6eb9189422d290800000000000000
+      internalID: -7867185363377295560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 290
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae87f86db64b6790800000000000000
+      internalID: -7535851772150575442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 290
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab373df6ba298de10800000000000000
+      internalID: 2222687681120531386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 290
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2766042af7a1b700800000000000000
+      internalID: 554408921931343658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 289
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5f336596b60fd50800000000000000
+      internalID: 6769028340099839473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 290
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301f64f082e5c50b0800000000000000
+      internalID: -5738608299028844285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 290
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b89b8a995f4ba40800000000000000
+      internalID: 5383197494924118791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260517602655f9d60800000000000000
+      internalID: 7899126150934384738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb36ccaaf1705980800000000000000
+      internalID: -8552210370922136626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e27723a2ef3bf8a0800000000000000
+      internalID: -6270347813550853408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_24
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 229
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a87b3d221adbbf30800000000000000
+      internalID: 4592504016637491362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_25
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 163
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996f47ba6aa8d00d0800000000000000
+      internalID: -3454952890677528935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_26
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 163
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49592d790e6b4120800000000000000
+      internalID: 2399132213538543951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 163
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e497bb4df7064d0800000000000000
+      internalID: -3143371988249522553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 163
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ce125cc0beb7620800000000000000
+      internalID: 2773068435656141978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 97
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1937e304198aaf770800000000000000
+      internalID: 8645407776492647313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_30
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 97
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79f9680e4b6c0430800000000000000
+      internalID: 3750490572585564541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 98
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c7de1e3da163750800000000000000
+      internalID: 6284239827372964988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 98
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1280602be25e6a80800000000000000
+      internalID: -8471742679223336417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 95
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47942fd7271ce1f0800000000000000
+      internalID: -1014410356050323637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 97
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b53ac6833370b30800000000000000
+      internalID: 4253424690508553077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 33
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896ba1656d0bfe380800000000000000
+      internalID: -8939732300693064040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 31
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e1feceaaacc8800800000000000000
+      internalID: 616090084511260168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 26
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb15d0ee9efaa51c0800000000000000
+      internalID: -4514102257229409858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_38
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 25
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7471a548f2f9420800000000000000
+      internalID: 2638880152156063665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 26
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4213d3b86d41bdeb0800000000000000
+      internalID: -4694135274912009948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_40
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 25
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f905fba744f9512a0800000000000000
+      internalID: -6767327748588351329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_41
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 25
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdda09599c23ad3e0800000000000000
+      internalID: -2028252840797884961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_42
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 0
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467ec5e0a11bf6180800000000000000
+      internalID: -9119875994933729436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_43
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 0
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fa15ce980a658b0800000000000000
+      internalID: -5163763408497954952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Blindfold_44
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 0
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26780741bed54c5a0800000000000000
+      internalID: -6501968697774536862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Blindfold_0: -3089774447118732253
+      Male Blindfold_1: -1756011710995741425
+      Male Blindfold_10: -4759840819138930908
+      Male Blindfold_11: -7257985671109716317
+      Male Blindfold_12: 7335547194169330478
+      Male Blindfold_13: 5121871681244512960
+      Male Blindfold_14: -7867185363377295560
+      Male Blindfold_15: -7535851772150575442
+      Male Blindfold_16: 2222687681120531386
+      Male Blindfold_17: 554408921931343658
+      Male Blindfold_18: 6769028340099839473
+      Male Blindfold_19: -5738608299028844285
+      Male Blindfold_2: 4113686040740889814
+      Male Blindfold_20: 5383197494924118791
+      Male Blindfold_21: 7899126150934384738
+      Male Blindfold_22: -8552210370922136626
+      Male Blindfold_23: -6270347813550853408
+      Male Blindfold_24: 4592504016637491362
+      Male Blindfold_25: -3454952890677528935
+      Male Blindfold_26: 2399132213538543951
+      Male Blindfold_27: -3143371988249522553
+      Male Blindfold_28: 2773068435656141978
+      Male Blindfold_29: 8645407776492647313
+      Male Blindfold_3: -5087182876652482890
+      Male Blindfold_30: 3750490572585564541
+      Male Blindfold_31: 6284239827372964988
+      Male Blindfold_32: -8471742679223336417
+      Male Blindfold_33: -1014410356050323637
+      Male Blindfold_34: 4253424690508553077
+      Male Blindfold_35: -8939732300693064040
+      Male Blindfold_36: 616090084511260168
+      Male Blindfold_37: -4514102257229409858
+      Male Blindfold_38: 2638880152156063665
+      Male Blindfold_39: -4694135274912009948
+      Male Blindfold_4: 662037644693618829
+      Male Blindfold_40: -6767327748588351329
+      Male Blindfold_41: -2028252840797884961
+      Male Blindfold_42: -9119875994933729436
+      Male Blindfold_43: -5163763408497954952
+      Male Blindfold_44: -6501968697774536862
+      Male Blindfold_5: -6878962510303982752
+      Male Blindfold_6: 2910427942561019459
+      Male Blindfold_7: -5021137194764351931
+      Male Blindfold_8: 1360678359367640268
+      Male Blindfold_9: 4060148905166923397
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

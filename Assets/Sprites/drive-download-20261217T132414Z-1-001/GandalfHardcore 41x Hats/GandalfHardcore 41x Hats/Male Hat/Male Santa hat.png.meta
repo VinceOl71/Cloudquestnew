@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 32cf091e1bcc3ba4da4ccefb7f5bacdb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8114842813591583985
+    second: Male Santa hat_0
+  - first:
+      213: -2054488854899296706
+    second: Male Santa hat_1
+  - first:
+      213: -6539554253972233165
+    second: Male Santa hat_2
+  - first:
+      213: 6987362660489756527
+    second: Male Santa hat_3
+  - first:
+      213: 1301478078699679765
+    second: Male Santa hat_4
+  - first:
+      213: 8380925602557200894
+    second: Male Santa hat_5
+  - first:
+      213: -7741085641033900467
+    second: Male Santa hat_6
+  - first:
+      213: -8797738563086869087
+    second: Male Santa hat_7
+  - first:
+      213: 5103652386280347040
+    second: Male Santa hat_8
+  - first:
+      213: 7063813714092443090
+    second: Male Santa hat_9
+  - first:
+      213: 6434919135740758330
+    second: Male Santa hat_10
+  - first:
+      213: -6673815589940253376
+    second: Male Santa hat_11
+  - first:
+      213: 1966483053246057133
+    second: Male Santa hat_12
+  - first:
+      213: -3271594730456420771
+    second: Male Santa hat_13
+  - first:
+      213: 365031975042637127
+    second: Male Santa hat_14
+  - first:
+      213: 1935821859587912220
+    second: Male Santa hat_15
+  - first:
+      213: 4249888691636646184
+    second: Male Santa hat_16
+  - first:
+      213: 9150207958633314502
+    second: Male Santa hat_17
+  - first:
+      213: -4160263124410893448
+    second: Male Santa hat_18
+  - first:
+      213: -1376226084036232126
+    second: Male Santa hat_19
+  - first:
+      213: 6422646346291228761
+    second: Male Santa hat_20
+  - first:
+      213: 1356139434267624332
+    second: Male Santa hat_21
+  - first:
+      213: 775975946407621066
+    second: Male Santa hat_22
+  - first:
+      213: -3980928181622190128
+    second: Male Santa hat_23
+  - first:
+      213: -1286431793580622178
+    second: Male Santa hat_24
+  - first:
+      213: -4209810425470959787
+    second: Male Santa hat_25
+  - first:
+      213: -8874308373449675284
+    second: Male Santa hat_26
+  - first:
+      213: 6534234340093931588
+    second: Male Santa hat_27
+  - first:
+      213: -3131825410072331009
+    second: Male Santa hat_28
+  - first:
+      213: 3027175381881138156
+    second: Male Santa hat_29
+  - first:
+      213: -3447641979288046376
+    second: Male Santa hat_30
+  - first:
+      213: 4805001417230649273
+    second: Male Santa hat_31
+  - first:
+      213: 7504886233913090809
+    second: Male Santa hat_32
+  - first:
+      213: -3176124436787192745
+    second: Male Santa hat_33
+  - first:
+      213: -6848519343561163004
+    second: Male Santa hat_34
+  - first:
+      213: -2358480743291885103
+    second: Male Santa hat_35
+  - first:
+      213: -7097446275556406508
+    second: Male Santa hat_36
+  - first:
+      213: 6194204282496349398
+    second: Male Santa hat_37
+  - first:
+      213: -3327738860815349621
+    second: Male Santa hat_38
+  - first:
+      213: 7678562160381816761
+    second: Male Santa hat_39
+  - first:
+      213: -1223950383982648626
+    second: Male Santa hat_40
+  - first:
+      213: 4073588962414002182
+    second: Male Santa hat_41
+  - first:
+      213: 5338334234218336257
+    second: Male Santa hat_42
+  - first:
+      213: 7217160660363765175
+    second: Male Santa hat_43
+  - first:
+      213: 494631851234178481
+    second: Male Santa hat_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Santa hat_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 417
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcf1407b86bd9070800000000000000
+      internalID: 8114842813591583985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 417
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e367ab8854dfc73e0800000000000000
+      internalID: -2054488854899296706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 418
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3342796dd06de35a0800000000000000
+      internalID: -6539554253972233165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 418
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ff15fa15918f060800000000000000
+      internalID: 6987362660489756527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 418
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5103ad3ca67cf0210800000000000000
+      internalID: 1301478078699679765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 353
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef906657e670f4470800000000000000
+      internalID: 8380925602557200894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 353
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e1c4e9f93229490800000000000000
+      internalID: -7741085641033900467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 353
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad9378a36728e580800000000000000
+      internalID: -8797738563086869087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 354
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a590551ec0d3d640800000000000000
+      internalID: 5103652386280347040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 353
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d54304b525b70260800000000000000
+      internalID: 7063813714092443090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 353
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39013c3cdc6d4950800000000000000
+      internalID: 6434919135740758330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 353
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04da5219418d163a0800000000000000
+      internalID: -6673815589940253376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 354
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa8e850be95a4b10800000000000000
+      internalID: 1966483053246057133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 290
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5eea122de5f892d0800000000000000
+      internalID: -3271594730456420771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 289
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d5314b5aad01500800000000000000
+      internalID: 365031975042637127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 289
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c127c2199bb6dda10800000000000000
+      internalID: 1935821859587912220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 290
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821b3f78f33aafa30800000000000000
+      internalID: 4249888691636646184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 290
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c87a4398a11cfe70800000000000000
+      internalID: 9150207958633314502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 289
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bf459fab6c346c0800000000000000
+      internalID: -4160263124410893448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 289
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24cb46a0ba9a6ece0800000000000000
+      internalID: -1376226084036232126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 290
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95036a4c2d2d12950800000000000000
+      internalID: 6422646346291228761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_21
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 228
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83cb6d51a9f1d210800000000000000
+      internalID: 1356139434267624332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_22
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 228
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1bfdf0302d4ca00800000000000000
+      internalID: 775975946407621066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 228
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df411229e6e0c8c0800000000000000
+      internalID: -3980928181622190128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_24
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 228
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ebbdb791da52ee0800000000000000
+      internalID: -1286431793580622178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_25
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 167
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f311af8bfb395c0800000000000000
+      internalID: -4209810425470959787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_26
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 167
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cede14d6d8f18d480800000000000000
+      internalID: -8874308373449675284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_27
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 167
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440357033834eaa50800000000000000
+      internalID: 6534234340093931588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 167
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcb816f1658984d0800000000000000
+      internalID: -3131825410072331009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 97
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb25dd98ffa20a20800000000000000
+      internalID: 3027175381881138156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_30
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 97
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4bfcfd2e38720d0800000000000000
+      internalID: -3447641979288046376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 98
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7084bb45bcea240800000000000000
+      internalID: 4805001417230649273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 98
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2eb146446b62860800000000000000
+      internalID: 7504886233913090809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 96
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c9cde07a32ce3d0800000000000000
+      internalID: -3176124436787192745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 97
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f35a921fb25f0a0800000000000000
+      internalID: -6848519343561163004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 32
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9ec7e724ef44fd0800000000000000
+      internalID: -2358480743291885103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 31
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b8a0d573ec08d90800000000000000
+      internalID: -7097446275556406508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 26
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4f5640afb36f550800000000000000
+      internalID: 6194204282496349398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_38
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 25
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8886df132f71d1d0800000000000000
+      internalID: -3327738860815349621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_39
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 26
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf60532a9bbf8a60800000000000000
+      internalID: 7678562160381816761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 25
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2e20c4c97a30fe0800000000000000
+      internalID: -1223950383982648626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_41
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 25
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60083a9149b488830800000000000000
+      internalID: 4073588962414002182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_42
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 0
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10014eac3b2951a40800000000000000
+      internalID: 5338334234218336257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_43
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 0
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5e7e7e161882460800000000000000
+      internalID: 7217160660363765175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Santa hat_44
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 0
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5386b4c094dd600800000000000000
+      internalID: 494631851234178481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Santa hat_0: 8114842813591583985
+      Male Santa hat_1: -2054488854899296706
+      Male Santa hat_10: 6434919135740758330
+      Male Santa hat_11: -6673815589940253376
+      Male Santa hat_12: 1966483053246057133
+      Male Santa hat_13: -3271594730456420771
+      Male Santa hat_14: 365031975042637127
+      Male Santa hat_15: 1935821859587912220
+      Male Santa hat_16: 4249888691636646184
+      Male Santa hat_17: 9150207958633314502
+      Male Santa hat_18: -4160263124410893448
+      Male Santa hat_19: -1376226084036232126
+      Male Santa hat_2: -6539554253972233165
+      Male Santa hat_20: 6422646346291228761
+      Male Santa hat_21: 1356139434267624332
+      Male Santa hat_22: 775975946407621066
+      Male Santa hat_23: -3980928181622190128
+      Male Santa hat_24: -1286431793580622178
+      Male Santa hat_25: -4209810425470959787
+      Male Santa hat_26: -8874308373449675284
+      Male Santa hat_27: 6534234340093931588
+      Male Santa hat_28: -3131825410072331009
+      Male Santa hat_29: 3027175381881138156
+      Male Santa hat_3: 6987362660489756527
+      Male Santa hat_30: -3447641979288046376
+      Male Santa hat_31: 4805001417230649273
+      Male Santa hat_32: 7504886233913090809
+      Male Santa hat_33: -3176124436787192745
+      Male Santa hat_34: -6848519343561163004
+      Male Santa hat_35: -2358480743291885103
+      Male Santa hat_36: -7097446275556406508
+      Male Santa hat_37: 6194204282496349398
+      Male Santa hat_38: -3327738860815349621
+      Male Santa hat_39: 7678562160381816761
+      Male Santa hat_4: 1301478078699679765
+      Male Santa hat_40: -1223950383982648626
+      Male Santa hat_41: 4073588962414002182
+      Male Santa hat_42: 5338334234218336257
+      Male Santa hat_43: 7217160660363765175
+      Male Santa hat_44: 494631851234178481
+      Male Santa hat_5: 8380925602557200894
+      Male Santa hat_6: -7741085641033900467
+      Male Santa hat_7: -8797738563086869087
+      Male Santa hat_8: 5103652386280347040
+      Male Santa hat_9: 7063813714092443090
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 197c48ecd55f4e4409770b5b927f3766
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4629390068308029572
+    second: Red swim trunks_0
+  - first:
+      213: -1915192524160496961
+    second: Red swim trunks_1
+  - first:
+      213: -6132966159255146292
+    second: Red swim trunks_2
+  - first:
+      213: -5869521273189838635
+    second: Red swim trunks_3
+  - first:
+      213: -8772310636683716099
+    second: Red swim trunks_4
+  - first:
+      213: 2458326422857515807
+    second: Red swim trunks_5
+  - first:
+      213: -5935810532424452293
+    second: Red swim trunks_6
+  - first:
+      213: 2557979289232952404
+    second: Red swim trunks_7
+  - first:
+      213: -1173923380609632968
+    second: Red swim trunks_8
+  - first:
+      213: 292924683060483177
+    second: Red swim trunks_9
+  - first:
+      213: -131187528268501423
+    second: Red swim trunks_10
+  - first:
+      213: 2133897070806772482
+    second: Red swim trunks_11
+  - first:
+      213: -6656274464891783922
+    second: Red swim trunks_12
+  - first:
+      213: -6034891037118306343
+    second: Red swim trunks_13
+  - first:
+      213: 4267712205827474328
+    second: Red swim trunks_14
+  - first:
+      213: 570022005883497323
+    second: Red swim trunks_15
+  - first:
+      213: 3246331576810483490
+    second: Red swim trunks_16
+  - first:
+      213: 1005521230076358391
+    second: Red swim trunks_17
+  - first:
+      213: -7791460851646057471
+    second: Red swim trunks_18
+  - first:
+      213: 9143901033371808401
+    second: Red swim trunks_19
+  - first:
+      213: -3992194347794406527
+    second: Red swim trunks_20
+  - first:
+      213: 2478842673494565071
+    second: Red swim trunks_21
+  - first:
+      213: 5009994310013387573
+    second: Red swim trunks_22
+  - first:
+      213: -4638909019549265893
+    second: Red swim trunks_23
+  - first:
+      213: -5586056215018268774
+    second: Red swim trunks_24
+  - first:
+      213: 2368156178347859633
+    second: Red swim trunks_25
+  - first:
+      213: 2288820865815783177
+    second: Red swim trunks_26
+  - first:
+      213: -2629222489921448212
+    second: Red swim trunks_27
+  - first:
+      213: 6629623720115101296
+    second: Red swim trunks_28
+  - first:
+      213: 2357610400067940392
+    second: Red swim trunks_29
+  - first:
+      213: 2493398209029803518
+    second: Red swim trunks_30
+  - first:
+      213: -8832707294938691726
+    second: Red swim trunks_31
+  - first:
+      213: 3875425475719452318
+    second: Red swim trunks_32
+  - first:
+      213: 8334496163956586087
+    second: Red swim trunks_33
+  - first:
+      213: 6563242681755483714
+    second: Red swim trunks_34
+  - first:
+      213: 5381023838685333088
+    second: Red swim trunks_35
+  - first:
+      213: 6046624282078582069
+    second: Red swim trunks_36
+  - first:
+      213: -5751700991234885574
+    second: Red swim trunks_37
+  - first:
+      213: -1966922184395183726
+    second: Red swim trunks_38
+  - first:
+      213: -7630417821288763388
+    second: Red swim trunks_39
+  - first:
+      213: 8074939299943016117
+    second: Red swim trunks_40
+  - first:
+      213: -8286811241724997075
+    second: Red swim trunks_41
+  - first:
+      213: 9219171268008288430
+    second: Red swim trunks_42
+  - first:
+      213: 86824626042720182
+    second: Red swim trunks_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Red swim trunks_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480b8345db5ee3040800000000000000
+      internalID: 4629390068308029572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba0ee0eb8edb65e0800000000000000
+      internalID: -1915192524160496961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0fa12a5c353eaa0800000000000000
+      internalID: -6132966159255146292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_3
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0dbe500854b8ea0800000000000000
+      internalID: -5869521273189838635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_4
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 395
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9161124fd724680800000000000000
+      internalID: -8772310636683716099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 330
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1301685bdabd1220800000000000000
+      internalID: 2458326422857515807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_6
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 330
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3771d025c3cf9da0800000000000000
+      internalID: -5935810532424452293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_7
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c498d5c94cf7320800000000000000
+      internalID: 2557979289232952404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 332
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835bc31b7e265bfe0800000000000000
+      internalID: -1173923380609632968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_9
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 331
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96493cf727da01400800000000000000
+      internalID: 292924683060483177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_10
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 331
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e289a53aded2ef0800000000000000
+      internalID: -131187528268501423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b2fac74102d9d10800000000000000
+      internalID: 2133897070806772482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 332
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e053f9004a920a3a0800000000000000
+      internalID: -6656274464891783922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 267
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7ef527392cf3ca0800000000000000
+      internalID: -6034891037118306343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89302ffc3a5f93b30800000000000000
+      internalID: 4267712205827474328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_15
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 268
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b67d68eff19e700800000000000000
+      internalID: 570022005883497323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_16
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 268
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f2cea8e594d0d20800000000000000
+      internalID: 3246331576810483490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 268
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fea0d43b3454fd00800000000000000
+      internalID: 1005521230076358391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_18
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 267
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1043648e2ab2fd390800000000000000
+      internalID: -7791460851646057471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_19
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192347b1b89a5ee70800000000000000
+      internalID: 9143901033371808401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 268
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18364696460e898c0800000000000000
+      internalID: -3992194347794406527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc029bf274e966220800000000000000
+      internalID: 2478842673494565071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_22
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5338317e743178540800000000000000
+      internalID: 5009994310013387573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_23
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10196023d84f9fb0800000000000000
+      internalID: -4638909019549265893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_24
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a971978f7775a72b0800000000000000
+      internalID: -5586056215018268774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be12174f716dd020800000000000000
+      internalID: 2368156178347859633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907a375637683cf10800000000000000
+      internalID: 2288820865815783177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce693cc5310238bd0800000000000000
+      internalID: -2629222489921448212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ed6ffe5a7210c50800000000000000
+      internalID: 6629623720115101296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_29
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820f0deea2ae7b020800000000000000
+      internalID: 2357610400067940392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd01d4e5745a9220800000000000000
+      internalID: 2493398209029803518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2778d20538beb6580800000000000000
+      internalID: -8832707294938691726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 76
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96d1c1ffe648c530800000000000000
+      internalID: 3875425475719452318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_33
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 75
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766fc726a141aa370800000000000000
+      internalID: 8334496163956586087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_34
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 75
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24eb7bc0272551b50800000000000000
+      internalID: 6563242681755483714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_35
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 11
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0668fb0ebac3daa40800000000000000
+      internalID: 5381023838685333088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 9
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5359b878fbce9e350800000000000000
+      internalID: 6046624282078582069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38be2b1c6add20b0800000000000000
+      internalID: -5751700991234885574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_38
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2992a4ac1b614b4e0800000000000000
+      internalID: -1966922184395183726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 4
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400f5425b6f4b1690800000000000000
+      internalID: -7630417821288763388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_40
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 3
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6e1fba282ff0070800000000000000
+      internalID: 8074939299943016117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_41
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d229440c4155ffc80800000000000000
+      internalID: -8286811241724997075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_42
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea02f194c6311ff70800000000000000
+      internalID: 9219171268008288430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red swim trunks_43
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 85
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf48019986743100800000000000000
+      internalID: 86824626042720182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Red swim trunks_0: 4629390068308029572
+      Red swim trunks_1: -1915192524160496961
+      Red swim trunks_10: -131187528268501423
+      Red swim trunks_11: 2133897070806772482
+      Red swim trunks_12: -6656274464891783922
+      Red swim trunks_13: -6034891037118306343
+      Red swim trunks_14: 4267712205827474328
+      Red swim trunks_15: 570022005883497323
+      Red swim trunks_16: 3246331576810483490
+      Red swim trunks_17: 1005521230076358391
+      Red swim trunks_18: -7791460851646057471
+      Red swim trunks_19: 9143901033371808401
+      Red swim trunks_2: -6132966159255146292
+      Red swim trunks_20: -3992194347794406527
+      Red swim trunks_21: 2478842673494565071
+      Red swim trunks_22: 5009994310013387573
+      Red swim trunks_23: -4638909019549265893
+      Red swim trunks_24: -5586056215018268774
+      Red swim trunks_25: 2368156178347859633
+      Red swim trunks_26: 2288820865815783177
+      Red swim trunks_27: -2629222489921448212
+      Red swim trunks_28: 6629623720115101296
+      Red swim trunks_29: 2357610400067940392
+      Red swim trunks_3: -5869521273189838635
+      Red swim trunks_30: 2493398209029803518
+      Red swim trunks_31: -8832707294938691726
+      Red swim trunks_32: 3875425475719452318
+      Red swim trunks_33: 8334496163956586087
+      Red swim trunks_34: 6563242681755483714
+      Red swim trunks_35: 5381023838685333088
+      Red swim trunks_36: 6046624282078582069
+      Red swim trunks_37: -5751700991234885574
+      Red swim trunks_38: -1966922184395183726
+      Red swim trunks_39: -7630417821288763388
+      Red swim trunks_4: -8772310636683716099
+      Red swim trunks_40: 8074939299943016117
+      Red swim trunks_41: -8286811241724997075
+      Red swim trunks_42: 9219171268008288430
+      Red swim trunks_43: 86824626042720182
+      Red swim trunks_5: 2458326422857515807
+      Red swim trunks_6: -5935810532424452293
+      Red swim trunks_7: 2557979289232952404
+      Red swim trunks_8: -1173923380609632968
+      Red swim trunks_9: 292924683060483177
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

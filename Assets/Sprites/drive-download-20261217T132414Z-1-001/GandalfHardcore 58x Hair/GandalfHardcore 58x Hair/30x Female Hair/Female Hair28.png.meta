@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: a7abfc6067dcf434888b3301a029aeb7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7118709618509532330
+    second: Female Hair28_0
+  - first:
+      213: 5194838602000460016
+    second: Female Hair28_1
+  - first:
+      213: -3555519873561681994
+    second: Female Hair28_2
+  - first:
+      213: -2399843269171153938
+    second: Female Hair28_3
+  - first:
+      213: 4353932085888401348
+    second: Female Hair28_4
+  - first:
+      213: -1268483158569135662
+    second: Female Hair28_5
+  - first:
+      213: 691599130365678224
+    second: Female Hair28_6
+  - first:
+      213: -8105492907590102162
+    second: Female Hair28_7
+  - first:
+      213: 6897902387546206001
+    second: Female Hair28_8
+  - first:
+      213: -5391303649514414106
+    second: Female Hair28_9
+  - first:
+      213: 4112294476206796057
+    second: Female Hair28_10
+  - first:
+      213: 1080627710178863671
+    second: Female Hair28_11
+  - first:
+      213: 6373311514224547750
+    second: Female Hair28_12
+  - first:
+      213: -6764535817145898964
+    second: Female Hair28_13
+  - first:
+      213: 4702348169103757805
+    second: Female Hair28_14
+  - first:
+      213: 6121176397411239615
+    second: Female Hair28_15
+  - first:
+      213: -3258775660804826141
+    second: Female Hair28_16
+  - first:
+      213: 9065954679375844293
+    second: Female Hair28_17
+  - first:
+      213: 4775623833237250644
+    second: Female Hair28_18
+  - first:
+      213: -1897744161080019513
+    second: Female Hair28_19
+  - first:
+      213: 8780754800842324024
+    second: Female Hair28_20
+  - first:
+      213: -6078152267295483697
+    second: Female Hair28_21
+  - first:
+      213: -5091628298367436038
+    second: Female Hair28_22
+  - first:
+      213: -5166773540001679811
+    second: Female Hair28_23
+  - first:
+      213: -212287665691938263
+    second: Female Hair28_24
+  - first:
+      213: 97273156077781055
+    second: Female Hair28_25
+  - first:
+      213: -6772293830801910980
+    second: Female Hair28_26
+  - first:
+      213: -8256697213719359826
+    second: Female Hair28_27
+  - first:
+      213: -5666100280870413502
+    second: Female Hair28_28
+  - first:
+      213: -7377181783248326908
+    second: Female Hair28_29
+  - first:
+      213: -8508146623869908990
+    second: Female Hair28_30
+  - first:
+      213: -8445360303085411978
+    second: Female Hair28_31
+  - first:
+      213: -1404808352522923938
+    second: Female Hair28_32
+  - first:
+      213: -4458878608238149080
+    second: Female Hair28_33
+  - first:
+      213: -3299554227822765008
+    second: Female Hair28_34
+  - first:
+      213: -7037812727821916792
+    second: Female Hair28_35
+  - first:
+      213: -5586281643434535436
+    second: Female Hair28_36
+  - first:
+      213: -5529643674361297475
+    second: Female Hair28_37
+  - first:
+      213: 8586738490054039353
+    second: Female Hair28_38
+  - first:
+      213: -6287449792747700745
+    second: Female Hair28_39
+  - first:
+      213: -1368475608816839697
+    second: Female Hair28_40
+  - first:
+      213: 2127830429665140506
+    second: Female Hair28_41
+  - first:
+      213: -1632519277853948942
+    second: Female Hair28_42
+  - first:
+      213: -6716397653055195957
+    second: Female Hair28_43
+  - first:
+      213: -4921397610397411011
+    second: Female Hair28_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Hair28_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 411
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacca667eacbac260800000000000000
+      internalID: 7118709618509532330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 411
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f869b16f26c71840800000000000000
+      internalID: 5194838602000460016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 412
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf9380538148aec0800000000000000
+      internalID: -3555519873561681994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 412
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3f078f24b02bed0800000000000000
+      internalID: -2399843269171153938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 412
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfbd8bf9264c6c30800000000000000
+      internalID: 4353932085888401348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 347
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1dbe9b941756ee0800000000000000
+      internalID: -1268483158569135662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 347
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0925a6caebd099900800000000000000
+      internalID: 691599130365678224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63d4a13521838f80800000000000000
+      internalID: -8105492907590102162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fa201cca54abf50800000000000000
+      internalID: 6897902387546206001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 347
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef1d6625ed3e25b0800000000000000
+      internalID: -5391303649514414106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 347
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d6b1ac90ec11930800000000000000
+      internalID: 4112294476206796057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aa7af4d292ffe00800000000000000
+      internalID: 1080627710178863671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 348
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7d2401e0d827850800000000000000
+      internalID: 6373311514224547750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28ac9ca38a8f12a0800000000000000
+      internalID: -6764535817145898964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 283
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de153a5eeb8124140800000000000000
+      internalID: 4702348169103757805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6c3378089c2f450800000000000000
+      internalID: 6121176397411239615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_16
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb1a0f5dc086c2d0800000000000000
+      internalID: -3258775660804826141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3dcf55fbdb0dd70800000000000000
+      internalID: 9065954679375844293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 283
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452eef0f29c664240800000000000000
+      internalID: 4775623833237250644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5f04c7dbbd9a5e0800000000000000
+      internalID: -1897744161080019513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_20
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 284
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838330c08f18bd970800000000000000
+      internalID: 8780754800842324024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_21
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc81e1167b016aba0800000000000000
+      internalID: -6078152267295483697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_22
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa7b7b0a07e659b0800000000000000
+      internalID: -5091628298367436038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36ff4117deeb48b0800000000000000
+      internalID: -5166773540001679811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_24
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9223c382e7dcd0df0800000000000000
+      internalID: -212287665691938263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_25
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 157
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30823a8b65995100800000000000000
+      internalID: 97273156077781055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 156
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c339b7c54aaf302a0800000000000000
+      internalID: -6772293830801910980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 156
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaecc4641a15a6d80800000000000000
+      internalID: -8256697213719359826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 156
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b5af890d7fd51b0800000000000000
+      internalID: -5666100280870413502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_29
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 91
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f200e014cfe9990800000000000000
+      internalID: -7377181783248326908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_30
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 91
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2088b4349bdfce980800000000000000
+      internalID: -8508146623869908990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_31
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 92
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671a86ebc8d0cca80800000000000000
+      internalID: -8445360303085411978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_32
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 92
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e509e521f3e118ce0800000000000000
+      internalID: -1404808352522923938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 90
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822806ba781ee12c0800000000000000
+      internalID: -4458878608238149080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_34
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 91
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c5c7d59e0a532d0800000000000000
+      internalID: -3299554227822765008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_35
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 27
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885a37aac9aa45e90800000000000000
+      internalID: -7037812727821916792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_36
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 25
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f59cc3517a8972b0800000000000000
+      internalID: -5586281643434535436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_37
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 19
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5853f1062c243b0800000000000000
+      internalID: -5529643674361297475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_38
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 18
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93758d689293a2770800000000000000
+      internalID: 8586738490054039353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_39
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 19
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd7b20d9bd7eb8a0800000000000000
+      internalID: -6287449792747700745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_40
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 18
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe39fac2fa2320de0800000000000000
+      internalID: -1368475608816839697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 18
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f15768082978d10800000000000000
+      internalID: 2127830429665140506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3c982cd502859e0800000000000000
+      internalID: -1632519277853948942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4b0676bef8ac2a0800000000000000
+      internalID: -6716397653055195957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Hair28_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d395ec1b2fea3bbb0800000000000000
+      internalID: -4921397610397411011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Hair28_0: 7118709618509532330
+      Female Hair28_1: 5194838602000460016
+      Female Hair28_10: 4112294476206796057
+      Female Hair28_11: 1080627710178863671
+      Female Hair28_12: 6373311514224547750
+      Female Hair28_13: -6764535817145898964
+      Female Hair28_14: 4702348169103757805
+      Female Hair28_15: 6121176397411239615
+      Female Hair28_16: -3258775660804826141
+      Female Hair28_17: 9065954679375844293
+      Female Hair28_18: 4775623833237250644
+      Female Hair28_19: -1897744161080019513
+      Female Hair28_2: -3555519873561681994
+      Female Hair28_20: 8780754800842324024
+      Female Hair28_21: -6078152267295483697
+      Female Hair28_22: -5091628298367436038
+      Female Hair28_23: -5166773540001679811
+      Female Hair28_24: -212287665691938263
+      Female Hair28_25: 97273156077781055
+      Female Hair28_26: -6772293830801910980
+      Female Hair28_27: -8256697213719359826
+      Female Hair28_28: -5666100280870413502
+      Female Hair28_29: -7377181783248326908
+      Female Hair28_3: -2399843269171153938
+      Female Hair28_30: -8508146623869908990
+      Female Hair28_31: -8445360303085411978
+      Female Hair28_32: -1404808352522923938
+      Female Hair28_33: -4458878608238149080
+      Female Hair28_34: -3299554227822765008
+      Female Hair28_35: -7037812727821916792
+      Female Hair28_36: -5586281643434535436
+      Female Hair28_37: -5529643674361297475
+      Female Hair28_38: 8586738490054039353
+      Female Hair28_39: -6287449792747700745
+      Female Hair28_4: 4353932085888401348
+      Female Hair28_40: -1368475608816839697
+      Female Hair28_41: 2127830429665140506
+      Female Hair28_42: -1632519277853948942
+      Female Hair28_43: -6716397653055195957
+      Female Hair28_44: -4921397610397411011
+      Female Hair28_5: -1268483158569135662
+      Female Hair28_6: 691599130365678224
+      Female Hair28_7: -8105492907590102162
+      Female Hair28_8: 6897902387546206001
+      Female Hair28_9: -5391303649514414106
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

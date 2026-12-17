@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: f48c724cba9acd04391679314bb9bca3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1783464614643478045
+    second: Male Plague Mask_0
+  - first:
+      213: -751791848666286995
+    second: Male Plague Mask_1
+  - first:
+      213: 5858173999217268375
+    second: Male Plague Mask_2
+  - first:
+      213: 7372660545545967758
+    second: Male Plague Mask_3
+  - first:
+      213: -2395009865860481760
+    second: Male Plague Mask_4
+  - first:
+      213: -7443559506644291911
+    second: Male Plague Mask_5
+  - first:
+      213: -5834977910667831848
+    second: Male Plague Mask_6
+  - first:
+      213: -3118983969259450596
+    second: Male Plague Mask_7
+  - first:
+      213: -8759460501058391073
+    second: Male Plague Mask_8
+  - first:
+      213: 4116150026677099602
+    second: Male Plague Mask_9
+  - first:
+      213: 4717387451261407378
+    second: Male Plague Mask_10
+  - first:
+      213: 9108927295923885949
+    second: Male Plague Mask_11
+  - first:
+      213: -2794859812785018905
+    second: Male Plague Mask_12
+  - first:
+      213: -7903711816481554676
+    second: Male Plague Mask_13
+  - first:
+      213: 6086319855685687949
+    second: Male Plague Mask_14
+  - first:
+      213: -7477050124287750901
+    second: Male Plague Mask_15
+  - first:
+      213: 7718338871828593949
+    second: Male Plague Mask_16
+  - first:
+      213: -5866039718084685768
+    second: Male Plague Mask_17
+  - first:
+      213: -3194982093643963853
+    second: Male Plague Mask_18
+  - first:
+      213: -2610305087446319345
+    second: Male Plague Mask_19
+  - first:
+      213: -6537922219586158155
+    second: Male Plague Mask_20
+  - first:
+      213: -8966182910993236123
+    second: Male Plague Mask_21
+  - first:
+      213: -8306129287321263474
+    second: Male Plague Mask_22
+  - first:
+      213: 7197477998447142705
+    second: Male Plague Mask_23
+  - first:
+      213: -7409919210397337413
+    second: Male Plague Mask_24
+  - first:
+      213: -1706264206784403700
+    second: Male Plague Mask_25
+  - first:
+      213: 2494613698968362157
+    second: Male Plague Mask_26
+  - first:
+      213: -1968516758279029748
+    second: Male Plague Mask_27
+  - first:
+      213: -6116417157582978224
+    second: Male Plague Mask_28
+  - first:
+      213: 3774232934942404535
+    second: Male Plague Mask_29
+  - first:
+      213: 2575920284521003629
+    second: Male Plague Mask_30
+  - first:
+      213: -5733057681452542862
+    second: Male Plague Mask_31
+  - first:
+      213: 4286617227598118390
+    second: Male Plague Mask_32
+  - first:
+      213: 62433214504096605
+    second: Male Plague Mask_33
+  - first:
+      213: 1626224497529423488
+    second: Male Plague Mask_34
+  - first:
+      213: 845299687111614139
+    second: Male Plague Mask_35
+  - first:
+      213: 4462496273643746852
+    second: Male Plague Mask_36
+  - first:
+      213: -2211435525925203611
+    second: Male Plague Mask_37
+  - first:
+      213: -7711557715318141338
+    second: Male Plague Mask_38
+  - first:
+      213: 5037988262547304799
+    second: Male Plague Mask_39
+  - first:
+      213: -5389769796858062869
+    second: Male Plague Mask_40
+  - first:
+      213: 1127903820896400894
+    second: Male Plague Mask_41
+  - first:
+      213: -8347226587719982832
+    second: Male Plague Mask_42
+  - first:
+      213: -1063759407078290733
+    second: Male Plague Mask_43
+  - first:
+      213: 6848552034495139155
+    second: Male Plague Mask_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Male Plague Mask_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 415
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e152b6d16cdf37e0800000000000000
+      internalID: -1783464614643478045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 415
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64363bfb491195f0800000000000000
+      internalID: -751791848666286995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_2
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 416
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79656cfd63a6c4150800000000000000
+      internalID: 5858173999217268375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_3
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 416
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e881ec244b3f05660800000000000000
+      internalID: 7372660545545967758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_4
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 416
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d74df573733ced0800000000000000
+      internalID: -2395009865860481760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_5
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 351
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be2cfdf01a23b890800000000000000
+      internalID: -7443559506644291911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 351
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5946a518ef50fa0800000000000000
+      internalID: -5834977910667831848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_7
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 352
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f0724ea9427b4d0800000000000000
+      internalID: -3118983969259450596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_8
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 352
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3795a7515207680800000000000000
+      internalID: -8759460501058391073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_9
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 351
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c9d4614a08f1930800000000000000
+      internalID: 4116150026677099602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_10
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 351
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2905254a4e6877140800000000000000
+      internalID: 4717387451261407378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_11
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 352
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77176e4d19696e70800000000000000
+      internalID: 9108927295923885949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_12
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 352
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e72feddec9a639d0800000000000000
+      internalID: -2794859812785018905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 288
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f3f838aff505290800000000000000
+      internalID: -7903711816481554676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_14
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 287
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a5d8b79a3f67450800000000000000
+      internalID: 6086319855685687949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_15
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 288
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dc90ee68e2c3890800000000000000
+      internalID: -7477050124287750901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_16
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 288
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dbe677f4c0d1b60800000000000000
+      internalID: 7718338871828593949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 288
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830da3db4f3a79ea0800000000000000
+      internalID: -5866039718084685768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_18
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 287
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3322e9ca6b429a3d0800000000000000
+      internalID: -3194982093643963853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_19
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 288
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ffd5b5a5556cbd0800000000000000
+      internalID: -2610305087446319345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_20
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 288
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b10f647162a445a0800000000000000
+      internalID: -6537922219586158155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_21
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 227
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ff117b528b19380800000000000000
+      internalID: -8966182910993236123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 227
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e826fb2cb63babc80800000000000000
+      internalID: -8306129287321263474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_23
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 227
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137a1201b1492e360800000000000000
+      internalID: 7197477998447142705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_24
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 227
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb87ce1dcbdaa2990800000000000000
+      internalID: -7409919210397337413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 161
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07e6ad7eb12258e0800000000000000
+      internalID: -1706264206784403700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 161
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac15d231f5ae9220800000000000000
+      internalID: 2494613698968362157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_27
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 161
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cff50207c6ea4e0800000000000000
+      internalID: -1968516758279029748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_28
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 161
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0538928500f1e1ba0800000000000000
+      internalID: -6116417157582978224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_29
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 95
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf62da8bd4c06430800000000000000
+      internalID: 3774232934942404535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_30
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 95
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6af898d9d18fb320800000000000000
+      internalID: 2575920284521003629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_31
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 96
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274523ce9661070b0800000000000000
+      internalID: -5733057681452542862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_32
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 96
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd3e0338af1d7b30800000000000000
+      internalID: 4286617227598118390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_33
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 93
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53d3b48daecdd000800000000000000
+      internalID: 62433214504096605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_34
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 95
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086874c7092819610800000000000000
+      internalID: 1626224497529423488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_35
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 31
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe590b369b1bbb00800000000000000
+      internalID: 845299687111614139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_36
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 29
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4263a02b7b8fded30800000000000000
+      internalID: 4462496273643746852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_37
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 24
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5619c891b176f41e0800000000000000
+      internalID: -2211435525925203611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_38
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 23
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e0a819d1b0bf490800000000000000
+      internalID: -7711557715318141338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_39
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 24
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5138b3e1a78ae540800000000000000
+      internalID: 5037988262547304799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_40
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 23
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7552d0de0b335b0800000000000000
+      internalID: -5389769796858062869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_41
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 23
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5f5599c8e17af00800000000000000
+      internalID: 1127903820896400894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_42
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011214bd4a1b82c80800000000000000
+      internalID: -8347226587719982832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_43
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da4e9e8474cc31f0800000000000000
+      internalID: -1063759407078290733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Male Plague Mask_44
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d8cd94ac1fa0f50800000000000000
+      internalID: 6848552034495139155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Male Plague Mask_0: -1783464614643478045
+      Male Plague Mask_1: -751791848666286995
+      Male Plague Mask_10: 4717387451261407378
+      Male Plague Mask_11: 9108927295923885949
+      Male Plague Mask_12: -2794859812785018905
+      Male Plague Mask_13: -7903711816481554676
+      Male Plague Mask_14: 6086319855685687949
+      Male Plague Mask_15: -7477050124287750901
+      Male Plague Mask_16: 7718338871828593949
+      Male Plague Mask_17: -5866039718084685768
+      Male Plague Mask_18: -3194982093643963853
+      Male Plague Mask_19: -2610305087446319345
+      Male Plague Mask_2: 5858173999217268375
+      Male Plague Mask_20: -6537922219586158155
+      Male Plague Mask_21: -8966182910993236123
+      Male Plague Mask_22: -8306129287321263474
+      Male Plague Mask_23: 7197477998447142705
+      Male Plague Mask_24: -7409919210397337413
+      Male Plague Mask_25: -1706264206784403700
+      Male Plague Mask_26: 2494613698968362157
+      Male Plague Mask_27: -1968516758279029748
+      Male Plague Mask_28: -6116417157582978224
+      Male Plague Mask_29: 3774232934942404535
+      Male Plague Mask_3: 7372660545545967758
+      Male Plague Mask_30: 2575920284521003629
+      Male Plague Mask_31: -5733057681452542862
+      Male Plague Mask_32: 4286617227598118390
+      Male Plague Mask_33: 62433214504096605
+      Male Plague Mask_34: 1626224497529423488
+      Male Plague Mask_35: 845299687111614139
+      Male Plague Mask_36: 4462496273643746852
+      Male Plague Mask_37: -2211435525925203611
+      Male Plague Mask_38: -7711557715318141338
+      Male Plague Mask_39: 5037988262547304799
+      Male Plague Mask_4: -2395009865860481760
+      Male Plague Mask_40: -5389769796858062869
+      Male Plague Mask_41: 1127903820896400894
+      Male Plague Mask_42: -8347226587719982832
+      Male Plague Mask_43: -1063759407078290733
+      Male Plague Mask_44: 6848552034495139155
+      Male Plague Mask_5: -7443559506644291911
+      Male Plague Mask_6: -5834977910667831848
+      Male Plague Mask_7: -3118983969259450596
+      Male Plague Mask_8: -8759460501058391073
+      Male Plague Mask_9: 4116150026677099602
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

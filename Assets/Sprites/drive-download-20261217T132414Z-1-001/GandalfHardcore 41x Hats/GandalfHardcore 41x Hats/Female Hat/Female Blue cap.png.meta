@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: b5392e61be9bea14795ab40cd33571d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 580910815541147780
+    second: Female Blue cap_0
+  - first:
+      213: -4890454303671927466
+    second: Female Blue cap_1
+  - first:
+      213: 2927778690816850038
+    second: Female Blue cap_2
+  - first:
+      213: -8371999257843492608
+    second: Female Blue cap_3
+  - first:
+      213: 3392543749377411537
+    second: Female Blue cap_4
+  - first:
+      213: 2987993178090017710
+    second: Female Blue cap_5
+  - first:
+      213: -6265353760836040378
+    second: Female Blue cap_6
+  - first:
+      213: -4624998747310777320
+    second: Female Blue cap_7
+  - first:
+      213: -491818893973368299
+    second: Female Blue cap_8
+  - first:
+      213: 7938044919438964529
+    second: Female Blue cap_9
+  - first:
+      213: 3727355727398245590
+    second: Female Blue cap_10
+  - first:
+      213: 5516043844224906586
+    second: Female Blue cap_11
+  - first:
+      213: 1434100702998924699
+    second: Female Blue cap_12
+  - first:
+      213: 4230046182255492955
+    second: Female Blue cap_13
+  - first:
+      213: 2755215409814460902
+    second: Female Blue cap_14
+  - first:
+      213: -9183458450880267688
+    second: Female Blue cap_15
+  - first:
+      213: 708990682555844735
+    second: Female Blue cap_16
+  - first:
+      213: 2210339135842488099
+    second: Female Blue cap_17
+  - first:
+      213: 7342845038676058489
+    second: Female Blue cap_18
+  - first:
+      213: -3880971445221812240
+    second: Female Blue cap_19
+  - first:
+      213: 5850601240198381320
+    second: Female Blue cap_20
+  - first:
+      213: 307914361894511636
+    second: Female Blue cap_21
+  - first:
+      213: -1422327390773432740
+    second: Female Blue cap_22
+  - first:
+      213: -8007285840552170995
+    second: Female Blue cap_23
+  - first:
+      213: -2669953176646347406
+    second: Female Blue cap_24
+  - first:
+      213: -826734888748293263
+    second: Female Blue cap_25
+  - first:
+      213: 1934680946046924064
+    second: Female Blue cap_26
+  - first:
+      213: -294094307636078757
+    second: Female Blue cap_27
+  - first:
+      213: 7758887800230999872
+    second: Female Blue cap_28
+  - first:
+      213: 7616788878533227629
+    second: Female Blue cap_29
+  - first:
+      213: 2651393346525864570
+    second: Female Blue cap_30
+  - first:
+      213: -3867941534217809454
+    second: Female Blue cap_31
+  - first:
+      213: 2459209515502433306
+    second: Female Blue cap_32
+  - first:
+      213: 8248372355659586051
+    second: Female Blue cap_33
+  - first:
+      213: -6990906903779846352
+    second: Female Blue cap_34
+  - first:
+      213: -5810383806389953561
+    second: Female Blue cap_35
+  - first:
+      213: -3938717849395215819
+    second: Female Blue cap_36
+  - first:
+      213: -3737177424888812501
+    second: Female Blue cap_37
+  - first:
+      213: 3318474728984066484
+    second: Female Blue cap_38
+  - first:
+      213: 6605218931362088873
+    second: Female Blue cap_39
+  - first:
+      213: -2977351021293270767
+    second: Female Blue cap_40
+  - first:
+      213: 8381226533035162251
+    second: Female Blue cap_41
+  - first:
+      213: -370006678394461994
+    second: Female Blue cap_42
+  - first:
+      213: 6904644726905245498
+    second: Female Blue cap_43
+  - first:
+      213: 2579954916748867370
+    second: Female Blue cap_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Female Blue cap_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48833861f4fcf0800800000000000000
+      internalID: 580910815541147780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_1
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 420
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dba57b8bd912cb0800000000000000
+      internalID: -4890454303671927466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678b81f053f81a820800000000000000
+      internalID: 2927778690816850038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0099760280fa0db80800000000000000
+      internalID: -8371999257843492608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 421
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9cc9ac09cb41f20800000000000000
+      internalID: 3392543749377411537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea39853e6fb777920800000000000000
+      internalID: 2987993178090017710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649c53523fdfc09a0800000000000000
+      internalID: -6265353760836040378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_7
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c1ae3c424b0dfb0800000000000000
+      internalID: -4624998747310777320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_8
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51254ea5255bc29f0800000000000000
+      internalID: -491818893973368299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137f042fbc9992e60800000000000000
+      internalID: 7938044919438964529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 356
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d41713294a3ab330800000000000000
+      internalID: 3727355727398245590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_11
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55718ca6acec8c40800000000000000
+      internalID: 5516043844224906586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_12
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 357
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d836ebdf2f6e310800000000000000
+      internalID: 1434100702998924699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ff5dc479424ba30800000000000000
+      internalID: 4230046182255492955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_14
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e95ca541dd7c3620800000000000000
+      internalID: 2755215409814460902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85af8b9e13dcd8080800000000000000
+      internalID: -9183458450880267688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f788dc6f447d6d900800000000000000
+      internalID: 708990682555844735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_17
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f0901bbb3bcae10800000000000000
+      internalID: 2210339135842488099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_18
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 292
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971a60b98a607e560800000000000000
+      internalID: 7342845038676058489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_19
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f79e186805042ac0800000000000000
+      internalID: -3880971445221812240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_20
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 293
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ffb7484d2813150800000000000000
+      internalID: 5850601240198381320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414a6f11b7ee54400800000000000000
+      internalID: 307914361894511636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e24ae16c0e24ce0800000000000000
+      internalID: -1422327390773432740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_23
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a6fd2d3f760e090800000000000000
+      internalID: -8007285840552170995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_24
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 233
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275911b5bbb62fad0800000000000000
+      internalID: -2669953176646347406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1736cb8bff8d684f0800000000000000
+      internalID: -826734888748293263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_26
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025f7dee11e59da10800000000000000
+      internalID: 1934680946046924064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5713ee09ca2bebf0800000000000000
+      internalID: -294094307636078757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_28
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 165
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04771e0985b1dab60800000000000000
+      internalID: 7758887800230999872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_29
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d647e1a212544b960800000000000000
+      internalID: 7616788878533227629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_30
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7222837334abc420800000000000000
+      internalID: 2651393346525864570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1d7f8faaf425ac0800000000000000
+      internalID: -3867941534217809454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_32
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 101
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1478cf560ed02220800000000000000
+      internalID: 2459209515502433306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 99
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30add3aa4fa187270800000000000000
+      internalID: 8248372355659586051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_34
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 100
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037506ed53f4bfe90800000000000000
+      internalID: -6990906903779846352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 36
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebd17b76be5d5fa0800000000000000
+      internalID: -5810383806389953561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 35
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532ce44fbfcd659c0800000000000000
+      internalID: -3938717849395215819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ca4e6bee0e22cc0800000000000000
+      internalID: -3737177424888812501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_38
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 28
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9b4391f279d0e20800000000000000
+      internalID: 3318474728984066484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_39
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7c5834f937aab50800000000000000
+      internalID: 6605218931362088873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_40
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 27
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1190b2455035ea6d0800000000000000
+      internalID: -2977351021293270767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_41
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 26
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ab3ab4029105470800000000000000
+      internalID: 8381226533035162251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_42
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0a6c9e2e87ddaf0800000000000000
+      internalID: -370006678394461994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f0677fbc932df50800000000000000
+      internalID: 6904644726905245498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Female Blue cap_44
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27b65dd357ddc320800000000000000
+      internalID: 2579954916748867370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Female Blue cap_0: 580910815541147780
+      Female Blue cap_1: -4890454303671927466
+      Female Blue cap_10: 3727355727398245590
+      Female Blue cap_11: 5516043844224906586
+      Female Blue cap_12: 1434100702998924699
+      Female Blue cap_13: 4230046182255492955
+      Female Blue cap_14: 2755215409814460902
+      Female Blue cap_15: -9183458450880267688
+      Female Blue cap_16: 708990682555844735
+      Female Blue cap_17: 2210339135842488099
+      Female Blue cap_18: 7342845038676058489
+      Female Blue cap_19: -3880971445221812240
+      Female Blue cap_2: 2927778690816850038
+      Female Blue cap_20: 5850601240198381320
+      Female Blue cap_21: 307914361894511636
+      Female Blue cap_22: -1422327390773432740
+      Female Blue cap_23: -8007285840552170995
+      Female Blue cap_24: -2669953176646347406
+      Female Blue cap_25: -826734888748293263
+      Female Blue cap_26: 1934680946046924064
+      Female Blue cap_27: -294094307636078757
+      Female Blue cap_28: 7758887800230999872
+      Female Blue cap_29: 7616788878533227629
+      Female Blue cap_3: -8371999257843492608
+      Female Blue cap_30: 2651393346525864570
+      Female Blue cap_31: -3867941534217809454
+      Female Blue cap_32: 2459209515502433306
+      Female Blue cap_33: 8248372355659586051
+      Female Blue cap_34: -6990906903779846352
+      Female Blue cap_35: -5810383806389953561
+      Female Blue cap_36: -3938717849395215819
+      Female Blue cap_37: -3737177424888812501
+      Female Blue cap_38: 3318474728984066484
+      Female Blue cap_39: 6605218931362088873
+      Female Blue cap_4: 3392543749377411537
+      Female Blue cap_40: -2977351021293270767
+      Female Blue cap_41: 8381226533035162251
+      Female Blue cap_42: -370006678394461994
+      Female Blue cap_43: 6904644726905245498
+      Female Blue cap_44: 2579954916748867370
+      Female Blue cap_5: 2987993178090017710
+      Female Blue cap_6: -6265353760836040378
+      Female Blue cap_7: -4624998747310777320
+      Female Blue cap_8: -491818893973368299
+      Female Blue cap_9: 7938044919438964529
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

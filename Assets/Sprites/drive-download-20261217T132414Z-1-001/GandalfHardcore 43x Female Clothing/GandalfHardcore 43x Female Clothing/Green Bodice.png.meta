@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: 9508809e1964fdf4caab356a1db49c43
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1597174680067116564
+    second: Green Bodice_0
+  - first:
+      213: 3270376387475066718
+    second: Green Bodice_1
+  - first:
+      213: -6494281930824206637
+    second: Green Bodice_2
+  - first:
+      213: -3984733334815106652
+    second: Green Bodice_3
+  - first:
+      213: -8785088352086519452
+    second: Green Bodice_4
+  - first:
+      213: 4240079475117991646
+    second: Green Bodice_5
+  - first:
+      213: -8637613110329993125
+    second: Green Bodice_6
+  - first:
+      213: 6395340479971636430
+    second: Green Bodice_7
+  - first:
+      213: 817424847732290585
+    second: Green Bodice_8
+  - first:
+      213: -6302759219916165181
+    second: Green Bodice_9
+  - first:
+      213: 7505899464335483634
+    second: Green Bodice_10
+  - first:
+      213: -5746786093147638976
+    second: Green Bodice_11
+  - first:
+      213: -8039456263111407017
+    second: Green Bodice_12
+  - first:
+      213: 7283176839529175068
+    second: Green Bodice_13
+  - first:
+      213: 2276950175804438325
+    second: Green Bodice_14
+  - first:
+      213: -3402240597548948942
+    second: Green Bodice_15
+  - first:
+      213: -6910432694302145925
+    second: Green Bodice_16
+  - first:
+      213: 8904693726607184992
+    second: Green Bodice_17
+  - first:
+      213: -1592224330845317358
+    second: Green Bodice_18
+  - first:
+      213: -4611573975573129250
+    second: Green Bodice_19
+  - first:
+      213: -1125173815276103355
+    second: Green Bodice_20
+  - first:
+      213: 6790429691709860543
+    second: Green Bodice_21
+  - first:
+      213: 3797389229214658349
+    second: Green Bodice_22
+  - first:
+      213: 9135089245292849069
+    second: Green Bodice_23
+  - first:
+      213: 6222883364670621875
+    second: Green Bodice_24
+  - first:
+      213: 6788957370771769861
+    second: Green Bodice_25
+  - first:
+      213: 2153332149544259205
+    second: Green Bodice_26
+  - first:
+      213: 3874434014608882232
+    second: Green Bodice_27
+  - first:
+      213: -6388930324448206204
+    second: Green Bodice_28
+  - first:
+      213: 9012857669522774852
+    second: Green Bodice_29
+  - first:
+      213: -2531946847444617379
+    second: Green Bodice_30
+  - first:
+      213: -2654555552795981817
+    second: Green Bodice_31
+  - first:
+      213: 1538818009583225212
+    second: Green Bodice_32
+  - first:
+      213: 623647319251274902
+    second: Green Bodice_33
+  - first:
+      213: 8696968888260809316
+    second: Green Bodice_34
+  - first:
+      213: 3534144032697942568
+    second: Green Bodice_35
+  - first:
+      213: 233819647894465836
+    second: Green Bodice_36
+  - first:
+      213: 4593960708729562071
+    second: Green Bodice_37
+  - first:
+      213: 3280407276849735431
+    second: Green Bodice_38
+  - first:
+      213: -6285900488902331058
+    second: Green Bodice_39
+  - first:
+      213: 7804190042822780675
+    second: Green Bodice_40
+  - first:
+      213: 5382249939564571752
+    second: Green Bodice_41
+  - first:
+      213: -1383186557295785944
+    second: Green Bodice_42
+  - first:
+      213: -1538741343775289371
+    second: Green Bodice_43
+  - first:
+      213: -2394624149100600954
+    second: Green Bodice_44
+  - first:
+      213: -4705455772617981073
+    second: Green Bodice_45
+  - first:
+      213: 1261720267891253735
+    second: Green Bodice_46
+  - first:
+      213: 3400019598062396532
+    second: Green Bodice_47
+  - first:
+      213: 1020780591233234478
+    second: Green Bodice_48
+  - first:
+      213: -8333634305496534519
+    second: Green Bodice_49
+  - first:
+      213: -1556805799157045162
+    second: Green Bodice_50
+  - first:
+      213: -5501881872790605592
+    second: Green Bodice_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Green Bodice_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 398
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e06a9c8ed4a2610800000000000000
+      internalID: 1597174680067116564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_1
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 398
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fc6494ff5b26d20800000000000000
+      internalID: 3270376387475066718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d63cf9fdfcafd5a0800000000000000
+      internalID: -6494281930824206637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a910bdd42263b8c0800000000000000
+      internalID: -3984733334815106652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_4
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 398
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461167d60b8151680800000000000000
+      internalID: -8785088352086519452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed625d551d9c7da30800000000000000
+      internalID: 4240079475117991646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_6
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b581683e3a8012880800000000000000
+      internalID: -8637613110329993125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4b2665840d0c850800000000000000
+      internalID: 6395340479971636430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91439af6193185b00800000000000000
+      internalID: 817424847732290585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_9
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf241802e91888a0800000000000000
+      internalID: -6302759219916165181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_10
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 334
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2e28b7bcf4a2860800000000000000
+      internalID: 7505899464335483634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_11
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043b7cdfe705f30b0800000000000000
+      internalID: -5746786093147638976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_12
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 335
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a84f1af1d1e6090800000000000000
+      internalID: -8039456263111407017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 278
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c181d746fba031560800000000000000
+      internalID: 7283176839529175068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 271
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53736100f1a599f10800000000000000
+      internalID: 2276950175804438325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 272
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232aeaec330d8c0d0800000000000000
+      internalID: -3402240597548948942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7200ebd3163910a0800000000000000
+      internalID: -6910432694302145925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_17
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0641218e3c3d39b70800000000000000
+      internalID: 8904693726607184992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_18
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2171b35386847e9e0800000000000000
+      internalID: -1592224330845317358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 270
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7178207e56000c0800000000000000
+      internalID: -4611573975573129250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_20
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 271
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54995ed50649260f0800000000000000
+      internalID: -1125173815276103355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_21
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 272
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaa1aec3d37c3e50800000000000000
+      internalID: 6790429691709860543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_22
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2feb31726903b430800000000000000
+      internalID: 3797389229214658349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7eb21d44b56ce70800000000000000
+      internalID: 9135089245292849069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_24
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b841ed237f1c5650800000000000000
+      internalID: 6222883364670621875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_25
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 209
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a0f1062c8373e50800000000000000
+      internalID: 6788957370771769861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e83016e2c22ed10800000000000000
+      internalID: 2153332149544259205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_27
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83af37a6531c4c530800000000000000
+      internalID: 3874434014608882232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_28
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4822b8c48b5f557a0800000000000000
+      internalID: -6388930324448206204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_29
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 143
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b5f0b5c4a141d70800000000000000
+      internalID: 9012857669522774852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_30
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 78
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57b4efc1c7bcdcd0800000000000000
+      internalID: -2531946847444617379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_31
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 78
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7080e070acf192bd0800000000000000
+      internalID: -2654555552795981817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_32
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c798e23a3dafa5510800000000000000
+      internalID: 1538818009583225212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_33
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cc811cee3a7a800800000000000000
+      internalID: 623647319251274902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 87
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462d8671027d1b870800000000000000
+      internalID: 8696968888260809316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_35
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8220706e54dcb0130800000000000000
+      internalID: 3534144032697942568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 85
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2da14e1bb1be3300800000000000000
+      internalID: 233819647894465836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_37
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 78
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d36debbce601cf30800000000000000
+      internalID: 4593960708729562071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_38
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 78
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7072c37b909568d20800000000000000
+      internalID: 3280407276849735431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_39
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 14
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45b5893fcef3c8a0800000000000000
+      internalID: -6285900488902331058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_40
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 12
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307a71ede7d0e4c60800000000000000
+      internalID: 7804190042822780675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_41
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 6
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c2d1cbdc791ba40800000000000000
+      internalID: 5382249939564571752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_42
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 5
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8280a42972fedcce0800000000000000
+      internalID: -1383186557295785944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_43
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 6
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef011386ea45aae0800000000000000
+      internalID: -1538741343775289371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_44
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 5
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681694e060694ced0800000000000000
+      internalID: -2394624149100600954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 5
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f634bc6c7ecd2beb0800000000000000
+      internalID: -4705455772617981073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_46
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1a19516e7828110800000000000000
+      internalID: 1261720267891253735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_47
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47420e37fcb4f2f20800000000000000
+      internalID: 3400019598062396532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_48
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26f1161a8a8a2e00800000000000000
+      internalID: 1020780591233234478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_49
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902bedca0cbf85c80800000000000000
+      internalID: -8333634305496534519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_50
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658e9fcbf5d156ae0800000000000000
+      internalID: -1556805799157045162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Green Bodice_51
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0b720469365a3b0800000000000000
+      internalID: -5501881872790605592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Green Bodice_0: 1597174680067116564
+      Green Bodice_1: 3270376387475066718
+      Green Bodice_10: 7505899464335483634
+      Green Bodice_11: -5746786093147638976
+      Green Bodice_12: -8039456263111407017
+      Green Bodice_13: 7283176839529175068
+      Green Bodice_14: 2276950175804438325
+      Green Bodice_15: -3402240597548948942
+      Green Bodice_16: -6910432694302145925
+      Green Bodice_17: 8904693726607184992
+      Green Bodice_18: -1592224330845317358
+      Green Bodice_19: -4611573975573129250
+      Green Bodice_2: -6494281930824206637
+      Green Bodice_20: -1125173815276103355
+      Green Bodice_21: 6790429691709860543
+      Green Bodice_22: 3797389229214658349
+      Green Bodice_23: 9135089245292849069
+      Green Bodice_24: 6222883364670621875
+      Green Bodice_25: 6788957370771769861
+      Green Bodice_26: 2153332149544259205
+      Green Bodice_27: 3874434014608882232
+      Green Bodice_28: -6388930324448206204
+      Green Bodice_29: 9012857669522774852
+      Green Bodice_3: -3984733334815106652
+      Green Bodice_30: -2531946847444617379
+      Green Bodice_31: -2654555552795981817
+      Green Bodice_32: 1538818009583225212
+      Green Bodice_33: 623647319251274902
+      Green Bodice_34: 8696968888260809316
+      Green Bodice_35: 3534144032697942568
+      Green Bodice_36: 233819647894465836
+      Green Bodice_37: 4593960708729562071
+      Green Bodice_38: 3280407276849735431
+      Green Bodice_39: -6285900488902331058
+      Green Bodice_4: -8785088352086519452
+      Green Bodice_40: 7804190042822780675
+      Green Bodice_41: 5382249939564571752
+      Green Bodice_42: -1383186557295785944
+      Green Bodice_43: -1538741343775289371
+      Green Bodice_44: -2394624149100600954
+      Green Bodice_45: -4705455772617981073
+      Green Bodice_46: 1261720267891253735
+      Green Bodice_47: 3400019598062396532
+      Green Bodice_48: 1020780591233234478
+      Green Bodice_49: -8333634305496534519
+      Green Bodice_5: 4240079475117991646
+      Green Bodice_50: -1556805799157045162
+      Green Bodice_51: -5501881872790605592
+      Green Bodice_6: -8637613110329993125
+      Green Bodice_7: 6395340479971636430
+      Green Bodice_8: 817424847732290585
+      Green Bodice_9: -6302759219916165181
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
