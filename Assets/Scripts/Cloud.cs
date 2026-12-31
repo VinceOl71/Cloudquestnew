@@ -15,8 +15,9 @@ namespace CloudQuest
     /// when the cloud really changes shape, and then it carries the player
     /// with it.
     ///
-    /// The artwork is placeholder for now. Every animation is driven from
-    /// code, so final art can replace it without redoing any of them.
+    /// Every animation is driven from code and every size is fixed here, so the
+    /// art can be swapped without redoing either. Tools/LevelBuilder/clouds.py
+    /// makes the current art from the same pack as the terrain.
     /// </summary>
     public class Cloud : MonoBehaviour
     {
@@ -34,7 +35,8 @@ namespace CloudQuest
         {
             public Sprite Sprite;
             public Vector2 Size;   // unscaled art size, world units
-            public Vector2 Fit;    // stretch that makes a placeholder match Size
+            public Vector2 Drawn;  // size the renderer draws before scaling
+            public bool Repeats;   // the picture's middle repeats instead of stretching
             public Vector2 Scale;
             public Vector2 Offset; // art centre, relative to the cloud root
             public bool Solid;
@@ -51,7 +53,7 @@ namespace CloudQuest
         [Tooltip("Surfaces the falling drops stop and splash on: Ground, Water and Wall, so rain visibly hits a rock. Only the look of the rain; water still collects below.")]
         [SerializeField] private LayerMask rainLandsOn = (1 << 3) | (1 << 4) | (1 << 6);
 
-        [Header("Artwork (placeholders for now)")]
+        [Header("Artwork")]
         [Tooltip("Renderer that shows the cloud, on a child so it can animate while the collider stays still.")]
         [SerializeField] private SpriteRenderer art;
         [Tooltip("Leave any of these empty to use a generated placeholder shape for that type.")]
@@ -377,8 +379,8 @@ namespace CloudQuest
             // a little cloud kicked up from under the feet
             Vector2 feet = new Vector2(collision.collider.bounds.center.x, top);
             Color puff = PuffColour(0.6f);
-            fxFront.Puff(feet + new Vector2(-0.2f, 0.05f), new Vector2(-0.8f, 0.3f), 0.35f, 0.25f, 0.5f, puff);
-            fxFront.Puff(feet + new Vector2(0.2f, 0.05f), new Vector2(0.8f, 0.3f), 0.35f, 0.25f, 0.5f, puff);
+            fxFront.CloudPuff(feet + new Vector2(-0.2f, 0.05f), new Vector2(-0.8f, 0.3f), 0.35f, 0.25f, 0.5f, puff);
+            fxFront.CloudPuff(feet + new Vector2(0.2f, 0.05f), new Vector2(0.8f, 0.3f), 0.35f, 0.25f, 0.5f, puff);
         }
 
         // ------------------------------------------------------------------
@@ -546,15 +548,13 @@ namespace CloudQuest
             }
         }
 
-        /// <summary>Size of the art for a type: the sprite's, or the placeholder's stand-in size.</summary>
-        private Vector2 SizeOf(CloudType type)
+        /// <summary>
+        /// Size of each type of cloud. Fixed here rather than read from the
+        /// picture, so new art never moves the deck or the rain: a picture is
+        /// fitted to this size, whatever its own.
+        /// </summary>
+        private static Vector2 SizeOf(CloudType type)
         {
-            Sprite sprite = SpriteFor(type);
-            if (sprite != null)
-            {
-                return sprite.bounds.size;
-            }
-
             switch (type)
             {
                 case CloudType.Cirrus:       return new Vector2(3.2f, 0.96f);
@@ -610,9 +610,7 @@ namespace CloudQuest
             Sprite sprite = SpriteFor(type);
             pose.Sprite = sprite != null ? sprite : CloudFx.PlaceholderCloud;
             pose.Size = SizeOf(type);
-            pose.Fit = sprite != null
-                ? Vector2.one
-                : new Vector2(pose.Size.x / pose.Sprite.bounds.size.x, pose.Size.y / pose.Sprite.bounds.size.y);
+            pose.Drawn = pose.Sprite.bounds.size;
             pose.Scale = Vector2.one;
             pose.Offset = Vector2.zero;
             pose.Solid = CloudScience.IsSolid(type);
@@ -622,6 +620,15 @@ namespace CloudQuest
                 // A stratus is a bridge across the whole spot
                 float deckWidth = pose.Size.x * DeckShape(type).x;
                 pose.Scale.x = Mathf.Max(0.4f, spotWidth / deckWidth);
+            }
+
+            // A picture with left and right borders keeps its ends and repeats
+            // its middle, so a long bridge does not smear
+            float ends = (pose.Sprite.border.x + pose.Sprite.border.z) / pose.Sprite.pixelsPerUnit;
+            if (ends > 0f)
+            {
+                pose.Repeats = true;
+                pose.Drawn.x = CloudSheet.Length(pose.Size.x * pose.Scale.x, ends, pose.Drawn.x - ends);
             }
 
             if (type == CloudType.Cumulonimbus)
@@ -916,6 +923,8 @@ namespace CloudQuest
                 art.sprite = pose.Sprite;
             }
 
+            Repeat(art, pose.Repeats, pose.Drawn);
+
             float t = now + seed;
             const float tau = Mathf.PI * 2f;
             Vector2 envelope = Vector2.one;
@@ -1056,9 +1065,24 @@ namespace CloudQuest
             }
 
             art.transform.localPosition = new Vector3(pose.Offset.x + offset.x, pose.Offset.y + offset.y, 0f);
-            art.transform.localScale = new Vector3(pose.Scale.x * pose.Fit.x * envelope.x,
-                                                   pose.Scale.y * pose.Fit.y * envelope.y, 1f);
+            art.transform.localScale = new Vector3(pose.Size.x * pose.Scale.x / pose.Drawn.x * envelope.x,
+                                                   pose.Size.y * pose.Scale.y / pose.Drawn.y * envelope.y, 1f);
             art.color = ArtColour(now, pose, alpha, launch < 1f);
+        }
+
+        /// <summary>Draws a picture whole, or with its middle repeated to fill <paramref name="size"/>.</summary>
+        private static void Repeat(SpriteRenderer picture, bool repeats, Vector2 size)
+        {
+            SpriteDrawMode mode = repeats ? SpriteDrawMode.Tiled : SpriteDrawMode.Simple;
+            if (picture.drawMode != mode)
+            {
+                picture.drawMode = mode;
+            }
+
+            if (repeats && picture.size != size)
+            {
+                picture.size = size;
+            }
         }
 
         private Color ArtColour(float now, Pose pose, float alpha, bool launching)
@@ -1104,6 +1128,7 @@ namespace CloudQuest
             }
 
             fadingArt.sprite = art.sprite;
+            Repeat(fadingArt, art.drawMode == SpriteDrawMode.Tiled, art.size);
             fadingArt.transform.localPosition = art.transform.localPosition;
             fadingArtScale = art.transform.localScale;
             fadingArt.transform.localScale = fadingArtScale;
@@ -1135,8 +1160,8 @@ namespace CloudQuest
                 growPuffBudget -= 1f;
                 Vector2 at = new Vector2(shape.center.x + Random.Range(-0.4f, 0.4f) * shape.size.x,
                                          shape.max.y - Random.Range(0.1f, 0.5f));
-                fxFront.Puff(at, new Vector2(Random.Range(-0.5f, 0.5f), Random.Range(0.6f, 1.4f)),
-                             Random.Range(0.4f, 0.7f), 0.35f, 0.8f, colour);
+                fxFront.CloudPuff(at, new Vector2(Random.Range(-0.5f, 0.5f), Random.Range(0.6f, 1.4f)),
+                                  Random.Range(0.4f, 0.7f), 0.35f, 0.8f, colour);
             }
         }
 
@@ -1156,14 +1181,16 @@ namespace CloudQuest
                 Vector2 away = at - centre;
                 Vector2 velocity = (away.sqrMagnitude > 0.0001f ? away.normalized : Vector2.up)
                                    * Random.Range(0.4f, 1.2f) * speed + Vector2.up * 0.2f;
-                fxFront.Puff(at, velocity, Random.Range(0.35f, 0.6f), puffSize, puffSize * 1.6f, colour);
+                fxFront.CloudPuff(at, velocity, Random.Range(0.35f, 0.6f), puffSize, puffSize * 1.6f, colour);
             }
         }
 
         private Color PuffColour(float alpha)
         {
-            bool dark = Type == CloudType.Nimbus || Type == CloudType.Cumulonimbus;
-            Color colour = dark ? new Color(0.62f, 0.65f, 0.72f) : new Color(1f, 1f, 1f);
+            // the sunlit colour of each type's art
+            Color colour = Type == CloudType.Nimbus || Type == CloudType.Cumulonimbus ? new Color(0.65f, 0.69f, 0.76f)
+                         : Type == CloudType.Stratus ? new Color(0.89f, 0.91f, 0.94f)
+                         : Color.white;
             colour.a = alpha;
             return colour;
         }

@@ -1,9 +1,9 @@
 """Where a cloud's standable deck ends up, ported from Assets/Scripts/Cloud.cs.
 
-Sources (Cloud.cs): SizeOf at line 517 (the art sizes, which match the cloud
-sprites at 100 pixels per unit), DeckShape at line 556, Baseline at line 569,
-RestPose at line 573 (the stratus stretch and the cumulonimbus offset) and
-DeckOf at line 604. A cloud is placed at its spot's position.
+Sources (Cloud.cs): SizeOf (the size of each cloud, whatever its picture),
+DeckShape, Baseline, RestPose (the stratus stretch and the cumulonimbus
+offset) and DeckOf. A cloud is placed at its spot's position. test_clouds.py
+checks that SIZE matches SizeOf and that the art fits it.
 """
 
 SIZE = {

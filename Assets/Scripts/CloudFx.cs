@@ -4,12 +4,28 @@ namespace CloudQuest
 {
     /// <summary>
     /// Shared pieces for the procedural cloud animations: easing curves, and
-    /// two soft sprites drawn once at runtime so the effects need no extra art.
+    /// small sprites drawn once at runtime so the effects need no extra art.
     /// </summary>
     public static class CloudFx
     {
         private static Sprite softDot;
         private static Sprite streak;
+        private static Sprite cloudPuff;
+
+        // a lump of cloud in the art's own style: # sunlit, + crease, - shaded underside
+        private static readonly string[] PuffPixels =
+        {
+            "....###.....",
+            "..#######...",
+            ".#########..",
+            ".####+####+.",
+            "###########+",
+            "##+#######++",
+            "#+++###+++--",
+            "-+--++-----.",
+            ".----------.",
+            "...------..."
+        };
         private static Sprite placeholderCloud;
 
         /// <summary>
@@ -41,6 +57,20 @@ namespace CloudQuest
                 }
 
                 return softDot;
+            }
+        }
+
+        /// <summary>A small lump of cloud one world unit wide, in hard pixels to match the cloud art.</summary>
+        public static Sprite CloudPuff
+        {
+            get
+            {
+                if (cloudPuff == null)
+                {
+                    cloudPuff = MakeCloudPuff();
+                }
+
+                return cloudPuff;
             }
         }
 
@@ -116,6 +146,39 @@ namespace CloudQuest
             texture.Apply(false, true);
 
             Sprite sprite = Sprite.Create(texture, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), size);
+            sprite.name = texture.name;
+            return sprite;
+        }
+
+        private static Sprite MakeCloudPuff()
+        {
+            int height = PuffPixels.Length;
+            int width = PuffPixels[0].Length;
+            Texture2D texture = NewTexture(width, height, "CloudFx Cloud Puff");
+            texture.filterMode = FilterMode.Point;
+            Color32[] pixels = new Color32[width * height];
+
+            for (int y = 0; y < height; y++)
+            {
+                for (int x = 0; x < width; x++)
+                {
+                    Color32 colour;
+                    switch (PuffPixels[height - 1 - y][x])
+                    {
+                        case '#': colour = new Color32(255, 255, 255, 255); break;
+                        case '+': colour = new Color32(236, 241, 246, 255); break;
+                        case '-': colour = new Color32(209, 227, 243, 255); break;
+                        default:  colour = new Color32(255, 255, 255, 0); break;
+                    }
+
+                    pixels[y * width + x] = colour;
+                }
+            }
+
+            texture.SetPixels32(pixels);
+            texture.Apply(false, true);
+
+            Sprite sprite = Sprite.Create(texture, new Rect(0, 0, width, height), new Vector2(0.5f, 0.5f), width);
             sprite.name = texture.name;
             return sprite;
         }

@@ -77,6 +77,13 @@ namespace CloudQuest
                  float.NegativeInfinity, false, false);
         }
 
+        /// <summary>A little lump of cloud, drawn in the same hard pixels as the cloud art, that drifts and fades.</summary>
+        public void CloudPuff(Vector2 position, Vector2 velocity, float life, float startSize, float endSize, Color colour)
+        {
+            Emit(CloudFx.CloudPuff, position, velocity, life, startSize, endSize, colour, Vector2.one, 0f,
+                 float.NegativeInfinity, false, false);
+        }
+
         /// <summary>A falling drop that stops, and optionally splashes, at <paramref name="floorY"/>.</summary>
         public void Drop(Vector2 position, Vector2 velocity, float width, float length, Color colour,
                          float floorY, bool splash)

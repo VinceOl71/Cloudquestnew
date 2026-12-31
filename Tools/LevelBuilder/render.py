@@ -19,6 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build  # noqa: E402
 import cloud_geometry  # noqa: E402
+import clouds  # noqa: E402
 import unity_scene  # noqa: E402
 from levels import kit  # noqa: E402
 
@@ -27,9 +28,11 @@ OUT = Path(__file__).resolve().parent / "previews"
 PX = 40                         # preview pixels per world unit
 TOP, BOTTOM = 5.0, -6.0         # world y shown (the camera rests at y 0 and shows -4..4)
 SCREEN = 14.2
-CLOUD_ART = {t: ROOT / "Assets/Sprites/Clouds" / ("cloud_%s.png" % t.lower())
-             for t in ("Cirrus", "Cumulus", "Stratus", "Cumulonimbus")}
-CLOUD_ART["Nimbus"] = ROOT / "Assets/Sprites/Clouds/cloud_nimbostratus.png"
+
+
+def cloud_art(cloud, width):
+    """The picture of a cloud `width` world units wide; a stratus repeats its middle to fit."""
+    return clouds.sheet(width) if cloud == "Stratus" else Image.open(clouds.OUT / clouds.FILES[cloud]).convert("RGBA")
 
 
 class Sprites:
@@ -230,13 +233,12 @@ def render(name):
             cloud = cloud_names[b.field("startingCloud")]
             x, y = b.owner_position()
             l, bottom, r, top = cloud_geometry.art_bounds(cloud, x, y, b.field("width"))
-            canvas.paste(Image.open(CLOUD_ART[cloud]).convert("RGBA"), l, bottom, (0, 0), 100, size=(r - l, top - bottom))
+            canvas.paste(cloud_art(cloud, r - l), l, bottom, (0, 0), clouds.PPU, size=(r - l, top - bottom))
     _, facts = build.make(name)
     for ob in facts.obstacles:
         spot = scene.spot(ob.spot)
-        art = Image.open(CLOUD_ART[ob.cloud]).convert("RGBA")
         l, b, r, t = cloud_geometry.art_bounds(ob.cloud, spot.x, spot.y, spot.width)
-        canvas.paste(art, l, b, (0, 0), 100, size=(r - l, t - b), alpha=0.45)
+        canvas.paste(cloud_art(ob.cloud, r - l), l, b, (0, 0), clouds.PPU, size=(r - l, t - b), alpha=0.45)
         if ob.kind == "rain":
             rl, rr = cloud_geometry.rain_span(ob.cloud, spot.x, spot.width)
             for i in range(int((rr - rl) * 4)):
