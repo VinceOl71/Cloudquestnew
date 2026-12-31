@@ -99,6 +99,10 @@ namespace CloudQuest
         private float phaseStart;
         private CloudType nextType;
 
+        // how long the picture of a forming cloud waits for the mist that makes it
+        private float mistDelay;
+        private bool burstWaiting;
+
         private float spotWidth;
         private bool rainFalls = true;
         private bool destroyed;
@@ -148,6 +152,17 @@ namespace CloudQuest
             get { return art != null ? art.bounds : new Bounds(transform.position, Vector3.one); }
         }
 
+        /// <summary>Where a type of cloud ends up on this spot once it is finished, for effects to aim at.</summary>
+        public Bounds FinishedShape(CloudType type)
+        {
+            Pose pose = RestPose(type);
+            return new Bounds(transform.position + (Vector3)pose.Offset,
+                              new Vector3(pose.Size.x * pose.Scale.x, pose.Size.y * pose.Scale.y, 1f));
+        }
+
+        /// <summary>Order the cloud is drawn in, so effects can go behind it.</summary>
+        public int DrawOrder { get { return art != null ? art.sortingOrder : 0; } }
+
         /// <summary>Material the cloud is drawn with, so spots and effects can match it.</summary>
         public Material ArtMaterial
         {
@@ -179,6 +194,16 @@ namespace CloudQuest
         /// </summary>
         public void Form(CloudType type, CloudSpot spot, bool rainOn, bool animate)
         {
+            Form(type, spot, rainOn, animate, 0f);
+        }
+
+        /// <summary>
+        /// As above, with the picture held back <paramref name="waitForMist"/>
+        /// seconds while bent mist flies to the spot. The cloud can still be
+        /// stood on straight away, and is finished at the same moment.
+        /// </summary>
+        public void Form(CloudType type, CloudSpot spot, bool rainOn, bool animate, float waitForMist)
+        {
             EnsureParts();
             Spot = spot;
             spotWidth = spot != null ? spot.Width : 0f;
@@ -188,7 +213,8 @@ namespace CloudQuest
             if (animate)
             {
                 Begin(Phase.Forming);
-                PuffBurst(10, 1f);
+                mistDelay = Mathf.Min(waitForMist, FormDuration() * 0.5f);
+                burstWaiting = true;
             }
             else
             {
@@ -446,6 +472,12 @@ namespace CloudQuest
             switch (phase)
             {
                 case Phase.Forming:
+                    if (burstWaiting && Elapsed(now) >= mistDelay)
+                    {
+                        burstWaiting = false;
+                        PuffBurst(10, 1f);
+                    }
+
                     if (Elapsed(now) >= FormDuration())
                     {
                         phase = Phase.Idle;
@@ -457,6 +489,7 @@ namespace CloudQuest
                     {
                         SetType(nextType);
                         Begin(Phase.Forming);
+                        mistDelay = 0f;
                         PuffBurst(8, 0.9f);
                     }
                     break;
@@ -894,7 +927,7 @@ namespace CloudQuest
             {
                 case Phase.Forming:
                 {
-                    float p = Elapsed(now) / FormDuration();
+                    float p = Mathf.Max(0f, (Elapsed(now) - mistDelay) / (FormDuration() - mistDelay));
                     if (Type == CloudType.Stratus)
                     {
                         // unrolls sideways from the middle of the spot

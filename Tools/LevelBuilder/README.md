@@ -20,6 +20,7 @@ python3 -m pytest Tools/LevelBuilder -q            # check the scenes
 | `levels/kit.py` | The parts every level uses: camera, background, player, level controller, exit flag, signs, cloud spots, props, terrain, and the level pieces (gate, rock, soil hole, riverbank soil, planting spot, water, sun, raft, wind, checkpoint, storm track). |
 | `levels/world1.py` … `world4.py` | One function per level, two per world. Each lays out its terrain in world units and returns the obstacles the checks test. |
 | `build.py` | Writes the eight scenes, the build order, and the level pieces as prefabs in `Assets/Prefabs/Level Pieces`. |
+| `bender.py` | Writes the warrior's cloud-bending poses (`Assets/Sprites/Player/Warrior Bending.png`) and the prefab the game loads (`Assets/Resources/Cloud Bender.prefab`). Never touches a level; does reset the prefab's own settings. |
 | `terrain.py` | Turns blocks, thin platforms and water into tiles, picking edge and corner tiles from the neighbours. |
 | `scene.py` | Writes Unity's scene YAML. |
 | `template.py` | Copies the camera, light and player from `template/Level1.unity` (the old first level). |
@@ -27,6 +28,7 @@ python3 -m pytest Tools/LevelBuilder -q            # check the scenes
 | `cloud_geometry.py` | Where a cloud's deck ends up on its spot, ported from `Cloud.cs`. |
 | `render.py` | Draws previews into `previews/`. |
 | `test_levels.py` | The checks: references resolve, one player, flag and level controller, each obstacle needs its cloud, falls respawn, 2–3 screens wide, labels in view, and one check per level for what it teaches (the plateau gate, soil from the rock, the riverbank reset, the water-cycle checklist, the lake and raft, the storm signals). |
+| `test_bender.py` | Checks the poses line up with the warrior, no sword is left in them, and the prefab is complete. |
 | `test_assets.py` | Checks the drive art is sliced on the 16 px grid and imported crisp. |
 
 ## Editing a level

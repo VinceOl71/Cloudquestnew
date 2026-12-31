@@ -48,6 +48,19 @@ public class PlayerMovement : MonoBehaviour
     /// <summary>True while the player is standing on something.</summary>
     public bool Grounded { get { return grounded; } }
 
+    /// <summary>True while the player is being told to walk.</summary>
+    public bool Walking { get { return horizontal != 0f; } }
+
+    /// <summary>Turns to face a point, unless walking already decides which way to look.</summary>
+    public void LookTowards(float worldX)
+    {
+        float side = worldX - transform.position.x;
+        if (!Walking && side != 0f)
+        {
+            Face(side);
+        }
+    }
+
     private float coyoteCounter;
     private float jumpBufferCounter;
 

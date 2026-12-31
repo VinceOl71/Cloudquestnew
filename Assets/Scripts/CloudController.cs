@@ -29,6 +29,10 @@ namespace CloudQuest
 
         private readonly List<Cloud> clouds = new List<Cloud>();
 
+        // Shows the learner's clouds as the warrior's bending. Null when the
+        // level has no player; clouds then simply pop into place.
+        private CloudBender bender;
+
         /// <summary>Raised whenever a cloud is formed, changed or removed, for puzzles and UI.</summary>
         public System.Action CloudsChanged;
 
@@ -45,6 +49,8 @@ namespace CloudQuest
         {
             IList<CloudType> unlocked = UnlockedClouds();
             Selected = unlocked.Count > 0 ? unlocked[0] : CloudType.Cumulus;
+
+            bender = CloudBender.JoinPlayer();
 
             // Let the spots glow with the same material the clouds are drawn with
             Material material = cloudPrefab != null ? cloudPrefab.ArtMaterial : null;
@@ -157,7 +163,9 @@ namespace CloudQuest
                 return false;
             }
 
-            return Place(spot, type, true) != null;
+            Cloud cloud = Place(spot, type, true, bender != null ? Bending.CloudWaits : 0f);
+            Bend(Bending.MoveFor(type), cloud, type);
+            return cloud != null;
         }
 
         /// <summary>
@@ -169,13 +177,18 @@ namespace CloudQuest
         /// </summary>
         public Cloud Place(CloudSpot spot, CloudType type, bool animate)
         {
+            return Place(spot, type, animate, 0f);
+        }
+
+        private Cloud Place(CloudSpot spot, CloudType type, bool animate, float waitForMist)
+        {
             if (cloudPrefab == null || spot == null || spot.Occupant != null)
             {
                 return null;
             }
 
             Cloud cloud = Instantiate(cloudPrefab, spot.transform.position, Quaternion.identity);
-            cloud.Form(type, spot, RainFalls, animate);
+            cloud.Form(type, spot, RainFalls, animate, waitForMist);
             spot.Occupant = cloud;
             clouds.Add(cloud);
 
@@ -212,7 +225,10 @@ namespace CloudQuest
                 return false;
             }
 
+            // winding a storm down happens around the tower that is there now
+            CloudType from = cloud.Type;
             cloud.ChangeTo(type);
+            Bend(Bending.MoveForChange(from, type), cloud, from == CloudType.Cumulonimbus ? from : type);
             Changed();
             return true;
         }
@@ -231,6 +247,7 @@ namespace CloudQuest
             }
 
             clouds.Remove(cloud);
+            Bend(BendingMove.Release, cloud, cloud.Type);
             cloud.Dissolve();
 
             Changed();
@@ -282,6 +299,15 @@ namespace CloudQuest
         private void Say(string text)
         {
             LevelMessages.Say(text, Time.time, messageSeconds);
+        }
+
+        /// <summary>The warrior's part in what just happened. Only for clouds the learner made, changed or removed.</summary>
+        private void Bend(BendingMove move, Cloud cloud, CloudType shape)
+        {
+            if (bender != null && cloud != null)
+            {
+                bender.Perform(move, cloud.FinishedShape(shape), cloud.DrawOrder);
+            }
         }
 
         private void Changed()

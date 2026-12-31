@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2643801107505694842
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4099558369726729002}
+  - component: {fileID: 1251941360439213769}
+  m_Layer: 0
+  m_Name: Cloud Bender
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+
+--- !u!4 &4099558369726729002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2643801107505694842}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+
+--- !u!114 &1251941360439213769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2643801107505694842}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db2d6c2724fe3974fa8af91c908664eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 'Assembly-CSharp::CloudQuest.CloudBender'
+  standing:
+  - {fileID: 3587401258902361917, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -643042624990664684, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  runLegs:
+  - {fileID: 4520305611125227154, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: 80942729579034014, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: 7220009209388255942, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: -2673280242022172267, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: -6067474578193506982, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: 8753955470843205252, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: 3496443702033716011, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: -8143817402654160858, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  runRaise:
+  - {fileID: 3419670589110243749, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -5538749296073422678, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -4305881289981006114, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -7414947674578543179, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 2377075163230740423, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 1316801050696305955, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 8989656936433196531, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -262268299720372848, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  runThrust:
+  - {fileID: -321406260321814701, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 3731230090544858637, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -8465124629631308943, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 4776336929203116576, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -2325589730965322704, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -3318622703576519174, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 7057749294723565934, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 4739513114680136438, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  airborne:
+  - {fileID: -780015003922443734, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: -643686529766164255, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: 6016899166191310909, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  - {fileID: 4066703907984054914, guid: c68352d8b5e1e2043aa299dceff60242, type: 3}
+  raisedHand: {x: 0.1978, y: 0.2761}
+  thrustHand: {x: -0.1604, y: -0.0224}
+  airHand: {x: -0.0112, y: 0.3806}
+  swirl:
+  - {fileID: 3509826677785745633, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -8033194849307715979, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 3444395273901420489, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: -4931716376902548256, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  - {fileID: 2270839398830932602, guid: 59c51e487e0c2249aa02cbf7bdf72d6c, type: 3}
+  strength: 1
