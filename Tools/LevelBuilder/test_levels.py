@@ -342,25 +342,83 @@ def test_storm_stages_in_order():
     assert after.field("stages") == [4]
 
 
-def test_coastal_road_is_windy_and_inland_road_reaches_flag():
-    scene = load("Level 4-1")
-    track = scene.behaviours("StormTrack")[0]
+def storm_roads(scene):
+    """(inland flag x, hill (left, right, top), wind (left, right, bottom, top), road level) of 4-1's split."""
+    ground = scene.ground()
     wind = scene.behaviours("WindArea")[0]
-    assert [e["fileID"] for e in track.field("exposed")] == [wind.doc.file_id]
     wx, wy = wind.owner_position()
     aw, ah = wind.field("area")["x"], wind.field("area")["y"]
+    flag_x, _ = scene.behaviours("LevelExit")[0].owner_position()
+    road = ground.top_at(flag_x)
+    raised = [x for x in frange(flag_x, wx) if ground.top_at(x) > road + 0.1]
+    assert raised, "no hill between the two roads"
+    hill = (min(raised), max(raised), max(ground.top_at(x) for x in raised))
+    return flag_x, hill, (wx - aw / 2, wx + aw / 2, wy - ah / 2, wy + ah / 2), road
+
+
+def test_two_roads_are_side_by_side_at_ground_level():
+    scene = load("Level 4-1")
     ground = scene.ground()
-    tops = ground.tops_at(wx)
-    assert len(tops) >= 2, "no upper and lower road under the wind area"
-    upper, lower = max(tops), min(tops)
-    assert wy - ah / 2 <= upper + 0.6 <= wy + ah / 2, "the wind area misses a player on the coastal road"
-    assert not (wy - ah / 2 <= lower + 0.6 <= wy + ah / 2), "the inland road is in the wind"
-    flag_x, flag_y = scene.behaviours("LevelExit")[0].owner_position()
-    assert lower in ground.tops_at(flag_x) and abs(flag_y - 1.28 - lower) < 0.05, "the flag is not on the inland road"
-    typhoon = track.field("stageStartX")[3]
-    assert typhoon <= wx - aw / 2 + 0.5, "the wind area starts before the typhoon"
-    sign = [s for s in scene.behaviours("Sign") if s.field("label") == "Unsafe at Signal No. 3 and higher."]
-    assert len(sign) == 1 and wind.owner_position()[0] - aw / 2 - 2 <= sign[0].owner_position()[0]
+    flag_x, hill, wind, road = storm_roads(scene)
+    _, right_edge = scene.camera_edges()
+    assert road == ground.top_at(-6.5), "the roads are not at ground level"
+    inland = [x for x in frange(flag_x - 3.0, hill[0] - 0.26)]
+    coastal = [x for x in frange(hill[1] + 0.26, right_edge)]
+    assert len(coastal) >= 10, "hardly any coastal road to see"
+    for x in inland + coastal:
+        assert ground.tops_at(x) == [road], "something is above or below the road at x=%.2f" % x
+
+
+def test_hill_shelters_the_inland_road():
+    scene = load("Level 4-1")
+    track, wind_area = scene.behaviours("StormTrack")[0], scene.behaviours("WindArea")[0]
+    assert [e["fileID"] for e in track.field("exposed")] == [wind_area.doc.file_id]
+    flag_x, hill, wind, road = storm_roads(scene)
+    assert hill[2] - road >= 2.0, "the hill is hardly taller than the player"
+    assert flag_x < hill[0] < hill[1] <= wind[0] + 0.3, "the hill is not between the flag and the wind"
+    assert wind[2] <= road + 0.6 and wind[3] >= road + 4.0, "the wind misses a player on the coastal road"
+    assert wind[1] >= scene.camera_edges()[1], "the wind stops before the end of the road"
+    _, flag_y = scene.behaviours("LevelExit")[0].owner_position()
+    assert abs(flag_y - 1.28 - road) < 0.05, "the flag is not on the inland road"
+
+
+def test_typhoon_hits_before_the_student_picks_a_road():
+    scene = load("Level 4-1")
+    ground = scene.ground()
+    flag_x, hill, _, road = storm_roads(scene)
+    typhoon = scene.behaviours("StormTrack")[0].field("stageStartX")[3]
+    edge = max(x for x in frange(typhoon, flag_x) if ground.top_at(x) > road + 0.1)      # last bit of the ledge
+    assert edge - typhoon >= 1.0, "the weather box changes too late to read"
+    ledge = ground.top_at(typhoon)
+    assert 0.4 <= ground.top_at(edge) - ledge <= 1.0, "nothing stops a running student at the split"
+    # both roads are on the screen the ledge is on
+    left, right = scene.camera_edges()
+    screen = right - 14.2
+    assert screen <= typhoon <= screen + 0.5 and left < screen
+    labels = {s.field("label"): s.owner_position()[0] for s in scene.behaviours("Sign") if s.field("label")}
+    assert screen < labels["INLAND ROAD"] < hill[0] < labels["Unsafe at Signal No. 3 and higher."] < right
+    assert labels["COASTAL ROAD"] > hill[1]
+
+
+def test_coastal_road_can_be_tried_and_left_again():
+    scene = load("Level 4-1")
+    ground = scene.ground()
+    flag_x, hill, _, road = storm_roads(scene)
+    spot = scene.spot("Cloud Spot (White) - Over the Inland Road")
+    left, right = cloud_geometry.deck_span("Cumulus", spot.x)
+    deck = cloud_geometry.deck_top("Cumulus", spot.y)
+    edge = max(x for x in frange(spot.x - 6, spot.x) if ground.top_at(x) > road + 0.1)
+    crest = min(x for x in frange(spot.x, spot.x + 6) if ground.top_at(x) >= hill[2] - 0.01)
+    assert left - edge <= 3.5 and crest - right <= 3.5 and deck - ground.top_at(edge - 1.25) <= REACH
+    assert hill[2] - deck <= REACH
+    assert crest - edge > TOO_WIDE, "the hill can be reached without a cloud"
+    # someone on the cloud or on the hill is clear of the flag's 1.6 reach, and a player fits under the cloud
+    for x, feet in ((right, deck), (crest, hill[2])):
+        assert ((x - flag_x) ** 2 + (feet - road - 1.28) ** 2) ** 0.5 > 1.7, "the flag is set off from above"
+    assert cloud_geometry.art_bounds("Cumulus", spot.x, spot.y)[1] - road > 1.3
+    # back up the hill from the coast in steps a jump can make
+    steps = [ground.top_at(x) for x in frange(hill[0], hill[1])]
+    assert max(b - a for a, b in zip([road] + steps[::-1], steps[::-1])) <= REACH
 
 
 def test_after_the_storm():

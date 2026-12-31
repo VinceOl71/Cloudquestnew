@@ -1,17 +1,20 @@
 """World 4, Tropical cyclones: before, during and after a storm."""
+import assets
 import scene as sc
 from levels.kit import LOW, Level, checkpoint, storm_track, water_body, wind_area
 
 G = -2.0
 STORMY = sc.Color(0.82, 0.84, 0.9, 1)
+FAR_SEA = sc.Color(0.5, 0.58, 0.72, 1)      # duller than the near water, so it reads as out behind the road
 
 
 def level_4_1(s):
     """The Storm Arrives: the weather box moves from a low-pressure area to a
     typhoon as the student goes right, with the sky darkening and the wind
     rising. A tall cliff is climbed by turning a cumulus into a cumulonimbus
-    (in the calm before the wind). At the typhoon the road splits: the open
-    coastal road is too windy; the sheltered inland road below leads to the flag."""
+    (in the calm before the wind). At the typhoon the road splits in two, side
+    by side at ground level: the inland road, sheltered behind a hill, leads to
+    the flag; the open coastal road past the hill is too windy to walk."""
     lv = Level(s, "4-1", "green", left=-8.0, right=34.6, fall_below=-3.2, tint=STORMY)
     t = lv.terrain
     t.block(-9, -5, 3, G)
@@ -21,21 +24,35 @@ def level_4_1(s):
 
     # The cliff: 4.5 high, out of reach from a cumulus (2.9 above its deck);
     # the cumulonimbus lifts the player to 0.58 below the top
-    t.block(3, -5, 22, G + 4.5)
+    t.block(3, -5, 17, G + 4.5)
     lv.spot("Cloud Spot (White) - Cliff", 1.9, G + 1.6 - 0.3872, width=2.6, height=1.8, kind=LOW)
     lv.obstacle("tall cliff", "Cumulonimbus", "Cloud Spot (White) - Cliff", "height", -1.0, 3.0, 4.0)
     checkpoint(s, 5.0, G + 4.5)
 
-    # The split: a drop down to the inland road, or a jump across to the coastal road
-    t.block(22, -5, 35.5, G)                     # the inland road
-    t.block(24, G + 3.0, 35.5, G + 4.5)          # the coastal road, on the bluff above it
-    lv.sign(23.0, G, "INLAND ROAD", post=False)
-    coast_obj, coast = wind_area(s, 24.0, 34.6, G + 4.0, G + 7.0, name="Wind Area - Coastal Road")
-    lv.sign(25.0, G + 4.5, "Unsafe at Signal No. 3 and higher.", area=(2.0, 2.0), label_height=0.1,
+    # The split, all on the last screen. The typhoon hits on a ledge; a low lip
+    # stops a running student there, looking out over both roads.
+    t.block(17, -5, 22, G + 3.0)
+    t.block(21, G + 3.0, 22, G + 3.5)
+    checkpoint(s, 19.0, G + 3.0, name="Checkpoint - The Split")
+
+    # Down from the ledge: the inland road, in the lee of the hill
+    t.block(22, -5, 35.5, G)
+    lv.sign(23.7, G, "INLAND ROAD", post=False, label_height=0.2)
+    lv.prop("logs", 25.2, G, order=-1)
+    lv.place_exit(27.0, G)
+    t.block(28.5, G, 31.5, G + 1.0)
+    t.block(29, G + 1.0, 31, G + 2.5)
+
+    # Past the hill: the open coastal road, with the sea behind it. A cumulus
+    # over the inland road is the way across for a student who wants to try it.
+    lv.spot("Cloud Spot (White) - Over the Inland Road", 25.25, G + 3.5 - 0.3872, width=2.6, height=1.8, kind=LOW)
+    lv.sign(30.0, G + 2.5, "Unsafe at Signal No. 3 and higher.", area=(2.0, 2.0), label_height=0.6,
             name="Sign - Coastal Road")
-    lv.prop("logs", 27.0, G, order=-1)
-    lv.place_exit(32.5, G)
-    storm_track(s, lv, [-8.0, 4.0, 13.0, 22.0], [0, 1, 2, 3], exposed=[coast])
+    lv.sign(33.0, G, "COASTAL ROAD", post=False, label_height=0.6)
+    sea = assets.PROPS["water_body"]
+    s.add_object("Sea", (33.125, G - 0.4, 0), [sc.sprite(sea, order=-2, tiled_size=(4.25, 2.0), color=FAR_SEA)])
+    coast_obj, coast = wind_area(s, 31.5, 36.0, G, G + 6.0, name="Wind Area - Coastal Road")
+    storm_track(s, lv, [-8.0, 4.0, 12.5, 20.5], [0, 1, 2, 3], exposed=[coast])
     return lv.finish()
 
 

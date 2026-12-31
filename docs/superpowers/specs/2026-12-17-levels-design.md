@@ -82,9 +82,10 @@ format mistakes before Unity sees them.
   - **4-1 The Storm Arrives:** weather box stages Low-Pressure Area (no signal) → Tropical Depression,
     Signal No. 1 → Tropical Storm, Signal No. 2 → Typhoon, Signal No. 4 as the student moves right, with
     the sky darkening, wind and rain; the "Before a tropical cyclone…" message; a tall cliff climbed by
-    changing a cumulus into a cumulonimbus; at the typhoon the road splits: an open coastal road with an
-    "Unsafe at Signal No. 3 and higher." sign and wind pushing back, and a sheltered inland road behind
-    a hill to the exit.
+    changing a cumulus into a cumulonimbus; at the typhoon the road splits in
+    two, side by side at ground level and both in view: a sheltered inland road behind a hill, with the
+    exit, and past the hill an open coastal road with an "Unsafe at Signal No. 3 and higher." sign and
+    wind pushing back.
   - **4-2 After the Storm:** clear sky, signals lifted; a flooded road crossed on a stratus bridge; a
     fallen tree passed with a cumulus step; a small landslide pile hopped over; the closing message
     "After a tropical cyclone, the weather calms down, but floods, landslides and damage may remain."
